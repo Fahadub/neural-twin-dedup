@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.log
+.DS_Store
+models/
+healing_lora_adapter/
+
+*.egg-info/
+build/
+dist/

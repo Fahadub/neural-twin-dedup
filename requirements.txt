@@ -1,0 +1,13 @@
+torch>=2.4.0
+transformers>=5.0.0
+accelerate>=1.0.0
+peft>=0.14.0
+bitsandbytes>=0.45.0
+safetensors>=0.4.5
+huggingface_hub>=0.26.0
+gguf>=0.14.0
+numpy>=1.26.0
+scipy>=1.13.0
+matplotlib>=3.9.0
+sentencepiece>=0.2.0
+protobuf>=4.25.0

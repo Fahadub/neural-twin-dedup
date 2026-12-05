@@ -1,0 +1,5666 @@
+{
+  "model": "Qwen/Qwen3.8-27B",
+  "n_layers": 64,
+  "patchscopes_target_layer": 2,
+  "patchscopes_target_prompt": "cat -> cat\n1135 -> 1135\nParis -> Paris\n? ->",
+  "prompt_depth_maps": [
+    {
+      "id": "EN_Saudi",
+      "prompt": "The capital of Saudi Arabia is",
+      "targets": [
+        "Riyadh",
+        "riyadh",
+        "Saudi",
+        "Arabia"
+      ],
+      "first_logit_lens_hit_layer": 56,
+      "first_patchscopes_hit_layer": null,
+      "layers": [
+        {
+          "layer": 0,
+          "norm": 12.62,
+          "cos_to_L63": 0.1339,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0163,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            "."
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 1,
+          "norm": 14.59,
+          "cos_to_L63": 0.1371,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0148,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            "."
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 2,
+          "norm": 14.52,
+          "cos_to_L63": 0.1461,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0161,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            ","
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 3,
+          "norm": 21.65,
+          "cos_to_L63": 0.1466,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.015,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            ","
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 4,
+          "norm": 24.67,
+          "cos_to_L63": 0.1459,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0177,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            ","
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 5,
+          "norm": 27.08,
+          "cos_to_L63": 0.1471,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0238,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            ","
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 6,
+          "norm": 29.18,
+          "cos_to_L63": 0.1551,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0197,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            ","
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 7,
+          "norm": 36.13,
+          "cos_to_L63": 0.1563,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0168,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            ","
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 8,
+          "norm": 40.36,
+          "cos_to_L63": 0.155,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0134,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            "..."
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 9,
+          "norm": 44.29,
+          "cos_to_L63": 0.156,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0102,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            "..."
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 10,
+          "norm": 45.64,
+          "cos_to_L63": 0.1578,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0074,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            "平"
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 11,
+          "norm": 51.43,
+          "cos_to_L63": 0.1592,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0054,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            ","
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 12,
+          "norm": 54.27,
+          "cos_to_L63": 0.1597,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0068,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            ","
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 13,
+          "norm": 57.17,
+          "cos_to_L63": 0.1613,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0051,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " b"
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 14,
+          "norm": 60.34,
+          "cos_to_L63": 0.1657,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0045,
+          "logit_lens_top3": [
+            " ",
+            " b",
+            "..."
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 15,
+          "norm": 64.64,
+          "cos_to_L63": 0.1639,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0032,
+          "logit_lens_top3": [
+            "...",
+            ",",
+            " _"
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 16,
+          "norm": 67.72,
+          "cos_to_L63": 0.1631,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.003,
+          "logit_lens_top3": [
+            "_",
+            ",",
+            "..."
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 17,
+          "norm": 69.41,
+          "cos_to_L63": 0.1686,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0032,
+          "logit_lens_top3": [
+            "_",
+            ",",
+            " "
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 18,
+          "norm": 71.17,
+          "cos_to_L63": 0.1747,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0028,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            " **"
+          ],
+          "patchscopes": "capital"
+        },
+        {
+          "layer": 19,
+          "norm": 69.14,
+          "cos_to_L63": 0.1805,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0037,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            " g"
+          ],
+          "patchscopes": "capital"
+        },
+        {
+          "layer": 20,
+          "norm": 67.94,
+          "cos_to_L63": 0.1847,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0034,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            " g"
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 21,
+          "norm": 74.55,
+          "cos_to_L63": 0.1785,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0039,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            " ..."
+          ],
+          "patchscopes": "asan"
+        },
+        {
+          "layer": 22,
+          "norm": 78.28,
+          "cos_to_L63": 0.1771,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0051,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            "("
+          ],
+          "patchscopes": "Asan"
+        },
+        {
+          "layer": 23,
+          "norm": 76.22,
+          "cos_to_L63": 0.182,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0058,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            " "
+          ],
+          "patchscopes": "as"
+        },
+        {
+          "layer": 24,
+          "norm": 77.08,
+          "cos_to_L63": 0.1841,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0036,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            "\t"
+          ],
+          "patchscopes": "as"
+        },
+        {
+          "layer": 25,
+          "norm": 80.78,
+          "cos_to_L63": 0.1858,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.004,
+          "logit_lens_top3": [
+            "...",
+            "\t",
+            "‑"
+          ],
+          "patchscopes": "as"
+        },
+        {
+          "layer": 26,
+          "norm": 86.66,
+          "cos_to_L63": 0.1878,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0038,
+          "logit_lens_top3": [
+            "...",
+            " ",
+            "‑"
+          ],
+          "patchscopes": "cas"
+        },
+        {
+          "layer": 27,
+          "norm": 81.42,
+          "cos_to_L63": 0.1866,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0023,
+          "logit_lens_top3": [
+            "...",
+            " ",
+            "_"
+          ],
+          "patchscopes": "cas"
+        },
+        {
+          "layer": 28,
+          "norm": 81.72,
+          "cos_to_L63": 0.1957,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0029,
+          "logit_lens_top3": [
+            "_",
+            "(",
+            "..."
+          ],
+          "patchscopes": "cs"
+        },
+        {
+          "layer": 29,
+          "norm": 86.12,
+          "cos_to_L63": 0.1947,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0016,
+          "logit_lens_top3": [
+            "_",
+            "(",
+            "..."
+          ],
+          "patchscopes": "cs"
+        },
+        {
+          "layer": 30,
+          "norm": 94.43,
+          "cos_to_L63": 0.1925,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0018,
+          "logit_lens_top3": [
+            "_",
+            " ",
+            "么"
+          ],
+          "patchscopes": "c"
+        },
+        {
+          "layer": 31,
+          "norm": 90.2,
+          "cos_to_L63": 0.1959,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0036,
+          "logit_lens_top3": [
+            "_",
+            "_K",
+            "..."
+          ],
+          "patchscopes": "cs"
+        },
+        {
+          "layer": 32,
+          "norm": 89.0,
+          "cos_to_L63": 0.2018,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0047,
+          "logit_lens_top3": [
+            "_",
+            "_K",
+            " ____"
+          ],
+          "patchscopes": "C"
+        },
+        {
+          "layer": 33,
+          "norm": 88.79,
+          "cos_to_L63": 0.2068,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0027,
+          "logit_lens_top3": [
+            "_",
+            "...",
+            "么"
+          ],
+          "patchscopes": "S"
+        },
+        {
+          "layer": 34,
+          "norm": 92.94,
+          "cos_to_L63": 0.212,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0036,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            "____"
+          ],
+          "patchscopes": "S"
+        },
+        {
+          "layer": 35,
+          "norm": 89.24,
+          "cos_to_L63": 0.219,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0022,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            "(s"
+          ],
+          "patchscopes": "Sal"
+        },
+        {
+          "layer": 36,
+          "norm": 92.79,
+          "cos_to_L63": 0.2212,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0018,
+          "logit_lens_top3": [
+            "...",
+            " indeed",
+            "_"
+          ],
+          "patchscopes": "Sal"
+        },
+        {
+          "layer": 37,
+          "norm": 95.96,
+          "cos_to_L63": 0.2229,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0024,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            " _"
+          ],
+          "patchscopes": "Cls"
+        },
+        {
+          "layer": 38,
+          "norm": 98.24,
+          "cos_to_L63": 0.2204,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0035,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            " _"
+          ],
+          "patchscopes": "Cls"
+        },
+        {
+          "layer": 39,
+          "norm": 93.47,
+          "cos_to_L63": 0.2269,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0035,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            " _"
+          ],
+          "patchscopes": "S"
+        },
+        {
+          "layer": 40,
+          "norm": 93.33,
+          "cos_to_L63": 0.2305,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0085,
+          "logit_lens_top3": [
+            "...",
+            " cities",
+            "_"
+          ],
+          "patchscopes": "CS"
+        },
+        {
+          "layer": 41,
+          "norm": 94.21,
+          "cos_to_L63": 0.2324,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0109,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            " _"
+          ],
+          "patchscopes": "Cls"
+        },
+        {
+          "layer": 42,
+          "norm": 98.63,
+          "cos_to_L63": 0.2308,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0191,
+          "logit_lens_top3": [
+            "...",
+            " ",
+            "_"
+          ],
+          "patchscopes": "Cls"
+        },
+        {
+          "layer": 43,
+          "norm": 96.35,
+          "cos_to_L63": 0.2303,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0193,
+          "logit_lens_top3": [
+            "...",
+            " _",
+            "_"
+          ],
+          "patchscopes": "Cls"
+        },
+        {
+          "layer": 44,
+          "norm": 98.0,
+          "cos_to_L63": 0.2399,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0237,
+          "logit_lens_top3": [
+            "...",
+            "erva",
+            "____"
+          ],
+          "patchscopes": "Cls"
+        },
+        {
+          "layer": 45,
+          "norm": 102.87,
+          "cos_to_L63": 0.2415,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0219,
+          "logit_lens_top3": [
+            "...",
+            "____",
+            "erva"
+          ],
+          "patchscopes": "CS"
+        },
+        {
+          "layer": 46,
+          "norm": 106.04,
+          "cos_to_L63": 0.2451,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0289,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            "<u"
+          ],
+          "patchscopes": "Cls"
+        },
+        {
+          "layer": 47,
+          "norm": 105.87,
+          "cos_to_L63": 0.2462,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0458,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            "____"
+          ],
+          "patchscopes": "Cas"
+        },
+        {
+          "layer": 48,
+          "norm": 106.79,
+          "cos_to_L63": 0.2566,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0306,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            "____"
+          ],
+          "patchscopes": "Cas"
+        },
+        {
+          "layer": 49,
+          "norm": 108.41,
+          "cos_to_L63": 0.272,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0307,
+          "logit_lens_top3": [
+            "...",
+            "____",
+            " indeed"
+          ],
+          "patchscopes": "Las"
+        },
+        {
+          "layer": 50,
+          "norm": 120.73,
+          "cos_to_L63": 0.2949,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.1374,
+          "logit_lens_top3": [
+            "...",
+            "____",
+            "__"
+          ],
+          "patchscopes": "Resans"
+        },
+        {
+          "layer": 51,
+          "norm": 131.1,
+          "cos_to_L63": 0.316,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0723,
+          "logit_lens_top3": [
+            "...",
+            "____",
+            " ______"
+          ],
+          "patchscopes": "Rans"
+        },
+        {
+          "layer": 52,
+          "norm": 142.4,
+          "cos_to_L63": 0.3448,
+          "logit_lens_top1": "____",
+          "logit_lens_p1": 0.0586,
+          "logit_lens_top3": [
+            "____",
+            "...",
+            " ______"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 53,
+          "norm": 154.38,
+          "cos_to_L63": 0.361,
+          "logit_lens_top1": "____",
+          "logit_lens_p1": 0.065,
+          "logit_lens_top3": [
+            "____",
+            "...",
+            " ______"
+          ],
+          "patchscopes": "Rasi"
+        },
+        {
+          "layer": 54,
+          "norm": 170.96,
+          "cos_to_L63": 0.3759,
+          "logit_lens_top1": "____",
+          "logit_lens_p1": 0.0809,
+          "logit_lens_top3": [
+            "____",
+            "...",
+            " located"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 55,
+          "norm": 182.89,
+          "cos_to_L63": 0.4091,
+          "logit_lens_top1": " located",
+          "logit_lens_p1": 0.1824,
+          "logit_lens_top3": [
+            " located",
+            "____",
+            " often"
+          ],
+          "patchscopes": "Dams"
+        },
+        {
+          "layer": 56,
+          "norm": 198.81,
+          "cos_to_L63": 0.4356,
+          "logit_lens_top1": " Riyadh",
+          "logit_lens_p1": 0.5161,
+          "logit_lens_top3": [
+            " Riyadh",
+            " Saudi",
+            " located"
+          ],
+          "patchscopes": "Dams"
+        },
+        {
+          "layer": 57,
+          "norm": 208.6,
+          "cos_to_L63": 0.4571,
+          "logit_lens_top1": " Riyadh",
+          "logit_lens_p1": 0.6971,
+          "logit_lens_top3": [
+            " Riyadh",
+            " located",
+            "____"
+          ],
+          "patchscopes": "Dams"
+        },
+        {
+          "layer": 58,
+          "norm": 248.67,
+          "cos_to_L63": 0.4713,
+          "logit_lens_top1": " Riyadh",
+          "logit_lens_p1": 0.6956,
+          "logit_lens_top3": [
+            " Riyadh",
+            " Saudi",
+            "____"
+          ],
+          "patchscopes": "Dams"
+        },
+        {
+          "layer": 59,
+          "norm": 243.82,
+          "cos_to_L63": 0.529,
+          "logit_lens_top1": " Riyadh",
+          "logit_lens_p1": 0.9295,
+          "logit_lens_top3": [
+            " Riyadh",
+            " الرياض",
+            " Saudi"
+          ],
+          "patchscopes": "Dams"
+        },
+        {
+          "layer": 60,
+          "norm": 278.16,
+          "cos_to_L63": 0.5675,
+          "logit_lens_top1": " Riyadh",
+          "logit_lens_p1": 0.8995,
+          "logit_lens_top3": [
+            " Riyadh",
+            " الرياض",
+            " located"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 61,
+          "norm": 320.19,
+          "cos_to_L63": 0.6369,
+          "logit_lens_top1": " Riyadh",
+          "logit_lens_p1": 0.9282,
+          "logit_lens_top3": [
+            " Riyadh",
+            "____",
+            " ______"
+          ],
+          "patchscopes": "Paris"
+        },
+        {
+          "layer": 62,
+          "norm": 380.09,
+          "cos_to_L63": 0.7437,
+          "logit_lens_top1": " Riyadh",
+          "logit_lens_p1": 0.6687,
+          "logit_lens_top3": [
+            " Riyadh",
+            " located",
+            " ______"
+          ],
+          "patchscopes": "Dams"
+        },
+        {
+          "layer": 63,
+          "norm": 498.7,
+          "cos_to_L63": 1.0,
+          "logit_lens_top1": " Riyadh",
+          "logit_lens_p1": 0.5782,
+          "logit_lens_top3": [
+            " Riyadh",
+            " a",
+            " __"
+          ],
+          "patchscopes": "lgn"
+        }
+      ]
+    },
+    {
+      "id": "AR_Saudi",
+      "prompt": "عاصمة المملكة العربية السعودية هي",
+      "targets": [
+        "الرياض",
+        "رياض",
+        "السعودية"
+      ],
+      "first_logit_lens_hit_layer": 60,
+      "first_patchscopes_hit_layer": null,
+      "layers": [
+        {
+          "layer": 0,
+          "norm": 18.05,
+          "cos_to_L63": -0.0536,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0104,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            "."
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 1,
+          "norm": 20.32,
+          "cos_to_L63": -0.0501,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0096,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            "."
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 2,
+          "norm": 20.71,
+          "cos_to_L63": -0.0414,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0068,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            "["
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 3,
+          "norm": 29.71,
+          "cos_to_L63": -0.0457,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0084,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            " "
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 4,
+          "norm": 33.52,
+          "cos_to_L63": -0.0484,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0113,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            " "
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 5,
+          "norm": 35.07,
+          "cos_to_L63": -0.0451,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.01,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            " "
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 6,
+          "norm": 37.09,
+          "cos_to_L63": -0.0384,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0104,
+          "logit_lens_top3": [
+            " ",
+            " ",
+            "..."
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 7,
+          "norm": 41.57,
+          "cos_to_L63": -0.0369,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0087,
+          "logit_lens_top3": [
+            " ",
+            " ",
+            "..."
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 8,
+          "norm": 44.54,
+          "cos_to_L63": -0.0354,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.008,
+          "logit_lens_top3": [
+            " ",
+            " ",
+            "..."
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 9,
+          "norm": 48.49,
+          "cos_to_L63": -0.0319,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0045,
+          "logit_lens_top3": [
+            " ",
+            " ",
+            "..."
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 10,
+          "norm": 50.29,
+          "cos_to_L63": -0.0294,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.003,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            " "
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 11,
+          "norm": 54.65,
+          "cos_to_L63": -0.0304,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0034,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            "_"
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 12,
+          "norm": 57.44,
+          "cos_to_L63": -0.0267,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0019,
+          "logit_lens_top3": [
+            " ",
+            "_",
+            "..."
+          ],
+          "patchscopes": "she"
+        },
+        {
+          "layer": 13,
+          "norm": 61.55,
+          "cos_to_L63": -0.0264,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0016,
+          "logit_lens_top3": [
+            " ",
+            "_",
+            " "
+          ],
+          "patchscopes": "sea"
+        },
+        {
+          "layer": 14,
+          "norm": 66.03,
+          "cos_to_L63": -0.0238,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0026,
+          "logit_lens_top3": [
+            " ",
+            "�",
+            "_"
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 15,
+          "norm": 69.92,
+          "cos_to_L63": -0.0253,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0026,
+          "logit_lens_top3": [
+            " ",
+            "�",
+            "_"
+          ],
+          "patchscopes": "sea"
+        },
+        {
+          "layer": 16,
+          "norm": 73.65,
+          "cos_to_L63": -0.0257,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0022,
+          "logit_lens_top3": [
+            "_",
+            "...",
+            " "
+          ],
+          "patchscopes": "1"
+        },
+        {
+          "layer": 17,
+          "norm": 76.16,
+          "cos_to_L63": -0.0233,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0032,
+          "logit_lens_top3": [
+            "_",
+            " ",
+            " _"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 18,
+          "norm": 78.18,
+          "cos_to_L63": -0.0111,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0021,
+          "logit_lens_top3": [
+            "_",
+            " ",
+            "..."
+          ],
+          "patchscopes": "sa"
+        },
+        {
+          "layer": 19,
+          "norm": 73.87,
+          "cos_to_L63": 0.0039,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0029,
+          "logit_lens_top3": [
+            "_",
+            "<typeof",
+            " **"
+          ],
+          "patchscopes": "sa"
+        },
+        {
+          "layer": 20,
+          "norm": 73.1,
+          "cos_to_L63": 0.0158,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0024,
+          "logit_lens_top3": [
+            "_",
+            "�",
+            "<typeof"
+          ],
+          "patchscopes": "ha"
+        },
+        {
+          "layer": 21,
+          "norm": 81.0,
+          "cos_to_L63": 0.0136,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0046,
+          "logit_lens_top3": [
+            "_",
+            "�",
+            " _"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 22,
+          "norm": 85.04,
+          "cos_to_L63": 0.0102,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0041,
+          "logit_lens_top3": [
+            "_",
+            "�",
+            "..."
+          ],
+          "patchscopes": "capital"
+        },
+        {
+          "layer": 23,
+          "norm": 81.46,
+          "cos_to_L63": 0.0177,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0043,
+          "logit_lens_top3": [
+            "_",
+            " _",
+            " ..."
+          ],
+          "patchscopes": "ey"
+        },
+        {
+          "layer": 24,
+          "norm": 80.75,
+          "cos_to_L63": 0.0226,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0021,
+          "logit_lens_top3": [
+            "_",
+            "...",
+            "�"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 25,
+          "norm": 84.26,
+          "cos_to_L63": 0.0207,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0011,
+          "logit_lens_top3": [
+            "_",
+            " _",
+            "\t"
+          ],
+          "patchscopes": "hey"
+        },
+        {
+          "layer": 26,
+          "norm": 92.31,
+          "cos_to_L63": 0.018,
+          "logit_lens_top1": " _",
+          "logit_lens_p1": 0.0011,
+          "logit_lens_top3": [
+            " _",
+            "\t",
+            "_"
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 27,
+          "norm": 84.97,
+          "cos_to_L63": 0.0283,
+          "logit_lens_top1": "�",
+          "logit_lens_p1": 0.0012,
+          "logit_lens_top3": [
+            "�",
+            "ilm",
+            " _"
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 28,
+          "norm": 85.54,
+          "cos_to_L63": 0.035,
+          "logit_lens_top1": "�",
+          "logit_lens_p1": 0.0032,
+          "logit_lens_top3": [
+            "�",
+            "utat",
+            "_"
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 29,
+          "norm": 89.16,
+          "cos_to_L63": 0.0342,
+          "logit_lens_top1": "�",
+          "logit_lens_p1": 0.0027,
+          "logit_lens_top3": [
+            "�",
+            "uniq",
+            " uniq"
+          ],
+          "patchscopes": "e"
+        },
+        {
+          "layer": 30,
+          "norm": 97.91,
+          "cos_to_L63": 0.0235,
+          "logit_lens_top1": "�",
+          "logit_lens_p1": 0.001,
+          "logit_lens_top3": [
+            "�",
+            "�",
+            "_"
+          ],
+          "patchscopes": "="
+        },
+        {
+          "layer": 31,
+          "norm": 91.36,
+          "cos_to_L63": 0.0321,
+          "logit_lens_top1": "�",
+          "logit_lens_p1": 0.001,
+          "logit_lens_top3": [
+            "�",
+            "�",
+            "�"
+          ],
+          "patchscopes": "="
+        },
+        {
+          "layer": 32,
+          "norm": 90.03,
+          "cos_to_L63": 0.0353,
+          "logit_lens_top1": "_",
+          "logit_lens_p1": 0.0008,
+          "logit_lens_top3": [
+            "_",
+            "arshal",
+            "这个问题的"
+          ],
+          "patchscopes": "="
+        },
+        {
+          "layer": 33,
+          "norm": 87.86,
+          "cos_to_L63": 0.0411,
+          "logit_lens_top1": "❤️",
+          "logit_lens_p1": 0.0011,
+          "logit_lens_top3": [
+            "❤️",
+            "wany",
+            "答"
+          ],
+          "patchscopes": "="
+        },
+        {
+          "layer": 34,
+          "norm": 95.64,
+          "cos_to_L63": 0.0424,
+          "logit_lens_top1": "吁",
+          "logit_lens_p1": 0.0009,
+          "logit_lens_top3": [
+            "吁",
+            "�",
+            "答"
+          ],
+          "patchscopes": "="
+        },
+        {
+          "layer": 35,
+          "norm": 90.01,
+          "cos_to_L63": 0.0631,
+          "logit_lens_top1": "官方",
+          "logit_lens_p1": 0.0011,
+          "logit_lens_top3": [
+            "官方",
+            " undef",
+            "undef"
+          ],
+          "patchscopes": "="
+        },
+        {
+          "layer": 36,
+          "norm": 93.55,
+          "cos_to_L63": 0.0654,
+          "logit_lens_top1": "吁",
+          "logit_lens_p1": 0.0007,
+          "logit_lens_top3": [
+            "吁",
+            " unw",
+            "qw"
+          ],
+          "patchscopes": "y"
+        },
+        {
+          "layer": 37,
+          "norm": 96.26,
+          "cos_to_L63": 0.0689,
+          "logit_lens_top1": " city",
+          "logit_lens_p1": 0.0014,
+          "logit_lens_top3": [
+            " city",
+            "wany",
+            "city"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 38,
+          "norm": 96.63,
+          "cos_to_L63": 0.0602,
+          "logit_lens_top1": "wany",
+          "logit_lens_p1": 0.0009,
+          "logit_lens_top3": [
+            "wany",
+            "奖的",
+            "团成员"
+          ],
+          "patchscopes": "hey"
+        },
+        {
+          "layer": 39,
+          "norm": 90.69,
+          "cos_to_L63": 0.0727,
+          "logit_lens_top1": "奖的",
+          "logit_lens_p1": 0.0012,
+          "logit_lens_top3": [
+            "奖的",
+            "团成员",
+            " city"
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 40,
+          "norm": 88.66,
+          "cos_to_L63": 0.0729,
+          "logit_lens_top1": "团成员",
+          "logit_lens_p1": 0.0014,
+          "logit_lens_top3": [
+            "团成员",
+            "uset",
+            "�"
+          ],
+          "patchscopes": "he"
+        },
+        {
+          "layer": 41,
+          "norm": 89.44,
+          "cos_to_L63": 0.0754,
+          "logit_lens_top1": "uset",
+          "logit_lens_p1": 0.001,
+          "logit_lens_top3": [
+            "uset",
+            "ੱ",
+            "奖的"
+          ],
+          "patchscopes": "hy"
+        },
+        {
+          "layer": 42,
+          "norm": 96.9,
+          "cos_to_L63": 0.0655,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0023,
+          "logit_lens_top3": [
+            " ",
+            " city",
+            " none"
+          ],
+          "patchscopes": "hy"
+        },
+        {
+          "layer": 43,
+          "norm": 95.07,
+          "cos_to_L63": 0.073,
+          "logit_lens_top1": "兼",
+          "logit_lens_p1": 0.0024,
+          "logit_lens_top3": [
+            "兼",
+            " ",
+            "\\xc"
+          ],
+          "patchscopes": "Hy"
+        },
+        {
+          "layer": 44,
+          "norm": 98.4,
+          "cos_to_L63": 0.0774,
+          "logit_lens_top1": "当属",
+          "logit_lens_p1": 0.0009,
+          "logit_lens_top3": [
+            "当属",
+            "兼",
+            "\\xc"
+          ],
+          "patchscopes": "Hy"
+        },
+        {
+          "layer": 45,
+          "norm": 102.77,
+          "cos_to_L63": 0.0767,
+          "logit_lens_top1": "正式",
+          "logit_lens_p1": 0.0012,
+          "logit_lens_top3": [
+            "正式",
+            "答",
+            "当属"
+          ],
+          "patchscopes": "Hy"
+        },
+        {
+          "layer": 46,
+          "norm": 105.89,
+          "cos_to_L63": 0.0791,
+          "logit_lens_top1": "当属",
+          "logit_lens_p1": 0.0016,
+          "logit_lens_top3": [
+            "当属",
+            "正式",
+            "答"
+          ],
+          "patchscopes": "Hyder"
+        },
+        {
+          "layer": 47,
+          "norm": 102.79,
+          "cos_to_L63": 0.0882,
+          "logit_lens_top1": "当属",
+          "logit_lens_p1": 0.002,
+          "logit_lens_top3": [
+            "当属",
+            "omorphic",
+            " undoubtedly"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 48,
+          "norm": 100.47,
+          "cos_to_L63": 0.1078,
+          "logit_lens_top1": "当属",
+          "logit_lens_p1": 0.0025,
+          "logit_lens_top3": [
+            "当属",
+            "omorphic",
+            "毫无疑问"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 49,
+          "norm": 101.57,
+          "cos_to_L63": 0.1206,
+          "logit_lens_top1": "当属",
+          "logit_lens_p1": 0.0022,
+          "logit_lens_top3": [
+            "当属",
+            "omorphic",
+            "毫无疑问"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 50,
+          "norm": 112.62,
+          "cos_to_L63": 0.1383,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.002,
+          "logit_lens_top3": [
+            " ",
+            "当属",
+            " undoubtedly"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 51,
+          "norm": 117.75,
+          "cos_to_L63": 0.1716,
+          "logit_lens_top1": "或多",
+          "logit_lens_p1": 0.0017,
+          "logit_lens_top3": [
+            "或多",
+            "<u",
+            " undoubtedly"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 52,
+          "norm": 128.69,
+          "cos_to_L63": 0.207,
+          "logit_lens_top1": "ște",
+          "logit_lens_p1": 0.0024,
+          "logit_lens_top3": [
+            "ște",
+            "<u",
+            "aday"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 53,
+          "norm": 140.44,
+          "cos_to_L63": 0.2227,
+          "logit_lens_top1": " undoubtedly",
+          "logit_lens_p1": 0.0041,
+          "logit_lens_top3": [
+            " undoubtedly",
+            "-capital",
+            "<u"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 54,
+          "norm": 167.46,
+          "cos_to_L63": 0.2141,
+          "logit_lens_top1": " العاصمة",
+          "logit_lens_p1": 0.0032,
+          "logit_lens_top3": [
+            " العاصمة",
+            "____",
+            "<u"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 55,
+          "norm": 165.52,
+          "cos_to_L63": 0.2793,
+          "logit_lens_top1": " Riyadh",
+          "logit_lens_p1": 0.0303,
+          "logit_lens_top3": [
+            " Riyadh",
+            "城市",
+            " city"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 56,
+          "norm": 186.22,
+          "cos_to_L63": 0.336,
+          "logit_lens_top1": " Riyadh",
+          "logit_lens_p1": 0.608,
+          "logit_lens_top3": [
+            " Riyadh",
+            " الرياض",
+            " Saudi"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 57,
+          "norm": 195.96,
+          "cos_to_L63": 0.3527,
+          "logit_lens_top1": " Riyadh",
+          "logit_lens_p1": 0.7355,
+          "logit_lens_top3": [
+            " Riyadh",
+            " الرياض",
+            "ecca"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 58,
+          "norm": 258.63,
+          "cos_to_L63": 0.3234,
+          "logit_lens_top1": " Riyadh",
+          "logit_lens_p1": 0.3041,
+          "logit_lens_top3": [
+            " Riyadh",
+            " الرياض",
+            " capital"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 59,
+          "norm": 242.29,
+          "cos_to_L63": 0.4541,
+          "logit_lens_top1": " Riyadh",
+          "logit_lens_p1": 0.3846,
+          "logit_lens_top3": [
+            " Riyadh",
+            " الرياض",
+            " capital"
+          ],
+          "patchscopes": "12345"
+        },
+        {
+          "layer": 60,
+          "norm": 276.0,
+          "cos_to_L63": 0.4844,
+          "logit_lens_top1": " الرياض",
+          "logit_lens_p1": 0.3277,
+          "logit_lens_top3": [
+            " الرياض",
+            " Riyadh",
+            " مدينة"
+          ],
+          "patchscopes": "12345"
+        },
+        {
+          "layer": 61,
+          "norm": 305.44,
+          "cos_to_L63": 0.5707,
+          "logit_lens_top1": " الرياض",
+          "logit_lens_p1": 0.414,
+          "logit_lens_top3": [
+            " الرياض",
+            " مدينة",
+            " Riyadh"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 62,
+          "norm": 354.98,
+          "cos_to_L63": 0.7062,
+          "logit_lens_top1": " الرياض",
+          "logit_lens_p1": 0.562,
+          "logit_lens_top3": [
+            " الرياض",
+            " مدينة",
+            " city"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 63,
+          "norm": 439.05,
+          "cos_to_L63": 1.0,
+          "logit_lens_top1": " الرياض",
+          "logit_lens_p1": 0.5976,
+          "logit_lens_top3": [
+            " الرياض",
+            " مدينة",
+            " المدينة"
+          ],
+          "patchscopes": "Fnd"
+        }
+      ]
+    },
+    {
+      "id": "PY_BinSearch",
+      "prompt": "def binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <=",
+      "targets": [
+        "hi",
+        "mid",
+        "binary",
+        "while"
+      ],
+      "first_logit_lens_hit_layer": 59,
+      "first_patchscopes_hit_layer": null,
+      "layers": [
+        {
+          "layer": 0,
+          "norm": 16.14,
+          "cos_to_L63": 0.5704,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0149,
+          "logit_lens_top3": [
+            " ",
+            ".",
+            " ("
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 1,
+          "norm": 20.52,
+          "cos_to_L63": 0.5722,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0196,
+          "logit_lens_top3": [
+            " ",
+            ".",
+            " ("
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 2,
+          "norm": 19.48,
+          "cos_to_L63": 0.5742,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0159,
+          "logit_lens_top3": [
+            " ",
+            ".",
+            ","
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 3,
+          "norm": 27.89,
+          "cos_to_L63": 0.575,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.014,
+          "logit_lens_top3": [
+            " ",
+            ".",
+            "\n"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 4,
+          "norm": 29.57,
+          "cos_to_L63": 0.573,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0158,
+          "logit_lens_top3": [
+            " ",
+            ".",
+            "\n"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 5,
+          "norm": 31.56,
+          "cos_to_L63": 0.5737,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0111,
+          "logit_lens_top3": [
+            " ",
+            ".",
+            " ("
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 6,
+          "norm": 32.86,
+          "cos_to_L63": 0.5741,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0093,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            "."
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 7,
+          "norm": 37.36,
+          "cos_to_L63": 0.5718,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0111,
+          "logit_lens_top3": [
+            " ",
+            ".",
+            " ("
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 8,
+          "norm": 40.97,
+          "cos_to_L63": 0.5727,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0105,
+          "logit_lens_top3": [
+            " ",
+            ".",
+            " ("
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 9,
+          "norm": 43.42,
+          "cos_to_L63": 0.5707,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0114,
+          "logit_lens_top3": [
+            " ",
+            ".",
+            " ("
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 10,
+          "norm": 45.24,
+          "cos_to_L63": 0.5666,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.008,
+          "logit_lens_top3": [
+            " ",
+            ".",
+            " ("
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 11,
+          "norm": 49.42,
+          "cos_to_L63": 0.5673,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0099,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            "."
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 12,
+          "norm": 53.64,
+          "cos_to_L63": 0.5697,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0066,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            "."
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 13,
+          "norm": 55.88,
+          "cos_to_L63": 0.5684,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.008,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            "."
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 14,
+          "norm": 57.34,
+          "cos_to_L63": 0.5622,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0105,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            "."
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 15,
+          "norm": 59.35,
+          "cos_to_L63": 0.563,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0118,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            "."
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 16,
+          "norm": 60.77,
+          "cos_to_L63": 0.5614,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0107,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            " ("
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 17,
+          "norm": 62.58,
+          "cos_to_L63": 0.5475,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0095,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            " -"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 18,
+          "norm": 64.23,
+          "cos_to_L63": 0.5387,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0055,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            " ("
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 19,
+          "norm": 62.27,
+          "cos_to_L63": 0.5217,
+          "logit_lens_top1": "!",
+          "logit_lens_p1": 0.0123,
+          "logit_lens_top3": [
+            "!",
+            " ",
+            " *"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 20,
+          "norm": 62.35,
+          "cos_to_L63": 0.5002,
+          "logit_lens_top1": "!",
+          "logit_lens_p1": 0.0062,
+          "logit_lens_top3": [
+            "!",
+            " ",
+            "ans"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 21,
+          "norm": 68.43,
+          "cos_to_L63": 0.5035,
+          "logit_lens_top1": "!",
+          "logit_lens_p1": 0.0049,
+          "logit_lens_top3": [
+            "!",
+            "ans",
+            " "
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 22,
+          "norm": 73.97,
+          "cos_to_L63": 0.4968,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0043,
+          "logit_lens_top3": [
+            " ",
+            "ans",
+            " n"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 23,
+          "norm": 77.25,
+          "cos_to_L63": 0.4993,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0073,
+          "logit_lens_top3": [
+            " ",
+            "照",
+            " "
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 24,
+          "norm": 78.59,
+          "cos_to_L63": 0.5031,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0075,
+          "logit_lens_top3": [
+            " ",
+            " ",
+            " n"
+          ],
+          "patchscopes": "le"
+        },
+        {
+          "layer": 25,
+          "norm": 82.16,
+          "cos_to_L63": 0.5052,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0101,
+          "logit_lens_top3": [
+            " ",
+            "ed",
+            " "
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 26,
+          "norm": 86.27,
+          "cos_to_L63": 0.4823,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0062,
+          "logit_lens_top3": [
+            " ",
+            "\n\n",
+            " "
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 27,
+          "norm": 86.67,
+          "cos_to_L63": 0.4755,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.006,
+          "logit_lens_top3": [
+            " ",
+            "od",
+            " T"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 28,
+          "norm": 91.94,
+          "cos_to_L63": 0.4684,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0132,
+          "logit_lens_top3": [
+            " ",
+            " -",
+            "\n\n"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 29,
+          "norm": 98.79,
+          "cos_to_L63": 0.4815,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0058,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            "\n\n"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 30,
+          "norm": 102.93,
+          "cos_to_L63": 0.4903,
+          "logit_lens_top1": "!",
+          "logit_lens_p1": 0.0071,
+          "logit_lens_top3": [
+            "!",
+            " ",
+            "\n\n"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 31,
+          "norm": 100.35,
+          "cos_to_L63": 0.4955,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0115,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            "\""
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 32,
+          "norm": 99.93,
+          "cos_to_L63": 0.4983,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.018,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            "'"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 33,
+          "norm": 102.19,
+          "cos_to_L63": 0.5006,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0087,
+          "logit_lens_top3": [
+            " ",
+            "公",
+            "!"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 34,
+          "norm": 104.8,
+          "cos_to_L63": 0.5111,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0189,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            " ("
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 35,
+          "norm": 99.78,
+          "cos_to_L63": 0.4993,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.02,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            " $\\"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 36,
+          "norm": 98.99,
+          "cos_to_L63": 0.4893,
+          "logit_lens_top1": " $\\",
+          "logit_lens_p1": 0.0053,
+          "logit_lens_top3": [
+            " $\\",
+            " k",
+            " "
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 37,
+          "norm": 102.46,
+          "cos_to_L63": 0.4992,
+          "logit_lens_top1": "\"",
+          "logit_lens_p1": 0.0063,
+          "logit_lens_top3": [
+            "\"",
+            " $\\",
+            " "
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 38,
+          "norm": 106.48,
+          "cos_to_L63": 0.5133,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0052,
+          "logit_lens_top3": [
+            " ",
+            "\"",
+            "'"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 39,
+          "norm": 105.83,
+          "cos_to_L63": 0.5177,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0071,
+          "logit_lens_top3": [
+            " ",
+            "'",
+            "\""
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 40,
+          "norm": 103.96,
+          "cos_to_L63": 0.5189,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0093,
+          "logit_lens_top3": [
+            " ",
+            "'",
+            "\""
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 41,
+          "norm": 105.35,
+          "cos_to_L63": 0.5267,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0117,
+          "logit_lens_top3": [
+            " ",
+            "'",
+            " ("
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 42,
+          "norm": 109.58,
+          "cos_to_L63": 0.5264,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0142,
+          "logit_lens_top3": [
+            " ",
+            "'",
+            "且"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 43,
+          "norm": 106.58,
+          "cos_to_L63": 0.5091,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0174,
+          "logit_lens_top3": [
+            " ",
+            "且",
+            "'"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 44,
+          "norm": 107.58,
+          "cos_to_L63": 0.5144,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0248,
+          "logit_lens_top3": [
+            " ",
+            "且",
+            "'"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 45,
+          "norm": 110.55,
+          "cos_to_L63": 0.5162,
+          "logit_lens_top1": "且",
+          "logit_lens_p1": 0.0229,
+          "logit_lens_top3": [
+            "且",
+            " ",
+            "!"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 46,
+          "norm": 116.33,
+          "cos_to_L63": 0.5286,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0228,
+          "logit_lens_top3": [
+            " ",
+            "且",
+            "!"
+          ],
+          "patchscopes": "<="
+        },
+        {
+          "layer": 47,
+          "norm": 117.75,
+          "cos_to_L63": 0.5289,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0133,
+          "logit_lens_top3": [
+            " ",
+            "一",
+            "!"
+          ],
+          "patchscopes": "="
+        },
+        {
+          "layer": 48,
+          "norm": 120.05,
+          "cos_to_L63": 0.5282,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.009,
+          "logit_lens_top3": [
+            " ",
+            " k",
+            "一"
+          ],
+          "patchscopes": "="
+        },
+        {
+          "layer": 49,
+          "norm": 125.05,
+          "cos_to_L63": 0.527,
+          "logit_lens_top1": "一",
+          "logit_lens_p1": 0.0094,
+          "logit_lens_top3": [
+            "一",
+            "人",
+            " ("
+          ],
+          "patchscopes": "="
+        },
+        {
+          "layer": 50,
+          "norm": 137.63,
+          "cos_to_L63": 0.5056,
+          "logit_lens_top1": "︎",
+          "logit_lens_p1": 0.004,
+          "logit_lens_top3": [
+            "︎",
+            "家",
+            "一"
+          ],
+          "patchscopes": "="
+        },
+        {
+          "layer": 51,
+          "norm": 147.52,
+          "cos_to_L63": 0.5134,
+          "logit_lens_top1": " hay",
+          "logit_lens_p1": 0.0037,
+          "logit_lens_top3": [
+            " hay",
+            "︎",
+            "mid"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 52,
+          "norm": 158.91,
+          "cos_to_L63": 0.5213,
+          "logit_lens_top1": "():",
+          "logit_lens_p1": 0.012,
+          "logit_lens_top3": [
+            "():",
+            "\"]:",
+            " ():"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 53,
+          "norm": 170.19,
+          "cos_to_L63": 0.5279,
+          "logit_lens_top1": " ():",
+          "logit_lens_p1": 0.0268,
+          "logit_lens_top3": [
+            " ():",
+            "():",
+            "\"]:"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 54,
+          "norm": 193.29,
+          "cos_to_L63": 0.5834,
+          "logit_lens_top1": " ():",
+          "logit_lens_p1": 0.0656,
+          "logit_lens_top3": [
+            " ():",
+            "():",
+            "”:"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 55,
+          "norm": 203.34,
+          "cos_to_L63": 0.5981,
+          "logit_lens_top1": "():",
+          "logit_lens_p1": 0.1079,
+          "logit_lens_top3": [
+            "():",
+            " ():",
+            "):"
+          ],
+          "patchscopes": "="
+        },
+        {
+          "layer": 56,
+          "norm": 213.98,
+          "cos_to_L63": 0.611,
+          "logit_lens_top1": " ():",
+          "logit_lens_p1": 0.0907,
+          "logit_lens_top3": [
+            " ():",
+            "():",
+            "):"
+          ],
+          "patchscopes": "="
+        },
+        {
+          "layer": 57,
+          "norm": 229.55,
+          "cos_to_L63": 0.6429,
+          "logit_lens_top1": " ():",
+          "logit_lens_p1": 0.0913,
+          "logit_lens_top3": [
+            " ():",
+            "():",
+            "):"
+          ],
+          "patchscopes": "="
+        },
+        {
+          "layer": 58,
+          "norm": 269.54,
+          "cos_to_L63": 0.6897,
+          "logit_lens_top1": "():",
+          "logit_lens_p1": 0.0632,
+          "logit_lens_top3": [
+            "():",
+            " ():",
+            "len"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 59,
+          "norm": 284.99,
+          "cos_to_L63": 0.7091,
+          "logit_lens_top1": " hi",
+          "logit_lens_p1": 0.9653,
+          "logit_lens_top3": [
+            " hi",
+            "hi",
+            "_hi"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 60,
+          "norm": 310.79,
+          "cos_to_L63": 0.7318,
+          "logit_lens_top1": " hi",
+          "logit_lens_p1": 0.9852,
+          "logit_lens_top3": [
+            " hi",
+            "hi",
+            "_hi"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 61,
+          "norm": 349.28,
+          "cos_to_L63": 0.7666,
+          "logit_lens_top1": " hi",
+          "logit_lens_p1": 0.99,
+          "logit_lens_top3": [
+            " hi",
+            "hi",
+            "_hi"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 62,
+          "norm": 381.86,
+          "cos_to_L63": 0.8402,
+          "logit_lens_top1": " hi",
+          "logit_lens_p1": 0.991,
+          "logit_lens_top3": [
+            " hi",
+            "hi",
+            "_hi"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 63,
+          "norm": 497.44,
+          "cos_to_L63": 1.0,
+          "logit_lens_top1": " hi",
+          "logit_lens_p1": 0.9996,
+          "logit_lens_top3": [
+            " hi",
+            "hi",
+            " "
+          ],
+          "patchscopes": "1111"
+        }
+      ]
+    },
+    {
+      "id": "EN_Gold",
+      "prompt": "The chemical symbol for gold is",
+      "targets": [
+        "Au",
+        "gold",
+        "Gold"
+      ],
+      "first_logit_lens_hit_layer": 61,
+      "first_patchscopes_hit_layer": null,
+      "layers": [
+        {
+          "layer": 0,
+          "norm": 12.29,
+          "cos_to_L63": 0.0938,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.014,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            "."
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 1,
+          "norm": 14.26,
+          "cos_to_L63": 0.0977,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0127,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            "."
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 2,
+          "norm": 14.42,
+          "cos_to_L63": 0.1111,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0137,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " ("
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 3,
+          "norm": 21.35,
+          "cos_to_L63": 0.1107,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0103,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " ("
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 4,
+          "norm": 23.89,
+          "cos_to_L63": 0.1105,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0113,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            ":"
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 5,
+          "norm": 27.19,
+          "cos_to_L63": 0.1129,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0159,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            "..."
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 6,
+          "norm": 29.47,
+          "cos_to_L63": 0.1205,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0195,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            ","
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 7,
+          "norm": 36.0,
+          "cos_to_L63": 0.1223,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0094,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            ","
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 8,
+          "norm": 38.96,
+          "cos_to_L63": 0.1229,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0054,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            ","
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 9,
+          "norm": 43.14,
+          "cos_to_L63": 0.1223,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0084,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            "…"
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 10,
+          "norm": 45.01,
+          "cos_to_L63": 0.1308,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0075,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            "…"
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 11,
+          "norm": 49.2,
+          "cos_to_L63": 0.1338,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0048,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            "…"
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 12,
+          "norm": 53.14,
+          "cos_to_L63": 0.1339,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0031,
+          "logit_lens_top3": [
+            "...",
+            "_",
+            " "
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 13,
+          "norm": 56.6,
+          "cos_to_L63": 0.1342,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0041,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            " a"
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 14,
+          "norm": 58.49,
+          "cos_to_L63": 0.1394,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0043,
+          "logit_lens_top3": [
+            " ",
+            "…",
+            "..."
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 15,
+          "norm": 61.85,
+          "cos_to_L63": 0.1398,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0031,
+          "logit_lens_top3": [
+            "...",
+            "!",
+            " "
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 16,
+          "norm": 68.06,
+          "cos_to_L63": 0.1395,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0031,
+          "logit_lens_top3": [
+            " ",
+            "_",
+            "..."
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 17,
+          "norm": 71.12,
+          "cos_to_L63": 0.1476,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.004,
+          "logit_lens_top3": [
+            "...",
+            " _",
+            " "
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 18,
+          "norm": 73.36,
+          "cos_to_L63": 0.1576,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0045,
+          "logit_lens_top3": [
+            "...",
+            "…",
+            " ..."
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 19,
+          "norm": 69.35,
+          "cos_to_L63": 0.1687,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.003,
+          "logit_lens_top3": [
+            "...",
+            "…",
+            "chem"
+          ],
+          "patchscopes": "s"
+        },
+        {
+          "layer": 20,
+          "norm": 67.51,
+          "cos_to_L63": 0.1766,
+          "logit_lens_top1": " symbol",
+          "logit_lens_p1": 0.0021,
+          "logit_lens_top3": [
+            " symbol",
+            "ched",
+            "..."
+          ],
+          "patchscopes": "is"
+        },
+        {
+          "layer": 21,
+          "norm": 72.76,
+          "cos_to_L63": 0.1785,
+          "logit_lens_top1": "pec",
+          "logit_lens_p1": 0.0027,
+          "logit_lens_top3": [
+            "pec",
+            "____",
+            "..."
+          ],
+          "patchscopes": "Si"
+        },
+        {
+          "layer": 22,
+          "norm": 77.55,
+          "cos_to_L63": 0.1768,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0031,
+          "logit_lens_top3": [
+            "...",
+            "____",
+            " m"
+          ],
+          "patchscopes": "Ss"
+        },
+        {
+          "layer": 23,
+          "norm": 76.6,
+          "cos_to_L63": 0.1784,
+          "logit_lens_top1": "____",
+          "logit_lens_p1": 0.0056,
+          "logit_lens_top3": [
+            "____",
+            "...",
+            "际"
+          ],
+          "patchscopes": "Cs"
+        },
+        {
+          "layer": 24,
+          "norm": 79.58,
+          "cos_to_L63": 0.1866,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0048,
+          "logit_lens_top3": [
+            "...",
+            "____",
+            "��"
+          ],
+          "patchscopes": "cas"
+        },
+        {
+          "layer": 25,
+          "norm": 84.38,
+          "cos_to_L63": 0.1982,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0038,
+          "logit_lens_top3": [
+            "...",
+            "____",
+            "��"
+          ],
+          "patchscopes": "As"
+        },
+        {
+          "layer": 26,
+          "norm": 94.39,
+          "cos_to_L63": 0.2003,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0057,
+          "logit_lens_top3": [
+            "...",
+            "\t",
+            " "
+          ],
+          "patchscopes": "Cs"
+        },
+        {
+          "layer": 27,
+          "norm": 90.92,
+          "cos_to_L63": 0.2039,
+          "logit_lens_top1": "符号",
+          "logit_lens_p1": 0.0016,
+          "logit_lens_top3": [
+            "符号",
+            "____",
+            "..."
+          ],
+          "patchscopes": "Cs"
+        },
+        {
+          "layer": 28,
+          "norm": 90.86,
+          "cos_to_L63": 0.2046,
+          "logit_lens_top1": "��",
+          "logit_lens_p1": 0.0016,
+          "logit_lens_top3": [
+            "��",
+            "____",
+            "符号"
+          ],
+          "patchscopes": "cs"
+        },
+        {
+          "layer": 29,
+          "norm": 93.16,
+          "cos_to_L63": 0.2134,
+          "logit_lens_top1": "____",
+          "logit_lens_p1": 0.0016,
+          "logit_lens_top3": [
+            "____",
+            "符号",
+            " –"
+          ],
+          "patchscopes": "Ss"
+        },
+        {
+          "layer": 30,
+          "norm": 98.52,
+          "cos_to_L63": 0.2116,
+          "logit_lens_top1": "\\n",
+          "logit_lens_p1": 0.0018,
+          "logit_lens_top3": [
+            "\\n",
+            "____",
+            "¿"
+          ],
+          "patchscopes": "Ss"
+        },
+        {
+          "layer": 31,
+          "norm": 95.47,
+          "cos_to_L63": 0.2161,
+          "logit_lens_top1": "____",
+          "logit_lens_p1": 0.0016,
+          "logit_lens_top3": [
+            "____",
+            "dami",
+            "\\n"
+          ],
+          "patchscopes": "Sd"
+        },
+        {
+          "layer": 32,
+          "norm": 96.45,
+          "cos_to_L63": 0.2156,
+          "logit_lens_top1": "____",
+          "logit_lens_p1": 0.0026,
+          "logit_lens_top3": [
+            "____",
+            " ____",
+            "¿"
+          ],
+          "patchscopes": "Sd"
+        },
+        {
+          "layer": 33,
+          "norm": 96.76,
+          "cos_to_L63": 0.2258,
+          "logit_lens_top1": "____",
+          "logit_lens_p1": 0.0055,
+          "logit_lens_top3": [
+            "____",
+            " ____",
+            "<u"
+          ],
+          "patchscopes": "sd"
+        },
+        {
+          "layer": 34,
+          "norm": 101.22,
+          "cos_to_L63": 0.2333,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0057,
+          "logit_lens_top3": [
+            "...",
+            "____",
+            "¿"
+          ],
+          "patchscopes": "Ss"
+        },
+        {
+          "layer": 35,
+          "norm": 98.27,
+          "cos_to_L63": 0.2472,
+          "logit_lens_top1": "____",
+          "logit_lens_p1": 0.0061,
+          "logit_lens_top3": [
+            "____",
+            "¿",
+            " ____"
+          ],
+          "patchscopes": "Sl"
+        },
+        {
+          "layer": 36,
+          "norm": 100.56,
+          "cos_to_L63": 0.2483,
+          "logit_lens_top1": "____",
+          "logit_lens_p1": 0.005,
+          "logit_lens_top3": [
+            "____",
+            "¿",
+            " ____"
+          ],
+          "patchscopes": "Sl"
+        },
+        {
+          "layer": 37,
+          "norm": 101.75,
+          "cos_to_L63": 0.2462,
+          "logit_lens_top1": "____",
+          "logit_lens_p1": 0.0028,
+          "logit_lens_top3": [
+            "____",
+            "¿",
+            "符号"
+          ],
+          "patchscopes": "Cls"
+        },
+        {
+          "layer": 38,
+          "norm": 100.65,
+          "cos_to_L63": 0.2528,
+          "logit_lens_top1": "____",
+          "logit_lens_p1": 0.0043,
+          "logit_lens_top3": [
+            "____",
+            "符号",
+            " ____"
+          ],
+          "patchscopes": "Sl"
+        },
+        {
+          "layer": 39,
+          "norm": 96.77,
+          "cos_to_L63": 0.2593,
+          "logit_lens_top1": " ____",
+          "logit_lens_p1": 0.0059,
+          "logit_lens_top3": [
+            " ____",
+            "____",
+            "符号"
+          ],
+          "patchscopes": "Sl"
+        },
+        {
+          "layer": 40,
+          "norm": 98.85,
+          "cos_to_L63": 0.2745,
+          "logit_lens_top1": "符号",
+          "logit_lens_p1": 0.0087,
+          "logit_lens_top3": [
+            "符号",
+            "缩写",
+            "ymbols"
+          ],
+          "patchscopes": "Smil"
+        },
+        {
+          "layer": 41,
+          "norm": 100.5,
+          "cos_to_L63": 0.2723,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0115,
+          "logit_lens_top3": [
+            "...",
+            "____",
+            " ____"
+          ],
+          "patchscopes": "Sams"
+        },
+        {
+          "layer": 42,
+          "norm": 104.86,
+          "cos_to_L63": 0.2828,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0264,
+          "logit_lens_top3": [
+            "...",
+            " ",
+            "____"
+          ],
+          "patchscopes": "MS"
+        },
+        {
+          "layer": 43,
+          "norm": 103.61,
+          "cos_to_L63": 0.2854,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0349,
+          "logit_lens_top3": [
+            "...",
+            "符号",
+            " ____"
+          ],
+          "patchscopes": "MS"
+        },
+        {
+          "layer": 44,
+          "norm": 107.47,
+          "cos_to_L63": 0.2939,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0499,
+          "logit_lens_top3": [
+            "...",
+            " ____",
+            "____"
+          ],
+          "patchscopes": "CES"
+        },
+        {
+          "layer": 45,
+          "norm": 114.79,
+          "cos_to_L63": 0.2984,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0728,
+          "logit_lens_top3": [
+            "...",
+            " ____",
+            "____"
+          ],
+          "patchscopes": "CES"
+        },
+        {
+          "layer": 46,
+          "norm": 121.79,
+          "cos_to_L63": 0.2994,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0844,
+          "logit_lens_top3": [
+            "...",
+            " ____",
+            "____"
+          ],
+          "patchscopes": ""
+        },
+        {
+          "layer": 47,
+          "norm": 124.94,
+          "cos_to_L63": 0.3028,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.1148,
+          "logit_lens_top3": [
+            "...",
+            "____",
+            " ____"
+          ],
+          "patchscopes": "ces"
+        },
+        {
+          "layer": 48,
+          "norm": 129.43,
+          "cos_to_L63": 0.3217,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.1562,
+          "logit_lens_top3": [
+            "...",
+            " ____",
+            "____"
+          ],
+          "patchscopes": "Comers"
+        },
+        {
+          "layer": 49,
+          "norm": 132.44,
+          "cos_to_L63": 0.3312,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.1627,
+          "logit_lens_top3": [
+            "...",
+            "来源于",
+            "…"
+          ],
+          "patchscopes": "Cs"
+        },
+        {
+          "layer": 50,
+          "norm": 145.99,
+          "cos_to_L63": 0.3554,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.2708,
+          "logit_lens_top3": [
+            "...",
+            "来源于",
+            "…"
+          ],
+          "patchscopes": "Comms"
+        },
+        {
+          "layer": 51,
+          "norm": 158.28,
+          "cos_to_L63": 0.3762,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.108,
+          "logit_lens_top3": [
+            "...",
+            "____",
+            "…"
+          ],
+          "patchscopes": "Commerc"
+        },
+        {
+          "layer": 52,
+          "norm": 169.2,
+          "cos_to_L63": 0.4031,
+          "logit_lens_top1": "____",
+          "logit_lens_p1": 0.1035,
+          "logit_lens_top3": [
+            "____",
+            "...",
+            " ____"
+          ],
+          "patchscopes": "Comms"
+        },
+        {
+          "layer": 53,
+          "norm": 183.45,
+          "cos_to_L63": 0.4256,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.1235,
+          "logit_lens_top3": [
+            "...",
+            "来源于",
+            " ____"
+          ],
+          "patchscopes": "Comms"
+        },
+        {
+          "layer": 54,
+          "norm": 202.42,
+          "cos_to_L63": 0.4445,
+          "logit_lens_top1": " derived",
+          "logit_lens_p1": 0.5389,
+          "logit_lens_top3": [
+            " derived",
+            "来源于",
+            "derived"
+          ],
+          "patchscopes": "Comms"
+        },
+        {
+          "layer": 55,
+          "norm": 215.8,
+          "cos_to_L63": 0.4753,
+          "logit_lens_top1": " derived",
+          "logit_lens_p1": 0.5506,
+          "logit_lens_top3": [
+            " derived",
+            "来源于",
+            "derived"
+          ],
+          "patchscopes": "Comms"
+        },
+        {
+          "layer": 56,
+          "norm": 223.84,
+          "cos_to_L63": 0.4989,
+          "logit_lens_top1": " derived",
+          "logit_lens_p1": 0.6399,
+          "logit_lens_top3": [
+            " derived",
+            "来源于",
+            "金的"
+          ],
+          "patchscopes": "Com"
+        },
+        {
+          "layer": 57,
+          "norm": 237.91,
+          "cos_to_L63": 0.5247,
+          "logit_lens_top1": " derived",
+          "logit_lens_p1": 0.7992,
+          "logit_lens_top3": [
+            " derived",
+            "derived",
+            " Derived"
+          ],
+          "patchscopes": "Com"
+        },
+        {
+          "layer": 58,
+          "norm": 265.83,
+          "cos_to_L63": 0.5264,
+          "logit_lens_top1": " derived",
+          "logit_lens_p1": 0.5913,
+          "logit_lens_top3": [
+            " derived",
+            " Au",
+            "Au"
+          ],
+          "patchscopes": "Cs"
+        },
+        {
+          "layer": 59,
+          "norm": 263.88,
+          "cos_to_L63": 0.5678,
+          "logit_lens_top1": " derived",
+          "logit_lens_p1": 0.6764,
+          "logit_lens_top3": [
+            " derived",
+            " Au",
+            "Au"
+          ],
+          "patchscopes": "cms"
+        },
+        {
+          "layer": 60,
+          "norm": 294.41,
+          "cos_to_L63": 0.5891,
+          "logit_lens_top1": " derived",
+          "logit_lens_p1": 0.5153,
+          "logit_lens_top3": [
+            " derived",
+            " Au",
+            " gold"
+          ],
+          "patchscopes": "cs"
+        },
+        {
+          "layer": 61,
+          "norm": 325.06,
+          "cos_to_L63": 0.6331,
+          "logit_lens_top1": " Au",
+          "logit_lens_p1": 0.8975,
+          "logit_lens_top3": [
+            " Au",
+            "Au",
+            " derived"
+          ],
+          "patchscopes": "cs"
+        },
+        {
+          "layer": 62,
+          "norm": 378.21,
+          "cos_to_L63": 0.7155,
+          "logit_lens_top1": " Au",
+          "logit_lens_p1": 0.986,
+          "logit_lens_top3": [
+            " Au",
+            "Au",
+            " AU"
+          ],
+          "patchscopes": "cs"
+        },
+        {
+          "layer": 63,
+          "norm": 522.16,
+          "cos_to_L63": 1.0,
+          "logit_lens_top1": " Au",
+          "logit_lens_p1": 0.2622,
+          "logit_lens_top3": [
+            " Au",
+            ":",
+            "\n\n"
+          ],
+          "patchscopes": "->"
+        }
+      ]
+    },
+    {
+      "id": "EN_Einstein",
+      "prompt": "Albert Einstein was born in the country of",
+      "targets": [
+        "Germany",
+        "German",
+        "Ulm",
+        "Switzerland"
+      ],
+      "first_logit_lens_hit_layer": 59,
+      "first_patchscopes_hit_layer": null,
+      "layers": [
+        {
+          "layer": 0,
+          "norm": 11.2,
+          "cos_to_L63": 0.0985,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0126,
+          "logit_lens_top3": [
+            " ",
+            ".",
+            ","
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 1,
+          "norm": 13.81,
+          "cos_to_L63": 0.1035,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0137,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " ("
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 2,
+          "norm": 13.06,
+          "cos_to_L63": 0.1088,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0141,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            "..."
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 3,
+          "norm": 21.19,
+          "cos_to_L63": 0.1079,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.014,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            "..."
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 4,
+          "norm": 23.55,
+          "cos_to_L63": 0.1099,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0184,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            ","
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 5,
+          "norm": 25.27,
+          "cos_to_L63": 0.1117,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0112,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            "..."
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 6,
+          "norm": 25.76,
+          "cos_to_L63": 0.1292,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0116,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            "..."
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 7,
+          "norm": 33.43,
+          "cos_to_L63": 0.1262,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0117,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " ("
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 8,
+          "norm": 37.95,
+          "cos_to_L63": 0.1268,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0135,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " ("
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 9,
+          "norm": 42.24,
+          "cos_to_L63": 0.1294,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0119,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " ("
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 10,
+          "norm": 43.11,
+          "cos_to_L63": 0.1332,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0146,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " ("
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 11,
+          "norm": 47.6,
+          "cos_to_L63": 0.1358,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0145,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " ("
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 12,
+          "norm": 49.12,
+          "cos_to_L63": 0.1372,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0134,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " ("
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 13,
+          "norm": 51.16,
+          "cos_to_L63": 0.1376,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.019,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            "-"
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 14,
+          "norm": 51.96,
+          "cos_to_L63": 0.1479,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0232,
+          "logit_lens_top3": [
+            " ",
+            "-",
+            ","
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 15,
+          "norm": 55.88,
+          "cos_to_L63": 0.1433,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.014,
+          "logit_lens_top3": [
+            " ",
+            "-",
+            ","
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 16,
+          "norm": 59.19,
+          "cos_to_L63": 0.1407,
+          "logit_lens_top1": "-",
+          "logit_lens_p1": 0.0152,
+          "logit_lens_top3": [
+            "-",
+            " ",
+            ","
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 17,
+          "norm": 60.84,
+          "cos_to_L63": 0.1494,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0276,
+          "logit_lens_top3": [
+            " ",
+            "-",
+            ","
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 18,
+          "norm": 59.49,
+          "cos_to_L63": 0.1603,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0166,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " ("
+          ],
+          "patchscopes": "of"
+        },
+        {
+          "layer": 19,
+          "norm": 58.31,
+          "cos_to_L63": 0.1691,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0195,
+          "logit_lens_top3": [
+            " ",
+            " \"",
+            " ("
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 20,
+          "norm": 56.57,
+          "cos_to_L63": 0.1715,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.063,
+          "logit_lens_top3": [
+            " ",
+            " A",
+            "l"
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 21,
+          "norm": 61.2,
+          "cos_to_L63": 0.1686,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0818,
+          "logit_lens_top3": [
+            " ",
+            " A",
+            "l"
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 22,
+          "norm": 63.81,
+          "cos_to_L63": 0.1682,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0601,
+          "logit_lens_top3": [
+            " ",
+            " A",
+            " \""
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 23,
+          "norm": 63.38,
+          "cos_to_L63": 0.1689,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0196,
+          "logit_lens_top3": [
+            " ",
+            " A",
+            ","
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 24,
+          "norm": 66.95,
+          "cos_to_L63": 0.1719,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.031,
+          "logit_lens_top3": [
+            " ",
+            "...",
+            " A"
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 25,
+          "norm": 71.95,
+          "cos_to_L63": 0.1732,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0172,
+          "logit_lens_top3": [
+            " ",
+            " A",
+            " **"
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 26,
+          "norm": 76.87,
+          "cos_to_L63": 0.1773,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0271,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " A"
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 27,
+          "norm": 74.61,
+          "cos_to_L63": 0.1742,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0324,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " A"
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 28,
+          "norm": 74.73,
+          "cos_to_L63": 0.1793,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0196,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " A"
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 29,
+          "norm": 77.03,
+          "cos_to_L63": 0.1786,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0289,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            " A"
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 30,
+          "norm": 76.95,
+          "cos_to_L63": 0.1827,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0191,
+          "logit_lens_top3": [
+            " ",
+            ",",
+            "..."
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 31,
+          "norm": 76.87,
+          "cos_to_L63": 0.1782,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.016,
+          "logit_lens_top3": [
+            "...",
+            " ",
+            ","
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 32,
+          "norm": 76.51,
+          "cos_to_L63": 0.1886,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.021,
+          "logit_lens_top3": [
+            "...",
+            " ",
+            "「"
+          ],
+          "patchscopes": "Country"
+        },
+        {
+          "layer": 33,
+          "norm": 77.28,
+          "cos_to_L63": 0.1968,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0304,
+          "logit_lens_top3": [
+            "...",
+            " ",
+            " A"
+          ],
+          "patchscopes": "Country"
+        },
+        {
+          "layer": 34,
+          "norm": 77.48,
+          "cos_to_L63": 0.2119,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.057,
+          "logit_lens_top3": [
+            "...",
+            " ",
+            " A"
+          ],
+          "patchscopes": "Country"
+        },
+        {
+          "layer": 35,
+          "norm": 78.54,
+          "cos_to_L63": 0.214,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0468,
+          "logit_lens_top3": [
+            "...",
+            " A",
+            " "
+          ],
+          "patchscopes": "Country"
+        },
+        {
+          "layer": 36,
+          "norm": 75.93,
+          "cos_to_L63": 0.2245,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.017,
+          "logit_lens_top3": [
+            "...",
+            " \\\"",
+            " U"
+          ],
+          "patchscopes": "Country"
+        },
+        {
+          "layer": 37,
+          "norm": 75.69,
+          "cos_to_L63": 0.228,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0113,
+          "logit_lens_top3": [
+            "...",
+            " ____",
+            " A"
+          ],
+          "patchscopes": "Country"
+        },
+        {
+          "layer": 38,
+          "norm": 75.61,
+          "cos_to_L63": 0.2288,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0131,
+          "logit_lens_top3": [
+            "...",
+            " \\\"",
+            ","
+          ],
+          "patchscopes": "Country"
+        },
+        {
+          "layer": 39,
+          "norm": 74.1,
+          "cos_to_L63": 0.2354,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0107,
+          "logit_lens_top3": [
+            "...",
+            " \\\"",
+            " '"
+          ],
+          "patchscopes": "Country"
+        },
+        {
+          "layer": 40,
+          "norm": 74.38,
+          "cos_to_L63": 0.239,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0236,
+          "logit_lens_top3": [
+            "...",
+            " '",
+            " \\\""
+          ],
+          "patchscopes": "Country"
+        },
+        {
+          "layer": 41,
+          "norm": 78.65,
+          "cos_to_L63": 0.2433,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.038,
+          "logit_lens_top3": [
+            "...",
+            "od",
+            "A"
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 42,
+          "norm": 85.47,
+          "cos_to_L63": 0.2415,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0453,
+          "logit_lens_top3": [
+            "...",
+            " \\\"",
+            "A"
+          ],
+          "patchscopes": "C"
+        },
+        {
+          "layer": 43,
+          "norm": 89.17,
+          "cos_to_L63": 0.2356,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0346,
+          "logit_lens_top3": [
+            "...",
+            " U",
+            " \\\""
+          ],
+          "patchscopes": "country"
+        },
+        {
+          "layer": 44,
+          "norm": 95.14,
+          "cos_to_L63": 0.2481,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0467,
+          "logit_lens_top3": [
+            "...",
+            " \\\"",
+            " ______"
+          ],
+          "patchscopes": "Country"
+        },
+        {
+          "layer": 45,
+          "norm": 99.45,
+          "cos_to_L63": 0.2534,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.046,
+          "logit_lens_top3": [
+            "...",
+            " ______",
+            " \\\""
+          ],
+          "patchscopes": "Country"
+        },
+        {
+          "layer": 46,
+          "norm": 104.21,
+          "cos_to_L63": 0.2598,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.053,
+          "logit_lens_top3": [
+            "...",
+            "<u",
+            "____"
+          ],
+          "patchscopes": "Country"
+        },
+        {
+          "layer": 47,
+          "norm": 104.84,
+          "cos_to_L63": 0.2624,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0468,
+          "logit_lens_top3": [
+            "...",
+            "____",
+            " ______"
+          ],
+          "patchscopes": "Company"
+        },
+        {
+          "layer": 48,
+          "norm": 109.12,
+          "cos_to_L63": 0.2725,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0584,
+          "logit_lens_top3": [
+            "...",
+            "rove",
+            " \\\""
+          ],
+          "patchscopes": "Company"
+        },
+        {
+          "layer": 49,
+          "norm": 111.95,
+          "cos_to_L63": 0.2956,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0394,
+          "logit_lens_top3": [
+            "...",
+            " ____",
+            "rove"
+          ],
+          "patchscopes": "Country"
+        },
+        {
+          "layer": 50,
+          "norm": 125.5,
+          "cos_to_L63": 0.3263,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0393,
+          "logit_lens_top3": [
+            "...",
+            " ____",
+            " \\\""
+          ],
+          "patchscopes": "Company"
+        },
+        {
+          "layer": 51,
+          "norm": 134.81,
+          "cos_to_L63": 0.3465,
+          "logit_lens_top1": " ____",
+          "logit_lens_p1": 0.0286,
+          "logit_lens_top3": [
+            " ____",
+            " ______",
+            "..."
+          ],
+          "patchscopes": "Company"
+        },
+        {
+          "layer": 52,
+          "norm": 147.34,
+          "cos_to_L63": 0.3737,
+          "logit_lens_top1": " ______",
+          "logit_lens_p1": 0.031,
+          "logit_lens_top3": [
+            " ______",
+            " ____",
+            "日出生"
+          ],
+          "patchscopes": "Countries"
+        },
+        {
+          "layer": 53,
+          "norm": 158.81,
+          "cos_to_L63": 0.3957,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0475,
+          "logit_lens_top3": [
+            "...",
+            " ____",
+            " ______"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 54,
+          "norm": 177.79,
+          "cos_to_L63": 0.407,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.3856,
+          "logit_lens_top3": [
+            "...",
+            " birth",
+            "____"
+          ],
+          "patchscopes": "Compus"
+        },
+        {
+          "layer": 55,
+          "norm": 187.52,
+          "cos_to_L63": 0.4367,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.2369,
+          "logit_lens_top3": [
+            "...",
+            " birth",
+            "出生"
+          ],
+          "patchscopes": "Systems"
+        },
+        {
+          "layer": 56,
+          "norm": 201.85,
+          "cos_to_L63": 0.4693,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.271,
+          "logit_lens_top3": [
+            "...",
+            " today",
+            " Germany"
+          ],
+          "patchscopes": "Paris"
+        },
+        {
+          "layer": 57,
+          "norm": 220.96,
+          "cos_to_L63": 0.4895,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.1996,
+          "logit_lens_top3": [
+            "...",
+            " what",
+            "____"
+          ],
+          "patchscopes": "Paris"
+        },
+        {
+          "layer": 58,
+          "norm": 283.9,
+          "cos_to_L63": 0.4499,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.3707,
+          "logit_lens_top3": [
+            "...",
+            " Germany",
+            " German"
+          ],
+          "patchscopes": "5"
+        },
+        {
+          "layer": 59,
+          "norm": 260.96,
+          "cos_to_L63": 0.5172,
+          "logit_lens_top1": " Germany",
+          "logit_lens_p1": 0.6352,
+          "logit_lens_top3": [
+            " Germany",
+            "...",
+            "德国"
+          ],
+          "patchscopes": "5"
+        },
+        {
+          "layer": 60,
+          "norm": 297.4,
+          "cos_to_L63": 0.5305,
+          "logit_lens_top1": " Germany",
+          "logit_lens_p1": 0.4291,
+          "logit_lens_top3": [
+            " Germany",
+            "...",
+            " German"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 61,
+          "norm": 324.69,
+          "cos_to_L63": 0.5785,
+          "logit_lens_top1": " Germany",
+          "logit_lens_p1": 0.5139,
+          "logit_lens_top3": [
+            " Germany",
+            " what",
+            " German"
+          ],
+          "patchscopes": "cAmes"
+        },
+        {
+          "layer": 62,
+          "norm": 383.46,
+          "cos_to_L63": 0.6822,
+          "logit_lens_top1": " Germany",
+          "logit_lens_p1": 0.6251,
+          "logit_lens_top3": [
+            " Germany",
+            " what",
+            " German"
+          ],
+          "patchscopes": "1"
+        },
+        {
+          "layer": 63,
+          "norm": 481.99,
+          "cos_to_L63": 1.0,
+          "logit_lens_top1": " Germany",
+          "logit_lens_p1": 0.2372,
+          "logit_lens_top3": [
+            " Germany",
+            "\n",
+            " what"
+          ],
+          "patchscopes": "1135"
+        }
+      ]
+    },
+    {
+      "id": "EN_Math",
+      "prompt": "12 + 15 equals",
+      "targets": [
+        "27",
+        "twenty"
+      ],
+      "first_logit_lens_hit_layer": null,
+      "first_patchscopes_hit_layer": null,
+      "layers": [
+        {
+          "layer": 0,
+          "norm": 14.31,
+          "cos_to_L63": 0.1772,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0172,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            "."
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 1,
+          "norm": 16.56,
+          "cos_to_L63": 0.1819,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0214,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            ","
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 2,
+          "norm": 17.46,
+          "cos_to_L63": 0.193,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0193,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            ","
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 3,
+          "norm": 27.78,
+          "cos_to_L63": 0.1898,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0293,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            "!"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 4,
+          "norm": 29.94,
+          "cos_to_L63": 0.1872,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0349,
+          "logit_lens_top3": [
+            " ",
+            " (",
+            "!"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 5,
+          "norm": 32.79,
+          "cos_to_L63": 0.1914,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0206,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            " ("
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 6,
+          "norm": 36.28,
+          "cos_to_L63": 0.1942,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.019,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            " ("
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 7,
+          "norm": 45.02,
+          "cos_to_L63": 0.1976,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0215,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            "."
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 8,
+          "norm": 49.55,
+          "cos_to_L63": 0.1976,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0252,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            "."
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 9,
+          "norm": 52.95,
+          "cos_to_L63": 0.1981,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0156,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            "."
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 10,
+          "norm": 54.01,
+          "cos_to_L63": 0.2035,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0141,
+          "logit_lens_top3": [
+            " ",
+            ".",
+            "!"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 11,
+          "norm": 58.03,
+          "cos_to_L63": 0.2074,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0096,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            "."
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 12,
+          "norm": 59.94,
+          "cos_to_L63": 0.2097,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0056,
+          "logit_lens_top3": [
+            " ",
+            "!",
+            "."
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 13,
+          "norm": 62.67,
+          "cos_to_L63": 0.2102,
+          "logit_lens_top1": "!",
+          "logit_lens_p1": 0.002,
+          "logit_lens_top3": [
+            "!",
+            " ",
+            "_"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 14,
+          "norm": 64.8,
+          "cos_to_L63": 0.2074,
+          "logit_lens_top1": "!",
+          "logit_lens_p1": 0.0018,
+          "logit_lens_top3": [
+            "!",
+            "?",
+            "__"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 15,
+          "norm": 69.88,
+          "cos_to_L63": 0.211,
+          "logit_lens_top1": "!",
+          "logit_lens_p1": 0.0025,
+          "logit_lens_top3": [
+            "!",
+            "?",
+            "_"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 16,
+          "norm": 73.53,
+          "cos_to_L63": 0.2147,
+          "logit_lens_top1": "!",
+          "logit_lens_p1": 0.0028,
+          "logit_lens_top3": [
+            "!",
+            "__",
+            "_"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 17,
+          "norm": 74.77,
+          "cos_to_L63": 0.2177,
+          "logit_lens_top1": "?",
+          "logit_lens_p1": 0.0033,
+          "logit_lens_top3": [
+            "?",
+            "!",
+            "s"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 18,
+          "norm": 74.18,
+          "cos_to_L63": 0.2191,
+          "logit_lens_top1": "__",
+          "logit_lens_p1": 0.0035,
+          "logit_lens_top3": [
+            "__",
+            "?",
+            " "
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 19,
+          "norm": 71.1,
+          "cos_to_L63": 0.2207,
+          "logit_lens_top1": "__",
+          "logit_lens_p1": 0.0037,
+          "logit_lens_top3": [
+            "__",
+            "es",
+            "ation"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 20,
+          "norm": 70.37,
+          "cos_to_L63": 0.2144,
+          "logit_lens_top1": ".hasOwnProperty",
+          "logit_lens_p1": 0.0041,
+          "logit_lens_top3": [
+            ".hasOwnProperty",
+            "ation",
+            "#!"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 21,
+          "norm": 76.69,
+          "cos_to_L63": 0.2153,
+          "logit_lens_top1": "es",
+          "logit_lens_p1": 0.0032,
+          "logit_lens_top3": [
+            "es",
+            " .",
+            " ac"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 22,
+          "norm": 82.94,
+          "cos_to_L63": 0.2218,
+          "logit_lens_top1": "es",
+          "logit_lens_p1": 0.0025,
+          "logit_lens_top3": [
+            "es",
+            ".hasOwnProperty",
+            " what"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 23,
+          "norm": 80.28,
+          "cos_to_L63": 0.2302,
+          "logit_lens_top1": "附",
+          "logit_lens_p1": 0.0018,
+          "logit_lens_top3": [
+            "附",
+            " what",
+            "es"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 24,
+          "norm": 83.7,
+          "cos_to_L63": 0.2348,
+          "logit_lens_top1": "附",
+          "logit_lens_p1": 0.0029,
+          "logit_lens_top3": [
+            "附",
+            "?",
+            "#!"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 25,
+          "norm": 87.75,
+          "cos_to_L63": 0.2386,
+          "logit_lens_top1": "oci",
+          "logit_lens_p1": 0.0025,
+          "logit_lens_top3": [
+            "oci",
+            "?",
+            " "
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 26,
+          "norm": 96.44,
+          "cos_to_L63": 0.2439,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0048,
+          "logit_lens_top3": [
+            " ",
+            "?",
+            "  \n"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 27,
+          "norm": 92.37,
+          "cos_to_L63": 0.2511,
+          "logit_lens_top1": "?",
+          "logit_lens_p1": 0.0031,
+          "logit_lens_top3": [
+            "?",
+            " what",
+            " "
+          ],
+          "patchscopes": "dles"
+        },
+        {
+          "layer": 28,
+          "norm": 92.26,
+          "cos_to_L63": 0.2543,
+          "logit_lens_top1": "?",
+          "logit_lens_p1": 0.0036,
+          "logit_lens_top3": [
+            "?",
+            " what",
+            "什么"
+          ],
+          "patchscopes": "dells"
+        },
+        {
+          "layer": 29,
+          "norm": 95.2,
+          "cos_to_L63": 0.2534,
+          "logit_lens_top1": "?",
+          "logit_lens_p1": 0.0045,
+          "logit_lens_top3": [
+            "?",
+            " ",
+            "�"
+          ],
+          "patchscopes": "Dels"
+        },
+        {
+          "layer": 30,
+          "norm": 100.91,
+          "cos_to_L63": 0.2526,
+          "logit_lens_top1": "什么",
+          "logit_lens_p1": 0.0035,
+          "logit_lens_top3": [
+            "什么",
+            " ",
+            "?"
+          ],
+          "patchscopes": "dells"
+        },
+        {
+          "layer": 31,
+          "norm": 95.01,
+          "cos_to_L63": 0.262,
+          "logit_lens_top1": "什么",
+          "logit_lens_p1": 0.0047,
+          "logit_lens_top3": [
+            "什么",
+            " ",
+            "?"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 32,
+          "norm": 91.61,
+          "cos_to_L63": 0.2635,
+          "logit_lens_top1": "什么",
+          "logit_lens_p1": 0.0048,
+          "logit_lens_top3": [
+            "什么",
+            " ",
+            " what"
+          ],
+          "patchscopes": "Dels"
+        },
+        {
+          "layer": 33,
+          "norm": 90.57,
+          "cos_to_L63": 0.2683,
+          "logit_lens_top1": "什么",
+          "logit_lens_p1": 0.0072,
+          "logit_lens_top3": [
+            "什么",
+            " ____",
+            " what"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 34,
+          "norm": 96.45,
+          "cos_to_L63": 0.2718,
+          "logit_lens_top1": " ",
+          "logit_lens_p1": 0.0109,
+          "logit_lens_top3": [
+            " ",
+            "什么",
+            " ____"
+          ],
+          "patchscopes": "Delns"
+        },
+        {
+          "layer": 35,
+          "norm": 89.47,
+          "cos_to_L63": 0.2801,
+          "logit_lens_top1": " ____",
+          "logit_lens_p1": 0.0173,
+          "logit_lens_top3": [
+            " ____",
+            "什么",
+            "多少"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 36,
+          "norm": 91.91,
+          "cos_to_L63": 0.2807,
+          "logit_lens_top1": "什么",
+          "logit_lens_p1": 0.0093,
+          "logit_lens_top3": [
+            "什么",
+            "____",
+            "__"
+          ],
+          "patchscopes": "1135"
+        },
+        {
+          "layer": 37,
+          "norm": 95.37,
+          "cos_to_L63": 0.2839,
+          "logit_lens_top1": "什么",
+          "logit_lens_p1": 0.0106,
+          "logit_lens_top3": [
+            "什么",
+            " ____",
+            "多少"
+          ],
+          "patchscopes": "1"
+        },
+        {
+          "layer": 38,
+          "norm": 101.69,
+          "cos_to_L63": 0.2872,
+          "logit_lens_top1": "什么",
+          "logit_lens_p1": 0.0231,
+          "logit_lens_top3": [
+            "什么",
+            "?",
+            " "
+          ],
+          "patchscopes": "1"
+        },
+        {
+          "layer": 39,
+          "norm": 99.32,
+          "cos_to_L63": 0.2903,
+          "logit_lens_top1": "什么",
+          "logit_lens_p1": 0.0206,
+          "logit_lens_top3": [
+            "什么",
+            "?",
+            " what"
+          ],
+          "patchscopes": "1"
+        },
+        {
+          "layer": 40,
+          "norm": 98.18,
+          "cos_to_L63": 0.2964,
+          "logit_lens_top1": "什么",
+          "logit_lens_p1": 0.0285,
+          "logit_lens_top3": [
+            "什么",
+            "?",
+            "..."
+          ],
+          "patchscopes": "D"
+        },
+        {
+          "layer": 41,
+          "norm": 99.22,
+          "cos_to_L63": 0.2991,
+          "logit_lens_top1": "什么",
+          "logit_lens_p1": 0.0227,
+          "logit_lens_top3": [
+            "什么",
+            "?",
+            "..."
+          ],
+          "patchscopes": "D"
+        },
+        {
+          "layer": 42,
+          "norm": 103.45,
+          "cos_to_L63": 0.3001,
+          "logit_lens_top1": "什么",
+          "logit_lens_p1": 0.0175,
+          "logit_lens_top3": [
+            "什么",
+            "...",
+            "?"
+          ],
+          "patchscopes": "D"
+        },
+        {
+          "layer": 43,
+          "norm": 103.81,
+          "cos_to_L63": 0.3051,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0268,
+          "logit_lens_top3": [
+            "...",
+            "什么",
+            "?"
+          ],
+          "patchscopes": "Duns"
+        },
+        {
+          "layer": 44,
+          "norm": 106.02,
+          "cos_to_L63": 0.3082,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0298,
+          "logit_lens_top3": [
+            "...",
+            "什么",
+            "\\n"
+          ],
+          "patchscopes": "Dons"
+        },
+        {
+          "layer": 45,
+          "norm": 108.41,
+          "cos_to_L63": 0.3029,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0607,
+          "logit_lens_top3": [
+            "...",
+            "什么",
+            " ____"
+          ],
+          "patchscopes": "D"
+        },
+        {
+          "layer": 46,
+          "norm": 116.57,
+          "cos_to_L63": 0.3032,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0407,
+          "logit_lens_top3": [
+            "...",
+            "什么",
+            " ____"
+          ],
+          "patchscopes": "D"
+        },
+        {
+          "layer": 47,
+          "norm": 120.4,
+          "cos_to_L63": 0.3135,
+          "logit_lens_top1": "...",
+          "logit_lens_p1": 0.0761,
+          "logit_lens_top3": [
+            "...",
+            "什么",
+            "多少"
+          ],
+          "patchscopes": "D"
+        },
+        {
+          "layer": 48,
+          "norm": 122.98,
+          "cos_to_L63": 0.3188,
+          "logit_lens_top1": " ____",
+          "logit_lens_p1": 0.0185,
+          "logit_lens_top3": [
+            " ____",
+            "什么",
+            "..."
+          ],
+          "patchscopes": "D"
+        },
+        {
+          "layer": 49,
+          "norm": 132.92,
+          "cos_to_L63": 0.3229,
+          "logit_lens_top1": "多少",
+          "logit_lens_p1": 0.0376,
+          "logit_lens_top3": [
+            "多少",
+            "什么",
+            "什么意思"
+          ],
+          "patchscopes": "D"
+        },
+        {
+          "layer": 50,
+          "norm": 147.19,
+          "cos_to_L63": 0.3417,
+          "logit_lens_top1": "多少",
+          "logit_lens_p1": 0.1375,
+          "logit_lens_top3": [
+            "多少",
+            "什么意思",
+            "什么"
+          ],
+          "patchscopes": "D"
+        },
+        {
+          "layer": 51,
+          "norm": 160.24,
+          "cos_to_L63": 0.3546,
+          "logit_lens_top1": "多少",
+          "logit_lens_p1": 0.2602,
+          "logit_lens_top3": [
+            "多少",
+            "什么意思",
+            "什么"
+          ],
+          "patchscopes": "ds"
+        },
+        {
+          "layer": 52,
+          "norm": 169.65,
+          "cos_to_L63": 0.3687,
+          "logit_lens_top1": "多少",
+          "logit_lens_p1": 0.2595,
+          "logit_lens_top3": [
+            "多少",
+            "什么意思",
+            "什么"
+          ],
+          "patchscopes": "qs"
+        },
+        {
+          "layer": 53,
+          "norm": 184.79,
+          "cos_to_L63": 0.3907,
+          "logit_lens_top1": "多少",
+          "logit_lens_p1": 0.3375,
+          "logit_lens_top3": [
+            "多少",
+            "什么",
+            "什么意思"
+          ],
+          "patchscopes": "lns"
+        },
+        {
+          "layer": 54,
+          "norm": 202.4,
+          "cos_to_L63": 0.4164,
+          "logit_lens_top1": "什么",
+          "logit_lens_p1": 0.4657,
+          "logit_lens_top3": [
+            "什么",
+            "多少",
+            "什么意思"
+          ],
+          "patchscopes": "els"
+        },
+        {
+          "layer": 55,
+          "norm": 208.75,
+          "cos_to_L63": 0.4353,
+          "logit_lens_top1": "什么",
+          "logit_lens_p1": 0.5525,
+          "logit_lens_top3": [
+            "什么",
+            "多少",
+            "什么意思"
+          ],
+          "patchscopes": "els"
+        },
+        {
+          "layer": 56,
+          "norm": 223.61,
+          "cos_to_L63": 0.4647,
+          "logit_lens_top1": "什么",
+          "logit_lens_p1": 0.5198,
+          "logit_lens_top3": [
+            "什么",
+            "多少",
+            " what"
+          ],
+          "patchscopes": "els"
+        },
+        {
+          "layer": 57,
+          "norm": 235.93,
+          "cos_to_L63": 0.4785,
+          "logit_lens_top1": "多少",
+          "logit_lens_p1": 0.7769,
+          "logit_lens_top3": [
+            "多少",
+            "什么",
+            " what"
+          ],
+          "patchscopes": "els"
+        },
+        {
+          "layer": 58,
+          "norm": 257.12,
+          "cos_to_L63": 0.4827,
+          "logit_lens_top1": "多少",
+          "logit_lens_p1": 0.6732,
+          "logit_lens_top3": [
+            "多少",
+            " what",
+            "什么"
+          ],
+          "patchscopes": "els"
+        },
+        {
+          "layer": 59,
+          "norm": 263.9,
+          "cos_to_L63": 0.505,
+          "logit_lens_top1": "多少",
+          "logit_lens_p1": 0.719,
+          "logit_lens_top3": [
+            "多少",
+            " what",
+            "什么"
+          ],
+          "patchscopes": "els"
+        },
+        {
+          "layer": 60,
+          "norm": 298.82,
+          "cos_to_L63": 0.5267,
+          "logit_lens_top1": "多少",
+          "logit_lens_p1": 0.4539,
+          "logit_lens_top3": [
+            "多少",
+            " what",
+            "什么"
+          ],
+          "patchscopes": "els"
+        },
+        {
+          "layer": 61,
+          "norm": 323.97,
+          "cos_to_L63": 0.5594,
+          "logit_lens_top1": " what",
+          "logit_lens_p1": 0.7924,
+          "logit_lens_top3": [
+            " what",
+            "?",
+            "多少"
+          ],
+          "patchscopes": "equals"
+        },
+        {
+          "layer": 62,
+          "norm": 383.83,
+          "cos_to_L63": 0.6377,
+          "logit_lens_top1": " what",
+          "logit_lens_p1": 0.6964,
+          "logit_lens_top3": [
+            " what",
+            "?",
+            " "
+          ],
+          "patchscopes": "ems"
+        },
+        {
+          "layer": 63,
+          "norm": 524.52,
+          "cos_to_L63": 1.0,
+          "logit_lens_top1": "?",
+          "logit_lens_p1": 0.2586,
+          "logit_lens_top3": [
+            "?",
+            " what",
+            " "
+          ],
+          "patchscopes": ""
+        }
+      ]
+    }
+  ],
+  "interior_neuron_twins": [
+    {
+      "layer": 4,
+      "top_twin_pairs": [
+        {
+          "neuron_a": 419,
+          "neuron_b": 2094,
+          "down_cos": 0.6367,
+          "patchscopes_a": "1135",
+          "patchscopes_b": "1135",
+          "logit_lens_a": [
+            "raz",
+            " Bounty",
+            "arent"
+          ],
+          "logit_lens_b": [
+            "uild",
+            "-addons",
+            "=sys"
+          ]
+        },
+        {
+          "neuron_a": 5967,
+          "neuron_b": 10437,
+          "down_cos": 0.5923,
+          "patchscopes_a": "1135",
+          "patchscopes_b": "1135",
+          "logit_lens_a": [
+            "BIT",
+            "рои",
+            "克尔"
+          ],
+          "logit_lens_b": [
+            "suspend",
+            "mos",
+            "经管"
+          ]
+        },
+        {
+          "neuron_a": 3498,
+          "neuron_b": 4983,
+          "down_cos": 0.4485,
+          "patchscopes_a": "1135",
+          "patchscopes_b": "1135",
+          "logit_lens_a": [
+            "anu",
+            "pk",
+            "生产加工"
+          ],
+          "logit_lens_b": [
+            "روج",
+            "道远",
+            "alfa"
+          ]
+        },
+        {
+          "neuron_a": 1773,
+          "neuron_b": 4367,
+          "down_cos": 0.4309,
+          "patchscopes_a": "hawds",
+          "patchscopes_b": "as",
+          "logit_lens_a": [
+            "|array",
+            "这个东西",
+            "向党"
+          ],
+          "logit_lens_b": [
+            "�",
+            "髄",
+            "빈"
+          ]
+        }
+      ]
+    },
+    {
+      "layer": 12,
+      "top_twin_pairs": [
+        {
+          "neuron_a": 8247,
+          "neuron_b": 17297,
+          "down_cos": 0.6519,
+          "patchscopes_a": "1135",
+          "patchscopes_b": "1135",
+          "logit_lens_a": [
+            "ersp",
+            "ртом",
+            "বাদ"
+          ],
+          "logit_lens_b": [
+            "rotn",
+            "erven",
+            "新加坡"
+          ]
+        },
+        {
+          "neuron_a": 3084,
+          "neuron_b": 15372,
+          "down_cos": 0.5142,
+          "patchscopes_a": "1135",
+          "patchscopes_b": "1111",
+          "logit_lens_a": [
+            "傻傻",
+            "icu",
+            "ellone"
+          ],
+          "logit_lens_b": [
+            "眼看",
+            "传媒有限公司",
+            "赚到"
+          ]
+        },
+        {
+          "neuron_a": 3475,
+          "neuron_b": 15763,
+          "down_cos": 0.4861,
+          "patchscopes_a": "does",
+          "patchscopes_b": "s",
+          "logit_lens_a": [
+            "hape",
+            "pace",
+            " themselves"
+          ],
+          "logit_lens_b": [
+            "断开",
+            "ofer",
+            "_warnings"
+          ]
+        },
+        {
+          "neuron_a": 2782,
+          "neuron_b": 15070,
+          "down_cos": 0.4661,
+          "patchscopes_a": "0",
+          "patchscopes_b": "(",
+          "logit_lens_a": [
+            "erset",
+            "斯基",
+            "_NV"
+          ],
+          "logit_lens_b": [
+            "�",
+            "nict",
+            "chy"
+          ]
+        }
+      ]
+    },
+    {
+      "layer": 20,
+      "top_twin_pairs": [
+        {
+          "neuron_a": 1998,
+          "neuron_b": 14286,
+          "down_cos": 0.5557,
+          "patchscopes_a": "Mo",
+          "patchscopes_b": "No",
+          "logit_lens_a": [
+            "illot",
+            "elser",
+            "ITES"
+          ],
+          "logit_lens_b": [
+            "macher",
+            "resher",
+            "希望可以帮助"
+          ]
+        },
+        {
+          "neuron_a": 10288,
+          "neuron_b": 12391,
+          "down_cos": 0.5151,
+          "patchscopes_a": "1234",
+          "patchscopes_b": "has",
+          "logit_lens_a": [
+            "                     ",
+            "                      ",
+            "                    "
+          ],
+          "logit_lens_b": [
+            "                  ",
+            "                 ",
+            "                    "
+          ]
+        },
+        {
+          "neuron_a": 1736,
+          "neuron_b": 14024,
+          "down_cos": 0.4797,
+          "patchscopes_a": "",
+          "patchscopes_b": "1135",
+          "logit_lens_a": [
+            "不可思议",
+            "众所周知",
+            "加拿大"
+          ],
+          "logit_lens_b": [
+            "拥",
+            "trust",
+            "事业上"
+          ]
+        },
+        {
+          "neuron_a": 7678,
+          "neuron_b": 10556,
+          "down_cos": 0.4302,
+          "patchscopes_a": "1135",
+          "patchscopes_b": "Dnes",
+          "logit_lens_a": [
+            "自担",
+            "性病",
+            "Printf"
+          ],
+          "logit_lens_b": [
+            "高科",
+            "锦涛",
+            "AndGet"
+          ]
+        }
+      ]
+    },
+    {
+      "layer": 28,
+      "top_twin_pairs": [
+        {
+          "neuron_a": 2409,
+          "neuron_b": 10132,
+          "down_cos": 0.6069,
+          "patchscopes_a": "4",
+          "patchscopes_b": "1135",
+          "logit_lens_a": [
+            "폰",
+            "oloc",
+            "olk"
+          ],
+          "logit_lens_b": [
+            "ugeot",
+            ".metro",
+            "olk"
+          ]
+        },
+        {
+          "neuron_a": 11104,
+          "neuron_b": 13813,
+          "down_cos": 0.5732,
+          "patchscopes_a": "1135",
+          "patchscopes_b": "1000",
+          "logit_lens_a": [
+            "顺风",
+            "sap",
+            "lemi"
+          ],
+          "logit_lens_b": [
+            "顺风",
+            "iky",
+            "容"
+          ]
+        },
+        {
+          "neuron_a": 333,
+          "neuron_b": 16231,
+          "down_cos": 0.4966,
+          "patchscopes_a": "8",
+          "patchscopes_b": "los",
+          "logit_lens_a": [
+            "iner",
+            " selber",
+            "ased"
+          ],
+          "logit_lens_b": [
+            " itself",
+            "жит",
+            "uring"
+          ]
+        },
+        {
+          "neuron_a": 2336,
+          "neuron_b": 2638,
+          "down_cos": 0.4717,
+          "patchscopes_a": "Paris",
+          "patchscopes_b": "tirs",
+          "logit_lens_a": [
+            "无忌",
+            "注重",
+            "又何"
+          ],
+          "logit_lens_b": [
+            "ويب",
+            "虏",
+            "που"
+          ]
+        }
+      ]
+    },
+    {
+      "layer": 36,
+      "top_twin_pairs": [
+        {
+          "neuron_a": 1835,
+          "neuron_b": 5785,
+          "down_cos": 0.5703,
+          "patchscopes_a": ".",
+          "patchscopes_b": "1135",
+          "logit_lens_a": [
+            " himself",
+            "或多个",
+            " koji"
+          ],
+          "logit_lens_b": [
+            " himself",
+            " koji",
+            " який"
+          ]
+        },
+        {
+          "neuron_a": 1998,
+          "neuron_b": 14286,
+          "down_cos": 0.4912,
+          "patchscopes_a": "1135",
+          "patchscopes_b": "123",
+          "logit_lens_a": [
+            "ان",
+            "众所周知",
+            "ش"
+          ],
+          "logit_lens_b": [
+            "gether",
+            "事半功倍",
+            "兢兢业业"
+          ]
+        },
+        {
+          "neuron_a": 7119,
+          "neuron_b": 9293,
+          "down_cos": 0.4114,
+          "patchscopes_a": "fears",
+          "patchscopes_b": "fire",
+          "logit_lens_a": [
+            "peen",
+            "次于",
+            "Fo"
+          ],
+          "logit_lens_b": [
+            "违反上述",
+            "…",
+            "�"
+          ]
+        },
+        {
+          "neuron_a": 5296,
+          "neuron_b": 9300,
+          "down_cos": 0.4109,
+          "patchscopes_a": "pos",
+          "patchscopes_b": "",
+          "logit_lens_a": [
+            "IMP",
+            "fed",
+            "istas"
+          ],
+          "logit_lens_b": [
+            "�",
+            "ikk",
+            "VEC"
+          ]
+        }
+      ]
+    },
+    {
+      "layer": 44,
+      "top_twin_pairs": [
+        {
+          "neuron_a": 8247,
+          "neuron_b": 8950,
+          "down_cos": 0.6396,
+          "patchscopes_a": "1135",
+          "patchscopes_b": "1135",
+          "logit_lens_a": [
+            "phinx",
+            "ера",
+            "гда"
+          ],
+          "logit_lens_b": [
+            "ftware",
+            "簡稱",
+            "addin"
+          ]
+        },
+        {
+          "neuron_a": 1525,
+          "neuron_b": 10478,
+          "down_cos": 0.6084,
+          "patchscopes_a": "1135",
+          "patchscopes_b": "1135",
+          "logit_lens_a": [
+            "_MPI",
+            "ظ",
+            "àng"
+          ],
+          "logit_lens_b": [
+            "LOGIN",
+            "况",
+            "usse"
+          ]
+        },
+        {
+          "neuron_a": 10132,
+          "neuron_b": 14697,
+          "down_cos": 0.5859,
+          "patchscopes_a": "→",
+          "patchscopes_b": "",
+          "logit_lens_a": [
+            "ิบ",
+            "โท",
+            "ieti"
+          ],
+          "logit_lens_b": [
+            "wczy",
+            "IFA",
+            "泌"
+          ]
+        },
+        {
+          "neuron_a": 8510,
+          "neuron_b": 8941,
+          "down_cos": 0.5415,
+          "patchscopes_a": "1135",
+          "patchscopes_b": "1135",
+          "logit_lens_a": [
+            "不低于",
+            "不小于",
+            " >="
+          ],
+          "logit_lens_b": [
+            " sufficient",
+            "不低于",
+            " suff"
+          ]
+        }
+      ]
+    },
+    {
+      "layer": 54,
+      "top_twin_pairs": [
+        {
+          "neuron_a": 7656,
+          "neuron_b": 8444,
+          "down_cos": 0.7964,
+          "patchscopes_a": "2",
+          "patchscopes_b": "S",
+          "logit_lens_a": [
+            "��",
+            "��",
+            "xeda"
+          ],
+          "logit_lens_b": [
+            "��",
+            "��",
+            "��"
+          ]
+        },
+        {
+          "neuron_a": 7788,
+          "neuron_b": 13942,
+          "down_cos": 0.7324,
+          "patchscopes_a": "5",
+          "patchscopes_b": "Os",
+          "logit_lens_a": [
+            " ",
+            " V",
+            ","
+          ],
+          "logit_lens_b": [
+            " (",
+            " .",
+            " "
+          ]
+        },
+        {
+          "neuron_a": 5969,
+          "neuron_b": 9744,
+          "down_cos": 0.6899,
+          "patchscopes_a": "S",
+          "patchscopes_b": "dog",
+          "logit_lens_a": [
+            "MetaData",
+            "aras",
+            "lemi"
+          ],
+          "logit_lens_b": [
+            "但不限于",
+            "oroz",
+            "umon"
+          ]
+        },
+        {
+          "neuron_a": 3984,
+          "neuron_b": 16272,
+          "down_cos": 0.6855,
+          "patchscopes_a": "kd",
+          "patchscopes_b": "\\n",
+          "logit_lens_a": [
+            "ives",
+            "蒂斯",
+            "�"
+          ],
+          "logit_lens_b": [
+            "ecd",
+            "agram",
+            "回事"
+          ]
+        }
+      ]
+    },
+    {
+      "layer": 63,
+      "top_twin_pairs": [
+        {
+          "neuron_a": 5708,
+          "neuron_b": 10997,
+          "down_cos": 0.9014,
+          "patchscopes_a": "SSS",
+          "patchscopes_b": "Paris",
+          "logit_lens_a": [
+            "瑞安",
+            "审核",
+            "咏"
+          ],
+          "logit_lens_b": [
+            "审核",
+            "瑞安",
+            "咏"
+          ]
+        },
+        {
+          "neuron_a": 7758,
+          "neuron_b": 8774,
+          "down_cos": 0.8604,
+          "patchscopes_a": "1135",
+          "patchscopes_b": "1",
+          "logit_lens_a": [
+            "-S",
+            "孙",
+            "SB"
+          ],
+          "logit_lens_b": [
+            "-S",
+            "_S",
+            "S"
+          ]
+        },
+        {
+          "neuron_a": 7493,
+          "neuron_b": 9887,
+          "down_cos": 0.854,
+          "patchscopes_a": "Yo",
+          "patchscopes_b": "table",
+          "logit_lens_a": [
+            "顧",
+            "顾",
+            " بالر"
+          ],
+          "logit_lens_b": [
+            "顾",
+            "顧",
+            " הר"
+          ]
+        },
+        {
+          "neuron_a": 4860,
+          "neuron_b": 9904,
+          "down_cos": 0.8296,
+          "patchscopes_a": "Bons",
+          "patchscopes_b": "Paris",
+          "logit_lens_a": [
+            "song",
+            "sat",
+            "sal"
+          ],
+          "logit_lens_b": [
+            "_s",
+            "-s",
+            "�"
+          ]
+        }
+      ]
+    }
+  ]
+}

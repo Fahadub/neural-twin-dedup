@@ -1,0 +1,99 @@
+{
+  "ORIGINAL_27B_logprob_mmlu100": {
+    "passed": 80,
+    "total": 100,
+    "pct": 80.0,
+    "by_subject": {
+      "high_school_mathematics": [
+        12,
+        20
+      ],
+      "computer_security": [
+        17,
+        20
+      ],
+      "high_school_physics": [
+        14,
+        20
+      ],
+      "astronomy": [
+        19,
+        20
+      ],
+      "world_religions": [
+        18,
+        20
+      ]
+    }
+  },
+  "RIDGE_REFIT_0RETRAIN": {
+    "mmlu_100_logprob": {
+      "passed": 72,
+      "total": 100,
+      "pct": 72.0,
+      "mmlu_50": 33,
+      "by_subject": {
+        "high_school_mathematics": [
+          11,
+          20
+        ],
+        "computer_security": [
+          15,
+          20
+        ],
+        "high_school_physics": [
+          13,
+          20
+        ],
+        "astronomy": [
+          17,
+          20
+        ],
+        "world_religions": [
+          16,
+          20
+        ]
+      }
+    },
+    "std_python_23": {
+      "passed": 17,
+      "total": 23,
+      "pct": 73.9
+    }
+  },
+  "RIDGE_REFIT_HEALED_1EP": {
+    "mmlu_100_logprob": {
+      "passed": 74,
+      "total": 100,
+      "pct": 74.0,
+      "mmlu_50": 36,
+      "by_subject": {
+        "high_school_mathematics": [
+          10,
+          20
+        ],
+        "computer_security": [
+          16,
+          20
+        ],
+        "high_school_physics": [
+          14,
+          20
+        ],
+        "astronomy": [
+          18,
+          20
+        ],
+        "world_religions": [
+          16,
+          20
+        ]
+      }
+    },
+    "std_python_23": {
+      "passed": 21,
+      "total": 23,
+      "pct": 91.3
+    }
+  }
+}

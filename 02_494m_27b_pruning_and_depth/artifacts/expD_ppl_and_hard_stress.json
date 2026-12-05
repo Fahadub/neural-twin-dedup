@@ -1,0 +1,90 @@
+{
+  "heldout_ppl": {
+    "PRUNED_BEFORE_HEAL": {
+      "ppl": 4.2185,
+      "stderr": 0.2979,
+      "sec": 6.4
+    },
+    "PRUNED_HEALED_LORA": {
+      "ppl": 5.5388,
+      "stderr": 0.497,
+      "sec": 6.9
+    }
+  },
+  "hard_code_16": {
+    "PRUNED_BEFORE_HEAL": {
+      "passed": 8,
+      "total": 16,
+      "pct": 50.0,
+      "tasks": [
+        {
+          "id": "max_rect_hist",
+          "passed": 4,
+          "total": 4,
+          "err": ""
+        },
+        {
+          "id": "trap_rain",
+          "passed": 1,
+          "total": 3,
+          "err": "AssertionError"
+        },
+        {
+          "id": "word_break",
+          "passed": 0,
+          "total": 3,
+          "err": "IndentationError: expected an indented block after function definition on line 1"
+        },
+        {
+          "id": "median_two_sorted",
+          "passed": 0,
+          "total": 3,
+          "err": "SyntaxError: '(' was never closed"
+        },
+        {
+          "id": "n_queens_count",
+          "passed": 3,
+          "total": 3,
+          "err": ""
+        }
+      ]
+    },
+    "PRUNED_HEALED_LORA": {
+      "passed": 9,
+      "total": 16,
+      "pct": 56.2,
+      "tasks": [
+        {
+          "id": "max_rect_hist",
+          "passed": 4,
+          "total": 4,
+          "err": ""
+        },
+        {
+          "id": "trap_rain",
+          "passed": 1,
+          "total": 3,
+          "err": "AssertionError"
+        },
+        {
+          "id": "word_break",
+          "passed": 3,
+          "total": 3,
+          "err": ""
+        },
+        {
+          "id": "median_two_sorted",
+          "passed": 0,
+          "total": 3,
+          "err": "SyntaxError: unterminated string literal (detected at line 22)"
+        },
+        {
+          "id": "n_queens_count",
+          "passed": 1,
+          "total": 3,
+          "err": "AssertionError"
+        }
+      ]
+    }
+  }
+}

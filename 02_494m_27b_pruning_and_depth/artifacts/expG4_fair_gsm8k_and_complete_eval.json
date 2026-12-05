@@ -1,0 +1,68 @@
+{
+  "ORIGINAL_27B": {
+    "gguf": "qwen38-27b-ORIG-Q4_K_M.gguf",
+    "gsm8k_200_fair_768": {
+      "passed": 164,
+      "total": 200,
+      "pct": 82.0,
+      "finished_with_hash": 193,
+      "n_predict": 768,
+      "sec": 457.9
+    }
+  },
+  "RIDGE_REFIT_0RETRAIN": {
+    "gsm8k_200_fair_768": {
+      "passed": 171,
+      "total": 200,
+      "pct": 85.5,
+      "finished_with_hash": 196,
+      "n_predict": 768,
+      "sec": 378.2
+    },
+    "humaneval_164_clean_fence": {
+      "passed": 96,
+      "total": 164,
+      "pct": 58.54,
+      "had_markdown_fence": 5,
+      "sec": 158.6
+    },
+    "math_3": {
+      "passed": 0,
+      "total": 3,
+      "pct": 0.0
+    },
+    "facts_8": {
+      "passed": 8,
+      "total": 8,
+      "pct": 100.0
+    }
+  },
+  "RIDGE_REFIT_HEALED_1EP": {
+    "gsm8k_200_fair_768": {
+      "passed": 177,
+      "total": 200,
+      "pct": 88.5,
+      "finished_with_hash": 200,
+      "n_predict": 768,
+      "sec": 153.9
+    },
+    "humaneval_164_clean_fence": {
+      "passed": 88,
+      "total": 164,
+      "pct": 53.66,
+      "had_markdown_fence": 8,
+      "sec": 118.3
+    },
+    "math_3": {
+      "passed": 0,
+      "total": 3,
+      "pct": 0.0
+    },
+    "facts_8": {
+      "passed": 8,
+      "total": 8,
+      "pct": 100.0
+    }
+  },
+  "total_sec": 1959.4
+}

@@ -1,0 +1,327 @@
+{
+  "gpu": "NVIDIA RTX 6000 Ada Generation",
+  "models": {
+    "cage_A_anchor": {
+      "id": "unsloth/Meta-Llama-3.1-8B-Instruct",
+      "params_B": 8.03,
+      "family": "Meta Llama-3.1 (SwiGLU, vocab 128K, d=4096, 32L)"
+    },
+    "cage_B": {
+      "id": "Qwen/Qwen2.5-7B-Instruct",
+      "params_B": 7.62,
+      "family": "Alibaba Qwen2.5 (SwiGLU, vocab 151K, d=3584, 28L)"
+    },
+    "cage_C": {
+      "id": "unsloth/gemma-2-9b-it",
+      "params_B": 9.24,
+      "family": "Google Gemma-2 (GeGLU, vocab 256K, d=3584, 42L)"
+    },
+    "combined_3models_B": 24.89,
+    "unified_merged_B": 8.03,
+    "size_reduction_pct": 67.7,
+    "exported_gguf_q4km_gb": 4.583
+  },
+  "stage1_2_cross_family_alignment": {
+    "total_aligned_spans": 779,
+    "train_spans": 587,
+    "heldout_val_spans": 192,
+    "by_depth": {
+      "25pct_early": {
+        "layers": {
+          "Llama8B": 8,
+          "Qwen7B": 7,
+          "Gemma9B": 10
+        },
+        "heldout_ridge_cos_Qwen7B_to_Llama8B": 0.3619,
+        "heldout_ridge_cos_Gemma9B_to_Llama8B": 0.2388,
+        "heldout_linear_cka_Qwen_Llama": 0.2502,
+        "heldout_linear_cka_Gemma_Llama": 0.0815,
+        "heldout_linear_cka_Qwen_Gemma": 0.0601
+      },
+      "60pct_middle": {
+        "layers": {
+          "Llama8B": 19,
+          "Qwen7B": 17,
+          "Gemma9B": 25
+        },
+        "heldout_ridge_cos_Qwen7B_to_Llama8B": 0.5115,
+        "heldout_ridge_cos_Gemma9B_to_Llama8B": 0.2535,
+        "heldout_linear_cka_Qwen_Llama": 0.2513,
+        "heldout_linear_cka_Gemma_Llama": 0.0754,
+        "heldout_linear_cka_Qwen_Gemma": 0.0358
+      },
+      "95pct_deep": {
+        "layers": {
+          "Llama8B": 30,
+          "Qwen7B": 27,
+          "Gemma9B": 40
+        },
+        "heldout_ridge_cos_Qwen7B_to_Llama8B": 0.6849,
+        "heldout_ridge_cos_Gemma9B_to_Llama8B": 0.5004,
+        "heldout_linear_cka_Qwen_Llama": 0.2667,
+        "heldout_linear_cka_Gemma_Llama": 0.1055,
+        "heldout_linear_cka_Qwen_Gemma": 0.0927
+      }
+    }
+  },
+  "stage3_unbiased_monosemantic_crosscoder": {
+    "n_features": 512,
+    "top_k": 10,
+    "alive_features": 348,
+    "reconstruction_r2": 0.9781,
+    "pca_var_kept_pct": {
+      "Llama8B": 96.5,
+      "Qwen7B": 96.3,
+      "Gemma9B": 78.2
+    },
+    "raw_neuron_mean_purity": 0.2739,
+    "raw_neuron_top50_purity": 0.3251,
+    "crosscoder_mean_purity": 0.7986,
+    "crosscoder_top50_purity": 0.9997,
+    "purity_gain_pct": 191.5,
+    "cage_counts": {
+      "shared_all3": 217,
+      "shared_2": 4,
+      "unique_Llama8B": 0,
+      "unique_Qwen7B": 1,
+      "unique_Gemma9B": 126,
+      "dead": 164
+    },
+    "shared_duplicate_pct": 63.5,
+    "unique_total_pct": 36.5
+  },
+  "stage4_3cage_dedup_filter": {
+    "mmlu_pool_total": 550,
+    "mmlu_deleted_duplicates": 65,
+    "mmlu_deleted_pct": 11.8,
+    "mmlu_kept_unique": 273,
+    "gsm_pool_total": 240,
+    "gsm_deleted_duplicates": 173,
+    "gsm_deleted_pct": 72.1,
+    "gsm_kept_unique": 28,
+    "mbpp_pool_total": 163,
+    "mbpp_deleted_duplicates": 95,
+    "mbpp_deleted_pct": 58.3,
+    "mbpp_kept_unique": 25,
+    "opt_steps": 108,
+    "train_sec": 931.7
+  },
+  "official_unseen_benchmarks": {
+    "cage_A_Meta_Llama31_8B_BEFORE": {
+      "mmlu_100": {
+        "passed": 60,
+        "total": 100,
+        "pct": 60.0,
+        "by_subject": {
+          "high_school_mathematics": {
+            "passed": 7,
+            "total": 20,
+            "pct": 35.0
+          },
+          "computer_security": {
+            "passed": 14,
+            "total": 20,
+            "pct": 70.0
+          },
+          "high_school_physics": {
+            "passed": 7,
+            "total": 20,
+            "pct": 35.0
+          },
+          "astronomy": {
+            "passed": 16,
+            "total": 20,
+            "pct": 80.0
+          },
+          "world_religions": {
+            "passed": 16,
+            "total": 20,
+            "pct": 80.0
+          }
+        },
+        "sec": 3.5
+      },
+      "gsm8k_100": {
+        "passed": 74,
+        "total": 100,
+        "pct": 74.0,
+        "sec": 35.6
+      },
+      "humaneval_164": {
+        "passed": 81,
+        "total": 164,
+        "pct": 49.39,
+        "sec": 73.0
+      },
+      "wikitext2_ppl": {
+        "ppl": 11.285,
+        "tokens": 4088,
+        "sec": 0.6
+      }
+    },
+    "cage_B_Alibaba_Qwen25_7B": {
+      "mmlu_100": {
+        "passed": 72,
+        "total": 100,
+        "pct": 72.0,
+        "by_subject": {
+          "high_school_mathematics": {
+            "passed": 8,
+            "total": 20,
+            "pct": 40.0
+          },
+          "computer_security": {
+            "passed": 16,
+            "total": 20,
+            "pct": 80.0
+          },
+          "high_school_physics": {
+            "passed": 12,
+            "total": 20,
+            "pct": 60.0
+          },
+          "astronomy": {
+            "passed": 19,
+            "total": 20,
+            "pct": 95.0
+          },
+          "world_religions": {
+            "passed": 17,
+            "total": 20,
+            "pct": 85.0
+          }
+        },
+        "sec": 2.6
+      },
+      "gsm8k_100": {
+        "passed": 83,
+        "total": 100,
+        "pct": 83.0,
+        "sec": 31.7
+      },
+      "humaneval_164": {
+        "passed": 102,
+        "total": 164,
+        "pct": 62.2,
+        "sec": 57.7
+      },
+      "wikitext2_ppl": {
+        "ppl": 8.755,
+        "tokens": 4088,
+        "sec": 0.6
+      }
+    },
+    "cage_C_Google_Gemma2_9B": {
+      "mmlu_100": {
+        "passed": 50,
+        "total": 100,
+        "pct": 50.0,
+        "by_subject": {
+          "high_school_mathematics": {
+            "passed": 6,
+            "total": 20,
+            "pct": 30.0
+          },
+          "computer_security": {
+            "passed": 11,
+            "total": 20,
+            "pct": 55.0
+          },
+          "high_school_physics": {
+            "passed": 8,
+            "total": 20,
+            "pct": 40.0
+          },
+          "astronomy": {
+            "passed": 14,
+            "total": 20,
+            "pct": 70.0
+          },
+          "world_religions": {
+            "passed": 11,
+            "total": 20,
+            "pct": 55.0
+          }
+        },
+        "sec": 5.5
+      },
+      "gsm8k_100": {
+        "passed": 81,
+        "total": 100,
+        "pct": 81.0,
+        "sec": 41.8
+      },
+      "humaneval_164": {
+        "passed": 101,
+        "total": 164,
+        "pct": 61.59,
+        "sec": 179.2
+      },
+      "wikitext2_ppl": {
+        "ppl": 22.496,
+        "tokens": 4088,
+        "sec": 0.9
+      }
+    },
+    "full_3family_ensemble_24.9B": {
+      "mmlu_100_pct": 69.0
+    },
+    "UNIFIED_1MODEL_3FAMILY_MERGE_8B": {
+      "mmlu_100": {
+        "passed": 60,
+        "total": 100,
+        "pct": 60.0,
+        "by_subject": {
+          "high_school_mathematics": {
+            "passed": 6,
+            "total": 20,
+            "pct": 30.0
+          },
+          "computer_security": {
+            "passed": 14,
+            "total": 20,
+            "pct": 70.0
+          },
+          "high_school_physics": {
+            "passed": 11,
+            "total": 20,
+            "pct": 55.0
+          },
+          "astronomy": {
+            "passed": 16,
+            "total": 20,
+            "pct": 80.0
+          },
+          "world_religions": {
+            "passed": 13,
+            "total": 20,
+            "pct": 65.0
+          }
+        },
+        "sec": 2.9
+      },
+      "gsm8k_100": {
+        "passed": 69,
+        "total": 100,
+        "pct": 69.0,
+        "sec": 51.4
+      },
+      "humaneval_164": {
+        "passed": 98,
+        "total": 164,
+        "pct": 59.76,
+        "sec": 97.7
+      },
+      "wikitext2_ppl": {
+        "ppl": 10.897,
+        "tokens": 4088,
+        "sec": 0.6
+      },
+      "mmlu_gain": 0,
+      "gsm8k_gain": -5,
+      "humaneval_gain": 17,
+      "ppl_delta": -0.388
+    }
+  },
+  "total_sec": 4170.4
+}

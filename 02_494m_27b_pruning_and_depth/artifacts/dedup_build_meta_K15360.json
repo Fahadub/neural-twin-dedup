@@ -1,0 +1,14 @@
+{
+  "k_keep": 15360,
+  "neurons_removed_per_layer": 2048,
+  "neurons_removed_total": 133120,
+  "params_removed_total": 2044723200,
+  "params_removed_billions": 2.045,
+  "orig_gb": 15.656,
+  "dedup_gb": 15.106,
+  "gb_saved": 0.55,
+  "size_reduction_pct": 3.51,
+  "blk63_twins_folded": 318,
+  "blk64_twins_folded": 120,
+  "blk63_kept_energy_pct": 97.01
+}

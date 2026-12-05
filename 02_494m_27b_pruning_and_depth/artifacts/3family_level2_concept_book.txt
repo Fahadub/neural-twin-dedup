@@ -1,0 +1,38 @@
+=============================================================================================
+  LEVEL-2 (24.9B) 3-FAMILY 3-CAGE MONOSEMANTIC CONCEPT BOOK
+  Cage A: Meta Llama-3.1-8B | Cage B: Alibaba Qwen2.5-7B | Cage C: Google Gemma-2-9B
+=============================================================================================
+Alive Monosemantic Features : 348/512 (Top-K=10, Reconstruction R2=0.978)
+POLYSEMANTICITY SOLVED      : Raw Neuron Purity = 0.274 (top-50: 0.325)
+                              Crosscoder Purity = 0.799 (top-50: 1.000) -> +191.5% cleaner!
+3-CAGE REDUNDANCY BREAKDOWN : Shared/Duplicate = 221/348 (63.5%) [All-3=217, Pair=4]
+                              Unique Features  = 127/348 (36.5%) [Llama8B=0, Qwen7B=1, Gemma9B=126]
+
+--- TOP SHARED / DUPLICATE CONCEPTS (DEDUPLICATED) ---
+  [F303 | shared_all3 | Purity=1.00 | Math/Logic   ] L8=28.9% Q7=27.9% G9=43.2% | words=['around', 'fixed', 'a', 'modulus', 'wraps']
+  [F454 | shared_all3 | Purity=1.00 | History/World] L8=25.1% Q7=30.8% G9=44.1% | words=['the', 'near', 'Nile', 'Delta', 'lies']
+  [F299 | shared_all3 | Purity=1.00 | CS/Python    ] L8=31.0% Q7=27.0% G9=42.0% | words=['heap', 'stack', 'objects', 'frames', 'once']
+  [F282 | shared_all3 | Purity=1.00 | Physics/Astro] L8=27.1% Q7=28.0% G9=44.9% | words=['bends', 'when', 'lensing', 'light', 'rays']
+  [F124 | shared_all3 | Purity=1.00 | History/World] L8=31.7% Q7=30.8% G9=37.5% | words=['civic', 'textile', 'Chinese', 'astronomical', 'ethics']
+  [F222 | shared_all3 | Purity=1.00 | CS/Python    ] L8=30.5% Q7=27.9% G9=41.7% | words=['signatures', 'verify', 'digital', 'key', 'securely']
+  [F481 | shared_all3 | Purity=1.00 | CS/Python    ] L8=28.3% Q7=27.8% G9=43.9% | words=['active', 'program', 'point', 'to', 'references']
+  [F051 | shared_all3 | Purity=1.00 | CS/Python    ] L8=28.8% Q7=31.0% G9=40.2% | words=['negotiated', 'session', 'encrypts', 'using', 'network']
+  [F159 | shared_all3 | Purity=1.00 | Physics/Astro] L8=28.6% Q7=29.1% G9=42.3% | words=['optical', 'into', 'dense', 'glass', 'air']
+  [F091 | shared_all3 | Purity=1.00 | History/World] L8=29.7% Q7=28.3% G9=42.1% | words=['emphasizing', 'compassion', 'ethical', 'traditions', 'charity']
+  [F215 | shared_all3 | Purity=1.00 | Physics/Astro] L8=31.2% Q7=35.9% G9=32.9% | words=['like', 'and', 'iron', 'gold', 'into']
+  [F316 | shared_all3 | Purity=1.00 | CS/Python    ] L8=30.6% Q7=30.3% G9=39.1% | words=['out', 'queue', 'first', 'a', 'structure']
+
+--- UNIQUE TO QWEN-7B (1 features) ---
+  [F067 | Purity=0.37 | Math/Logic   ] L8=19.3% Q7=57.6% G9=23.0% | words=['quadratic', 'definite', 'Nile', 'derivative', 'invention']
+
+--- UNIQUE TO GEMMA-9B (126 features) ---
+  [F018 | Purity=1.00 | Physics/Astro] L8=26.6% Q7=26.3% G9=47.0% | words=['and', 'particle', 'exhibit', 'both', 'collisions']
+  [F031 | Purity=1.00 | Math/Logic   ] L8=27.0% Q7=27.0% G9=46.0% | words=['full', 'the', 'spanning', 'space', 'column']
+  [F130 | Purity=1.00 | Physics/Astro] L8=26.7% Q7=26.7% G9=46.7% | words=['stars', 'neutron', 'collapsing', 'rotate', 'planets']
+  [F179 | Purity=1.00 | CS/Python    ] L8=25.3% Q7=27.6% G9=47.1% | words=['halving', 'search', 'interval', 'the', 'by']
+  [F046 | Purity=1.00 | CS/Python    ] L8=25.6% Q7=25.0% G9=49.4% | words=['mutating', 'without', 'iterables', 'concisely', 'filtered']
+  [F354 | Purity=1.00 | Math/Logic   ] L8=27.4% Q7=25.5% G9=47.1% | words=['of', 'sum', 'the', 'equals', 'squared']
+  [F502 | Purity=1.00 | Physics/Astro] L8=24.5% Q7=25.1% G9=50.5% | words=['to', 'proportional', 'frequency', 'energy', 'quantized']
+  [F015 | Purity=1.00 | History/World] L8=28.8% Q7=22.5% G9=48.7% | words=['detailed', 'coastal', 'charts', 'and', 'with']
+
+--- UNIQUE TO LLAMA-8B (0 features) ---

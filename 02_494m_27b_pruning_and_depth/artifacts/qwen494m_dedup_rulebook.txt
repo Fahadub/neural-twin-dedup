@@ -1,0 +1,34 @@
+========================================================================
+QWEN2.5-0.5B (494M) — ZERO-RETRAINING DEDUPLICATION & DECOMPILATION BOOK
+========================================================================
+Total Params: 494,032,768 | MLP Params: 313,786,368 (63.5% of model, 116,736 neurons across 24 layers)
+Baseline Held-Out Multilingual PPL: 12.1149 | Facts: 3/6
+
+## 1. WHOLE-MODEL ALL-24-LAYERS ZERO-RETRAINING DEDUPLICATION (Delta-Woodbury Fold vs Naive)
+  -  15% ALL 24 MLPs (-17,510 neurons) | OUR Fold: PPL=15.902, Agree=72.8%, KL=0.3082, Facts=2/6 | Naive: PPL=17.15, Agree=75.6%, Facts=2/6
+  -  25% ALL 24 MLPs (-29,184 neurons) | OUR Fold: PPL=19.994, Agree=68.6%, KL=0.4621, Facts=3/6 | Naive: PPL=23.28, Agree=61.5%, Facts=1/6
+  -  35% ALL 24 MLPs (-40,858 neurons) | OUR Fold: PPL=28.208, Agree=61.4%, KL=0.7535, Facts=1/6 | Naive: PPL=37.20, Agree=51.1%, Facts=1/6
+  -  50% ALL 24 MLPs (-58,368 neurons) | OUR Fold: PPL=49.853, Agree=45.1%, KL=1.3105, Facts=1/6 | Naive: PPL=91.48, Agree=35.9%, Facts=1/6
+
+## 2. ATTENTION ROLE TRANSITION ACROSS DEPTH (Scaling our 17.7K L0H1 Discovery to 494M)
+  L00 Attn | DirectVocab Next@10=  6.4% | Context-Decode cos(curr=0.408, prev=0.408) vs next=0.223 -> Context-Copier / Router
+  L02 Attn | DirectVocab Next@10=  0.5% | Context-Decode cos(curr=0.304, prev=0.318) vs next=0.151 -> Context-Copier / Router
+  L06 Attn | DirectVocab Next@10=  0.0% | Context-Decode cos(curr=0.208, prev=0.174) vs next=0.140 -> Context-Copier / Router
+  L12 Attn | DirectVocab Next@10=  0.0% | Context-Decode cos(curr=0.156, prev=0.141) vs next=0.162 -> Direct Vocab Writer
+  L18 Attn | DirectVocab Next@10=  3.2% | Context-Decode cos(curr=0.174, prev=0.163) vs next=0.160 -> Direct Vocab Writer
+  L21 Attn | DirectVocab Next@10=  0.5% | Context-Decode cos(curr=0.238, prev=0.175) vs next=0.203 -> Direct Vocab Writer
+  L23 Attn | DirectVocab Next@10= 11.4% | Context-Decode cos(curr=0.315, prev=0.179) vs next=0.215 -> Direct Vocab Writer
+
+## 3. REAL SEMANTIC DUPLICATE NEURON CLUSTERS IN LAYER 23 (Folded into Single Concept Rules)
+  MERGE L23N2316 + L23N3117 (w_cos=0.791, shared=5/5): [' as', ' As', 'as', '\tas'] + [' as', ' As', 'as', '\tas'] => SINGLE MERGED CONCEPT: [' as', ' As', 'as', '\tas', '作为']
+  MERGE L23N529 + L23N1387 (w_cos=0.744, shared=2/5): [':numel', '钽', 'auważ', 'hiba'] + ['hiba', 'auważ', 'macen', ' initWithNibName'] => SINGLE MERGED CONCEPT: ['hiba', 'auważ', 'macen', '钽', 'oklyn']
+  MERGE L23N3695 + L23N3829 (w_cos=0.724, shared=1/5): [' N', 'N', '[N', '(N'] + [' n', 'n', 'N', '(n'] => SINGLE MERGED CONCEPT: ['N', ' N', ' n', 'n', '_n']
+  MERGE L23N343 + L23N1846 (w_cos=0.720, shared=1/5): [']initWith', 'уницип', ' agré', ' borderTop'] + [']initWith', ' particulière', '纪委监', ' alignSelf'] => SINGLE MERGED CONCEPT: [']initWith', ' particulière', ' borderTop', 'уницип', ' agré']
+  MERGE L23N2835 + L23N3461 (w_cos=0.717, shared=2/5): [" '", ' ‘', '‘', '「'] + ['“', ' “', '“(', '‘'] => SINGLE MERGED CONCEPT: ['“', '‘', ' ‘', ' “', " '"]
+  MERGE L23N511 + L23N4580 (w_cos=0.717, shared=1/5): ['陌', 'ächst', ' Pee', ' Sinai'] + ['reffen', ' ermög', '纠', 'ächst'] => SINGLE MERGED CONCEPT: ['陌', 'reffen', 'ächst', ' ermög', '璠']
+  MERGE L23N1921 + L23N4669 (w_cos=0.715, shared=3/5): [' r', 'r', 'R', ' R'] + [' R', 'R', '李', '.R'] => SINGLE MERGED CONCEPT: [' R', 'R', ' r', 'r', '_r']
+  MERGE L23N2262 + L23N3530 (w_cos=0.711, shared=2/5): [' B', 'B', ',B', '=B'] + [' B', 'B', ' b', 'b'] => SINGLE MERGED CONCEPT: [' B', 'B', ' b', 'b', '_b']
+  MERGE L23N448 + L23N3467 (w_cos=0.690, shared=3/5): [' to', 'to', '\tto', ' To'] + [' to', '到', 'to', '\tto'] => SINGLE MERGED CONCEPT: [' to', 'to', '到', '\tto', 'To']
+  MERGE L23N1455 + L23N2803 (w_cos=0.688, shared=3/5): [' in', ' In', 'In', '在'] + [' in', '在', '在一', ' In'] => SINGLE MERGED CONCEPT: [' in', '在', ' In', 'In', 'in']
+  MERGE L23N481 + L23N2421 (w_cos=0.687, shared=5/5): [' all', 'all', 'All', ' All'] + [' all', 'all', '所有', 'All'] => SINGLE MERGED CONCEPT: [' all', 'all', '所有', 'All', ' All']
+  MERGE L23N185 + L23N4430 (w_cos=0.666, shared=4/5): [' t', 't', '(t', 'T'] + [' T', 'T', ' t', '_t'] => SINGLE MERGED CONCEPT: [' T', ' t', 'T', 't', '_t']

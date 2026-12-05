@@ -1,0 +1,50 @@
+========================================================================
+QWEN3.8-27B — 64-LAYER REDUNDANCY X-RAY & LIVE DUPLICATE-MERGE PROOF
+========================================================================
+Total MLP Neurons across 64 layers: 1,114,112 (64 x 17,408) | Vocab: 248,320
+
+## 1. CROSS-DEPTH STRUCTURAL REDUNDANCY (EXACT 5,120-DIM SVD OF ffn_down)
+  Layer 00: rank90=3517/5120 (-11.1% params) | rank95=4123/5120 (- 0.0% params) | rank99=4841/5120 | max_cos=0.648
+  Layer 08: rank90=3547/5120 (-10.3% params) | rank95=4144/5120 (- 0.0% params) | rank99=4845/5120 | max_cos=0.310
+  Layer 16: rank90=3399/5120 (-14.1% params) | rank95=4039/5120 (- 0.0% params) | rank99=4808/5120 | max_cos=0.509
+  Layer 24: rank90=3496/5120 (-11.6% params) | rank95=4081/5120 (- 0.0% params) | rank99=4789/5120 | max_cos=0.480
+  Layer 32: rank90=3380/5120 (-14.6% params) | rank95=3999/5120 (- 0.0% params) | rank99=4759/5120 | max_cos=0.518
+  Layer 40: rank90=3531/5120 (-10.8% params) | rank95=4107/5120 (- 0.0% params) | rank99=4806/5120 | max_cos=0.307
+  Layer 48: rank90=3489/5120 (-11.8% params) | rank95=4083/5120 (- 0.0% params) | rank99=4801/5120 | max_cos=0.471
+  Layer 56: rank90=3572/5120 (- 9.7% params) | rank95=4112/5120 (- 0.0% params) | rank99=4767/5120 | max_cos=0.522
+  Layer 63: rank90=3476/5120 (-12.1% params) | rank95=4059/5120 (- 0.0% params) | rank99=4760/5120 | max_cos=0.729
+
+## 2. LAYER-63 ALL-17,408 NEURON SEMANTIC DUPLICATES (303,038,464 PAIRS SCANNED)
+  Neurons with duplicate neighbor |cos|>0.50: 1480 | >0.40: 2867 | >0.30: 5334 | >0.25: 7059 (max=0.9060)
+  L63N05708 + (+)L63N10997 [cos=0.906, shared=6/8]: ['瑞安', '审核', '咏', '这也'] + ['审核', '瑞安', '咏', '科技股份有限公司'] => MERGED: ['瑞安', '审核', '咏', ' dai', '这也']
+  L63N07758 + (+)L63N08774 [cos=0.866, shared=2/8]: ['-S', '孙', 'SB', 'Sn'] + ['-S', '_S', 'S', '(S'] => MERGED: ['-S', '(S', '_S', '孙', 'Ｓ']
+  L63N07493 + (+)L63N09887 [cos=0.859, shared=4/8]: ['顧', '顾', ' بالر', 'الر'] + ['顾', '顧', ' הר', ' بالر'] => MERGED: ['顧', '顾', ' بالر', ' הר', 'الر']
+  L63N04860 + (+)L63N09904 [cos=0.833, shared=0/8]: ['song', 'sat', 'sal', 'sun'] + ['_s', '-s', '�', ' sh'] => MERGED: ['sun', '_sensor', 'schedule', '_serv', 'snapshot']
+  L63N11671 + (+)L63N13544 [cos=0.828, shared=7/8]: [' a', 'a', '\\ta', ')a'] + [' a', 'a', '\\ta', ')a'] => MERGED: [' a', 'a', '\\ta', ')a', '>a']
+  L63N07557 + (+)L63N17341 [cos=0.821, shared=3/8]: ['endroit', 'ierra', 'ి', 'itchens'] + ['riday', 'isikan', 'endroit', 'ු'] => MERGED: ['endroit', 'riday', '්', 'itchens', 'isikan']
+  L63N07136 + (-)L63N10996 [cos=0.817, shared=0/8]: ['섯', 'ặn', 'obbligo', 'occas'] + ['8', ' eight', '八', '８'] => MERGED: ['섯', '��', 'ặn', 'obbligo', 'occas']
+  L63N04317 + (+)L63N16605 [cos=0.816, shared=5/8]: [' sourceMapping', 'BitFields', '_^(', ' |–'] + [' sourceMapping', ' |–', '_^(', 'BitFields'] => MERGED: [' sourceMapping', '_^(', 'BitFields', ' |–', '授权范围内使用']
+  L63N00455 + (-)L63N09904 [cos=0.812, shared=0/8]: ['烤漆', 'etiş', '佛寺', '覧'] + ['_s', '-s', '�', ' sh'] => MERGED: ['烤漆', '覧', '佛寺', '文山', 'Į']
+  L63N06765 + (+)L63N14781 [cos=0.811, shared=6/8]: ['3', '３', '三百', '三十'] + ['3', '３', ' three', '三百'] => MERGED: ['3', '３', ' three', '三百', '³']
+  L63N03849 + (+)L63N12065 [cos=0.810, shared=5/8]: ['4', ' four', 'four', ' Four'] + ['4', '４', ' four', '�'] => MERGED: ['4', ' four', '４', ' Four', 'four']
+  L63N06727 + (+)L63N08834 [cos=0.810, shared=1/8]: ['��', 'ConnectionString', '��', '��'] + ['��', 'inë', '��', '��'] => MERGED: ['��', '��', '��', '��', '��']
+  L63N00374 + (+)L63N12662 [cos=0.805, shared=6/8]: [' Files', ' Modules', ' Tests', ' Events'] + [' Files', ' Objects', ' Scripts', ' Modules'] => MERGED: [' Files', ' Modules', ' Models', ' Scripts', ' Packages']
+  L63N01300 + (+)L63N08042 [cos=0.803, shared=6/8]: [',', ",',", ',/', ',d'] + [',', ',B', ",',", ',in'] => MERGED: [',', ",',", ',/', ',b', ',d']
+  L63N08221 + (+)L63N10929 [cos=0.801, shared=1/8]: [' affinch', '中国家', '特朗', ' afin'] + ['中国家', '你来', 'warzys', 'бою'] => MERGED: ['中国家', 'бою', 'ლობ', '特朗', 'ходу']
+
+## 3. LIVE 27B CAUSAL DUPLICATE-MERGE VERIFICATION (TRUE ACTIVE SCALE, FLIPPED AWAY FROM BASELINE!)
+  PAIR L63N05708 + L63N10997 (w_cos=0.906, scale=-420.0, flipped=True):
+    n1     live -> [('瑞安', 0.063), ('审核', 0.0546), ('咏', 0.0357)] | "瑞安瑞安瑞安瑞安瑞安瑞安"
+    n2     live -> [('审核', 0.059), ('瑞安', 0.0509), ('咏', 0.045)] | "审核审核审核审核审核审核"
+    MERGED live -> [('审核', 0.0663), ('瑞安', 0.0657), ('咏', 0.0462)] | "审核审核审核审核审核审核"
+    Live Prob Cosine: merged<->n1=0.963, merged<->n2=0.981 | Static Concept Hit=True
+  PAIR L63N11671 + L63N13544 (w_cos=0.828, scale=-120.0, flipped=True):
+    n1     live -> [(' a', 1.0), ('a', 0.0), ('\\ta', 0.0)] | "a a a a a a"
+    n2     live -> [(' a', 0.984), ('a', 0.016), ('\\ta', 0.0)] | "a a a a a a"
+    MERGED live -> [(' a', 1.0), ('a', 0.0), ('\\ta', 0.0)] | "a a a a a a"
+    Live Prob Cosine: merged<->n1=1.000, merged<->n2=1.000 | Static Concept Hit=True
+  PAIR L63N04317 + L63N16605 (w_cos=0.816, scale=-420.0, flipped=True):
+    n1     live -> [(' sourceMapping', 0.036), ('BitFields', 0.027), ('_^(', 0.0223)] | "sourceMapping sourceMapping sourceMapping sourceMapping sourceMapping sourceMapping"
+    n2     live -> [(' sourceMapping', 0.0451), (' |–', 0.0252), ('_^(', 0.0204)] | "sourceMapping sourceMapping sourceMapping sourceMapping sourceMapping sourceMapping"
+    MERGED live -> [(' sourceMapping', 0.0624), ('_^(', 0.0331), ('BitFields', 0.0303)] | "sourceMapping sourceMapping sourceMapping sourceMapping sourceMapping sourceMapping"
+    Live Prob Cosine: merged<->n1=0.955, merged<->n2=0.958 | Static Concept Hit=True

@@ -1,0 +1,143 @@
+{
+  "l0_attention_cracked": {
+    "L0H0": {
+      "offsets_pct": {
+        "t-0": 18.4,
+        "t-1": 17.8,
+        "t-2": 13.6,
+        "t-3": 10.3,
+        "t-4": 8.0,
+        "t-5": 6.2
+      },
+      "composition": {
+        "to_L1_Q": 0.2341,
+        "to_L1_K": 0.1631,
+        "to_L1_V": 0.1915,
+        "to_L1_MLP_fc1": 0.206,
+        "direct_to_Vocab_WU": 0.2118
+      },
+      "heldout_decode_pct": {
+        "curr_tok_t0": {
+          "top1": 34.2,
+          "top3": 66.3,
+          "top5": 79.7
+        },
+        "prev_tok_t-1": {
+          "top1": 30.2,
+          "top3": 57.7,
+          "top5": 74.3
+        },
+        "prev2_tok_t-2": {
+          "top1": 21.2,
+          "top3": 48.1,
+          "top5": 65.2
+        },
+        "attended_src": {
+          "top1": 50.5,
+          "top3": 78.3,
+          "top5": 86.2
+        },
+        "next_tok_t+1": {
+          "top1": 23.1,
+          "top3": 42.6,
+          "top5": 53.6
+        }
+      }
+    },
+    "L0H1": {
+      "offsets_pct": {
+        "t-0": 17.0,
+        "t-1": 22.8,
+        "t-2": 15.9,
+        "t-3": 10.5,
+        "t-4": 7.0,
+        "t-5": 4.6
+      },
+      "composition": {
+        "to_L1_Q": 0.1737,
+        "to_L1_K": 0.1787,
+        "to_L1_V": 0.2188,
+        "to_L1_MLP_fc1": 0.2095,
+        "direct_to_Vocab_WU": 0.1915
+      },
+      "heldout_decode_pct": {
+        "curr_tok_t0": {
+          "top1": 40.7,
+          "top3": 65.8,
+          "top5": 76.0
+        },
+        "prev_tok_t-1": {
+          "top1": 32.9,
+          "top3": 61.9,
+          "top5": 74.0
+        },
+        "prev2_tok_t-2": {
+          "top1": 25.6,
+          "top3": 49.8,
+          "top5": 64.9
+        },
+        "attended_src": {
+          "top1": 66.1,
+          "top3": 83.2,
+          "top5": 88.4
+        },
+        "next_tok_t+1": {
+          "top1": 21.1,
+          "top3": 41.5,
+          "top5": 53.0
+        }
+      }
+    }
+  },
+  "redundancy_scaling_law": [
+    {
+      "model": "GlassGPT-17.7K",
+      "params": 17712,
+      "svd95_redundancy_pct": 15.9,
+      "svd99_redundancy_pct": 11.1,
+      "pos_rank95": "2/24",
+      "pos_rank99": "3/24",
+      "pos_red99_pct": 84.4,
+      "last_mlp_neurons": 96,
+      "dead_neurons_pct": 0.0,
+      "neurons_for_90pct_energy_pct": 76.0,
+      "base_val_acc_pct": 46.25,
+      "fold50_val_acc_pct": 37.7,
+      "fold50_acc_drop_pct": 8.54,
+      "fold50_top1_agree_pct": 65.6
+    },
+    {
+      "model": "ArabicGPT-360K",
+      "params": 360160,
+      "svd95_redundancy_pct": 34.9,
+      "svd99_redundancy_pct": 2.8,
+      "pos_rank95": "30/80",
+      "pos_rank99": "53/80",
+      "pos_red99_pct": 13.0,
+      "last_mlp_neurons": 320,
+      "dead_neurons_pct": 0.0,
+      "neurons_for_90pct_energy_pct": 54.4,
+      "base_val_acc_pct": 47.95,
+      "fold50_val_acc_pct": 45.94,
+      "fold50_acc_drop_pct": 2.02,
+      "fold50_top1_agree_pct": 85.7
+    },
+    {
+      "model": "MemoGPT-1.05M",
+      "params": 1050048,
+      "svd95_redundancy_pct": 20.5,
+      "svd99_redundancy_pct": 0.4,
+      "pos_rank95": "91/144",
+      "pos_rank99": "123/144",
+      "pos_red99_pct": 0.0,
+      "last_mlp_neurons": 576,
+      "dead_neurons_pct": 0.0,
+      "neurons_for_90pct_energy_pct": 47.7,
+      "base_val_acc_pct": 27.22,
+      "fold50_val_acc_pct": 27.18,
+      "fold50_acc_drop_pct": 0.04,
+      "fold50_top1_agree_pct": 99.3
+    }
+  ],
+  "elapsed_sec": 3.9
+}

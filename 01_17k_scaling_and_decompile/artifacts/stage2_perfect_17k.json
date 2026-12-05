@@ -1,0 +1,799 @@
+{
+  "orig_params": 17712,
+  "baseline": {
+    "val_acc": 0.4605306088924408,
+    "val_loss": 1.972193717956543,
+    "val_ppl": 7.186424196819732,
+    "top1_agree": 1.0,
+    "kl_div": 0.0
+  },
+  "sweep": {
+    "fold_kl": [
+      {
+        "k_per_layer": 96,
+        "params": 15768,
+        "params_removed_pct": 11.0,
+        "neurons_removed_pct": 0.0,
+        "val_acc": 0.4595947265625,
+        "val_loss": 1.9785586595535278,
+        "val_ppl": 7.232311246402559,
+        "top1_agree": 0.9629719853401184,
+        "kl_div": 0.004176490940153599
+      },
+      {
+        "k_per_layer": 72,
+        "params": 13464,
+        "params_removed_pct": 24.0,
+        "neurons_removed_pct": 25.0,
+        "val_acc": 0.441650390625,
+        "val_loss": 2.033210277557373,
+        "val_ppl": 7.638568966293955,
+        "top1_agree": 0.8568928837776184,
+        "kl_div": 0.06170503795146942
+      },
+      {
+        "k_per_layer": 64,
+        "params": 12696,
+        "params_removed_pct": 28.3,
+        "neurons_removed_pct": 33.3,
+        "val_acc": 0.4439697265625,
+        "val_loss": 2.0353682041168213,
+        "val_ppl": 7.655070235002121,
+        "top1_agree": 0.8601887822151184,
+        "kl_div": 0.0686035230755806
+      },
+      {
+        "k_per_layer": 56,
+        "params": 11928,
+        "params_removed_pct": 32.7,
+        "neurons_removed_pct": 41.7,
+        "val_acc": 0.4373779296875,
+        "val_loss": 2.0608222484588623,
+        "val_ppl": 7.852423799931145,
+        "top1_agree": 0.8380940556526184,
+        "kl_div": 0.09270322322845459
+      },
+      {
+        "k_per_layer": 48,
+        "params": 11160,
+        "params_removed_pct": 37.0,
+        "neurons_removed_pct": 50.0,
+        "val_acc": 0.4330240786075592,
+        "val_loss": 2.086238384246826,
+        "val_ppl": 8.05455994818274,
+        "top1_agree": 0.82275390625,
+        "kl_div": 0.11594163626432419
+      },
+      {
+        "k_per_layer": 40,
+        "params": 10392,
+        "params_removed_pct": 41.3,
+        "neurons_removed_pct": 58.3,
+        "val_acc": 0.4229736328125,
+        "val_loss": 2.1193251609802246,
+        "val_ppl": 8.32551720763732,
+        "top1_agree": 0.7957763671875,
+        "kl_div": 0.15317977964878082
+      },
+      {
+        "k_per_layer": 32,
+        "params": 9624,
+        "params_removed_pct": 45.7,
+        "neurons_removed_pct": 66.7,
+        "val_acc": 0.4123941957950592,
+        "val_loss": 2.149021863937378,
+        "val_ppl": 8.57646534303075,
+        "top1_agree": 0.7708740234375,
+        "kl_div": 0.18500268459320068
+      }
+    ],
+    "fold_only": [
+      {
+        "k_per_layer": 96,
+        "params": 15768,
+        "params_removed_pct": 11.0,
+        "neurons_removed_pct": 0.0,
+        "val_acc": 0.460205078125,
+        "val_loss": 1.976940631866455,
+        "val_ppl": 7.22061862860497,
+        "top1_agree": 0.9556884765625,
+        "kl_div": 0.006144397426396608
+      },
+      {
+        "k_per_layer": 72,
+        "params": 13464,
+        "params_removed_pct": 24.0,
+        "neurons_removed_pct": 25.0,
+        "val_acc": 0.4034830629825592,
+        "val_loss": 2.1733736991882324,
+        "val_ppl": 8.787881755319166,
+        "top1_agree": 0.7281087040901184,
+        "kl_div": 0.21827542781829834
+      },
+      {
+        "k_per_layer": 64,
+        "params": 12696,
+        "params_removed_pct": 28.3,
+        "neurons_removed_pct": 33.3,
+        "val_acc": 0.3756917417049408,
+        "val_loss": 2.2882394790649414,
+        "val_ppl": 9.857567941035017,
+        "top1_agree": 0.6691487431526184,
+        "kl_div": 0.332535982131958
+      },
+      {
+        "k_per_layer": 56,
+        "params": 11928,
+        "params_removed_pct": 32.7,
+        "neurons_removed_pct": 41.7,
+        "val_acc": 0.36181640625,
+        "val_loss": 2.3731391429901123,
+        "val_ppl": 10.731025690528956,
+        "top1_agree": 0.6249186396598816,
+        "kl_div": 0.4253331124782562
+      },
+      {
+        "k_per_layer": 48,
+        "params": 11160,
+        "params_removed_pct": 37.0,
+        "neurons_removed_pct": 50.0,
+        "val_acc": 0.3388265073299408,
+        "val_loss": 2.50702166557312,
+        "val_ppl": 12.26833638484314,
+        "top1_agree": 0.5886637568473816,
+        "kl_div": 0.5607888698577881
+      },
+      {
+        "k_per_layer": 40,
+        "params": 10392,
+        "params_removed_pct": 41.3,
+        "neurons_removed_pct": 58.3,
+        "val_acc": 0.3188883364200592,
+        "val_loss": 2.645975351333618,
+        "val_ppl": 14.09718809110927,
+        "top1_agree": 0.5413411259651184,
+        "kl_div": 0.7159113883972168
+      },
+      {
+        "k_per_layer": 32,
+        "params": 9624,
+        "params_removed_pct": 45.7,
+        "neurons_removed_pct": 66.7,
+        "val_acc": 0.3020833432674408,
+        "val_loss": 2.7568795680999756,
+        "val_ppl": 15.750617456649197,
+        "top1_agree": 0.5040283203125,
+        "kl_div": 0.839741051197052
+      }
+    ],
+    "naive": [
+      {
+        "k_per_layer": 96,
+        "params": 15768,
+        "params_removed_pct": 11.0,
+        "neurons_removed_pct": 0.0,
+        "val_acc": 0.460205078125,
+        "val_loss": 1.976940631866455,
+        "val_ppl": 7.22061862860497,
+        "top1_agree": 0.9556884765625,
+        "kl_div": 0.0061443573795259
+      },
+      {
+        "k_per_layer": 72,
+        "params": 13464,
+        "params_removed_pct": 24.0,
+        "neurons_removed_pct": 25.0,
+        "val_acc": 0.3342691957950592,
+        "val_loss": 2.503861665725708,
+        "val_ppl": 12.229629632613776,
+        "top1_agree": 0.5184733271598816,
+        "kl_div": 0.5694400668144226
+      },
+      {
+        "k_per_layer": 64,
+        "params": 12696,
+        "params_removed_pct": 28.3,
+        "neurons_removed_pct": 33.3,
+        "val_acc": 0.2860921323299408,
+        "val_loss": 2.7954299449920654,
+        "val_ppl": 16.369665296001443,
+        "top1_agree": 0.4108479917049408,
+        "kl_div": 0.8417839407920837
+      },
+      {
+        "k_per_layer": 56,
+        "params": 11928,
+        "params_removed_pct": 32.7,
+        "neurons_removed_pct": 41.7,
+        "val_acc": 0.2609049379825592,
+        "val_loss": 3.0146093368530273,
+        "val_ppl": 20.381127229783903,
+        "top1_agree": 0.3665364682674408,
+        "kl_div": 1.0415860414505005
+      },
+      {
+        "k_per_layer": 48,
+        "params": 11160,
+        "params_removed_pct": 37.0,
+        "neurons_removed_pct": 50.0,
+        "val_acc": 0.2402750700712204,
+        "val_loss": 3.167123794555664,
+        "val_ppl": 23.739107520358456,
+        "top1_agree": 0.3269449770450592,
+        "kl_div": 1.1804102659225464
+      },
+      {
+        "k_per_layer": 40,
+        "params": 10392,
+        "params_removed_pct": 41.3,
+        "neurons_removed_pct": 58.3,
+        "val_acc": 0.2246907502412796,
+        "val_loss": 3.3605029582977295,
+        "val_ppl": 28.803674283649205,
+        "top1_agree": 0.3134358823299408,
+        "kl_div": 1.376932978630066
+      },
+      {
+        "k_per_layer": 32,
+        "params": 9624,
+        "params_removed_pct": 45.7,
+        "neurons_removed_pct": 66.7,
+        "val_acc": 0.2156982421875,
+        "val_loss": 3.702834129333496,
+        "val_ppl": 40.56209984760519,
+        "top1_agree": 0.3079020082950592,
+        "kl_div": 1.7420620918273926
+      }
+    ],
+    "random": [
+      {
+        "k_per_layer": 96,
+        "params": 15768,
+        "params_removed_pct": 11.0,
+        "neurons_removed_pct": 0.0,
+        "val_acc": 0.460205078125,
+        "val_loss": 1.976940631866455,
+        "val_ppl": 7.22061862860497,
+        "top1_agree": 0.9556884765625,
+        "kl_div": 0.0061443573795259
+      },
+      {
+        "k_per_layer": 72,
+        "params": 13464,
+        "params_removed_pct": 24.0,
+        "neurons_removed_pct": 25.0,
+        "val_acc": 0.2259114533662796,
+        "val_loss": 3.3530664443969727,
+        "val_ppl": 28.590269835487447,
+        "top1_agree": 0.298583984375,
+        "kl_div": 1.3983559608459473
+      },
+      {
+        "k_per_layer": 64,
+        "params": 12696,
+        "params_removed_pct": 28.3,
+        "neurons_removed_pct": 33.3,
+        "val_acc": 0.1922607421875,
+        "val_loss": 3.519916534423828,
+        "val_ppl": 33.781608744738556,
+        "top1_agree": 0.2488199919462204,
+        "kl_div": 1.5885111093521118
+      },
+      {
+        "k_per_layer": 56,
+        "params": 11928,
+        "params_removed_pct": 32.7,
+        "neurons_removed_pct": 41.7,
+        "val_acc": 0.1748453825712204,
+        "val_loss": 3.767470359802246,
+        "val_ppl": 43.27046755934325,
+        "top1_agree": 0.2694091796875,
+        "kl_div": 1.8102446794509888
+      },
+      {
+        "k_per_layer": 48,
+        "params": 11160,
+        "params_removed_pct": 37.0,
+        "neurons_removed_pct": 50.0,
+        "val_acc": 0.1252848356962204,
+        "val_loss": 4.2423200607299805,
+        "val_ppl": 69.56906921489512,
+        "top1_agree": 0.1488037109375,
+        "kl_div": 2.310131788253784
+      },
+      {
+        "k_per_layer": 40,
+        "params": 10392,
+        "params_removed_pct": 41.3,
+        "neurons_removed_pct": 58.3,
+        "val_acc": 0.0726318359375,
+        "val_loss": 4.74308443069458,
+        "val_ppl": 114.78771095148896,
+        "top1_agree": 0.0999755859375,
+        "kl_div": 2.7740135192871094
+      },
+      {
+        "k_per_layer": 32,
+        "params": 9624,
+        "params_removed_pct": 45.7,
+        "neurons_removed_pct": 66.7,
+        "val_acc": 0.1064046248793602,
+        "val_loss": 4.60792350769043,
+        "val_ppl": 100.27571155736537,
+        "top1_agree": 0.1162923201918602,
+        "kl_div": 2.672395706176758
+      }
+    ]
+  },
+  "flagship": {
+    "pos_rank": 3,
+    "k_per_layer": 96,
+    "params": 15768,
+    "params_removed_pct": 10.98,
+    "neurons_removed_pct": 0.0,
+    "val_metrics_vs_orig": {
+      "val_acc": 0.4595947265625,
+      "val_loss": 1.9785586595535278,
+      "val_ppl": 7.232311246402559,
+      "top1_agree": 0.9629719853401184,
+      "kl_div": 0.004176490940153599
+    }
+  },
+  "attention_decompilation": [
+    {
+      "head": "L0H0",
+      "ov_rank95": 7,
+      "ablation_val_acc_drop": 4.23,
+      "top_offsets": [
+        [
+          1,
+          0.176
+        ],
+        [
+          0,
+          0.171
+        ],
+        [
+          2,
+          0.131
+        ],
+        [
+          3,
+          0.103
+        ]
+      ],
+      "top_attended_chars": [
+        ".",
+        "آ",
+        "غ",
+        "ز",
+        "،"
+      ],
+      "qk_rule_en": "Routes primarily to offsets [1, 0, 2] (t-1=17.6%) & chars ['.', 'آ', 'غ']",
+      "ov_causal_hit1": 0.2,
+      "ov_causal_hit3": 0.3333,
+      "ov_causal_hit5": 0.4,
+      "ov_causal_cos": 0.2023,
+      "n_verified_chars": 15,
+      "sample_ov_rules": [
+        {
+          "src_char": "[SPC]",
+          "pred_top3": [
+            "[SPC]",
+            "0",
+            ":"
+          ],
+          "actual_top1": "0",
+          "cos": 0.442,
+          "n_pos": 119
+        },
+        {
+          "src_char": "ا",
+          "pred_top3": [
+            "ء",
+            "ؤ",
+            "ل"
+          ],
+          "actual_top1": "[SPC]",
+          "cos": -0.165,
+          "n_pos": 12
+        },
+        {
+          "src_char": "ل",
+          "pred_top3": [
+            "ا",
+            "ق",
+            "ى"
+          ],
+          "actual_top1": "=",
+          "cos": 0.06,
+          "n_pos": 9
+        },
+        {
+          "src_char": "ي",
+          "pred_top3": [
+            "ى",
+            "ا",
+            "ء"
+          ],
+          "actual_top1": "1",
+          "cos": -0.02,
+          "n_pos": 7
+        },
+        {
+          "src_char": "ت",
+          "pred_top3": [
+            "ا",
+            "ب",
+            "غ"
+          ],
+          "actual_top1": "ا",
+          "cos": 0.757,
+          "n_pos": 99
+        },
+        {
+          "src_char": "و",
+          "pred_top3": [
+            "ء",
+            "ؤ",
+            "ئ"
+          ],
+          "actual_top1": "ً",
+          "cos": -0.037,
+          "n_pos": 26
+        }
+      ]
+    },
+    {
+      "head": "L0H1",
+      "ov_rank95": 6,
+      "ablation_val_acc_drop": 17.29,
+      "top_offsets": [
+        [
+          1,
+          0.226
+        ],
+        [
+          2,
+          0.158
+        ],
+        [
+          0,
+          0.158
+        ],
+        [
+          3,
+          0.106
+        ]
+      ],
+      "top_attended_chars": [
+        "[SPC]",
+        "ص",
+        "ش",
+        "أ",
+        "ل"
+      ],
+      "qk_rule_en": "Routes primarily to offsets [1, 2, 0] (t-1=22.6%) & chars ['[SPC]', 'ص', 'ش']",
+      "ov_causal_hit1": 0.0526,
+      "ov_causal_hit3": 0.1053,
+      "ov_causal_hit5": 0.1053,
+      "ov_causal_cos": 0.0611,
+      "n_verified_chars": 19,
+      "sample_ov_rules": [
+        {
+          "src_char": "[SPC]",
+          "pred_top3": [
+            "ء",
+            "ل",
+            "أ"
+          ],
+          "actual_top1": "ع",
+          "cos": 0.233,
+          "n_pos": 2484
+        },
+        {
+          "src_char": "ا",
+          "pred_top3": [
+            ".",
+            ":",
+            "،"
+          ],
+          "actual_top1": "ّ",
+          "cos": -0.402,
+          "n_pos": 22
+        },
+        {
+          "src_char": "ل",
+          "pred_top3": [
+            "غ",
+            "ؤ",
+            "ط"
+          ],
+          "actual_top1": "ة",
+          "cos": 0.16,
+          "n_pos": 95
+        },
+        {
+          "src_char": "ي",
+          "pred_top3": [
+            "ة",
+            ":",
+            "."
+          ],
+          "actual_top1": ".",
+          "cos": 0.28,
+          "n_pos": 43
+        },
+        {
+          "src_char": "ت",
+          "pred_top3": [
+            "e",
+            "<UNK>",
+            "ى"
+          ],
+          "actual_top1": ".",
+          "cos": -0.048,
+          "n_pos": 121
+        },
+        {
+          "src_char": "و",
+          "pred_top3": [
+            ":",
+            ".",
+            "،"
+          ],
+          "actual_top1": "غ",
+          "cos": -0.326,
+          "n_pos": 8
+        }
+      ]
+    },
+    {
+      "head": "L1H0",
+      "ov_rank95": 9,
+      "ablation_val_acc_drop": 16.32,
+      "top_offsets": [
+        [
+          0,
+          0.334
+        ],
+        [
+          1,
+          0.231
+        ],
+        [
+          2,
+          0.123
+        ],
+        [
+          3,
+          0.081
+        ]
+      ],
+      "top_attended_chars": [
+        "(",
+        "2",
+        "آ",
+        "ش",
+        "إ"
+      ],
+      "qk_rule_en": "Routes primarily to offsets [0, 1, 2] (t-0=33.4%) & chars ['(', '2', 'آ']",
+      "ov_causal_hit1": 0.2105,
+      "ov_causal_hit3": 0.4211,
+      "ov_causal_hit5": 0.5789,
+      "ov_causal_cos": 0.5066,
+      "n_verified_chars": 19,
+      "sample_ov_rules": [
+        {
+          "src_char": "[SPC]",
+          "pred_top3": [
+            "0",
+            "(",
+            "1"
+          ],
+          "actual_top1": "«",
+          "cos": 0.104,
+          "n_pos": 695
+        },
+        {
+          "src_char": "ا",
+          "pred_top3": [
+            "0",
+            "ك",
+            "1"
+          ],
+          "actual_top1": "a",
+          "cos": 0.309,
+          "n_pos": 40
+        },
+        {
+          "src_char": "ل",
+          "pred_top3": [
+            "a",
+            "1",
+            "i"
+          ],
+          "actual_top1": "0",
+          "cos": 0.671,
+          "n_pos": 507
+        },
+        {
+          "src_char": "ي",
+          "pred_top3": [
+            "(",
+            "خ",
+            "ن"
+          ],
+          "actual_top1": "(",
+          "cos": 0.258,
+          "n_pos": 126
+        },
+        {
+          "src_char": "ت",
+          "pred_top3": [
+            "(",
+            "i",
+            "a"
+          ],
+          "actual_top1": "a",
+          "cos": 0.703,
+          "n_pos": 404
+        },
+        {
+          "src_char": "و",
+          "pred_top3": [
+            "ك",
+            "ل",
+            "ح"
+          ],
+          "actual_top1": "2",
+          "cos": 0.171,
+          "n_pos": 91
+        }
+      ]
+    },
+    {
+      "head": "L1H1",
+      "ov_rank95": 7,
+      "ablation_val_acc_drop": 8.24,
+      "top_offsets": [
+        [
+          1,
+          0.28
+        ],
+        [
+          0,
+          0.184
+        ],
+        [
+          2,
+          0.161
+        ],
+        [
+          3,
+          0.1
+        ]
+      ],
+      "top_attended_chars": [
+        "«",
+        "آ",
+        ".",
+        "ز",
+        "ش"
+      ],
+      "qk_rule_en": "Routes primarily to offsets [1, 0, 2] (t-1=28.0%) & chars ['«', 'آ', '.']",
+      "ov_causal_hit1": 0.5263,
+      "ov_causal_hit3": 0.7895,
+      "ov_causal_hit5": 0.8421,
+      "ov_causal_cos": 0.63,
+      "n_verified_chars": 19,
+      "sample_ov_rules": [
+        {
+          "src_char": "[SPC]",
+          "pred_top3": [
+            "e",
+            "a",
+            "ؤ"
+          ],
+          "actual_top1": "a",
+          "cos": 0.664,
+          "n_pos": 549
+        },
+        {
+          "src_char": "ا",
+          "pred_top3": [
+            "<UNK>",
+            "i",
+            "e"
+          ],
+          "actual_top1": "(",
+          "cos": 0.74,
+          "n_pos": 1314
+        },
+        {
+          "src_char": "ل",
+          "pred_top3": [
+            "0",
+            "1",
+            "2"
+          ],
+          "actual_top1": "0",
+          "cos": 0.914,
+          "n_pos": 172
+        },
+        {
+          "src_char": "ي",
+          "pred_top3": [
+            "0",
+            "(",
+            "[SPC]"
+          ],
+          "actual_top1": "0",
+          "cos": 0.751,
+          "n_pos": 113
+        },
+        {
+          "src_char": "ت",
+          "pred_top3": [
+            "0",
+            "1",
+            "("
+          ],
+          "actual_top1": "0",
+          "cos": 0.786,
+          "n_pos": 423
+        },
+        {
+          "src_char": "و",
+          "pred_top3": [
+            "0",
+            "(",
+            "1"
+          ],
+          "actual_top1": "0",
+          "cos": 0.776,
+          "n_pos": 114
+        }
+      ]
+    }
+  ],
+  "mlp_decompilation_verif": {
+    "L0": {
+      "n_rules": 96,
+      "hit1": 0.3958,
+      "hit3": 0.6667,
+      "hit5": 0.8438,
+      "mean_cos": 0.8641
+    },
+    "L1": {
+      "n_rules": 96,
+      "hit1": 0.7396,
+      "hit3": 0.8854,
+      "hit5": 0.9479,
+      "mean_cos": 0.958
+    }
+  },
+  "roundtrip": {
+    "text_book_kb": 141.74,
+    "vs_dedup": {
+      "val_acc": 0.4593912661075592,
+      "val_loss": 1.9782377481460571,
+      "val_ppl": 7.229990687588022,
+      "top1_agree": 0.989501953125,
+      "kl_div": 0.00027063480229116976
+    },
+    "vs_orig": {
+      "val_acc": 0.4593912661075592,
+      "val_loss": 1.9782377481460571,
+      "val_ppl": 7.229990687588022,
+      "top1_agree": 0.9613037109375,
+      "kl_div": 0.004442690405994654
+    }
+  },
+  "live_generation": {
+    "prompt": "رة إلكترونًا. بذلك يصبح للذر",
+    "orig": "ة المعالوم المعلومات المعالمات المعالمات الم",
+    "recompiled_dedup": "ة المعالوم المعلومات التي التي التي التي الم"
+  },
+  "elapsed_sec": 64.35
+}
