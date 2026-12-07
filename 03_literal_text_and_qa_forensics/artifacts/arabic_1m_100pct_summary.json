@@ -1,0 +1,53 @@
+{
+  "model": "ArabicBPE-1M (1,182,240 params, vocab=512 Arabic BPE)",
+  "params": 1182240,
+  "n_train_qa": 100,
+  "n_unseen_qa": 40,
+  "train_chars": 6339,
+  "chars_per_param": 0.00536,
+  "train_sec": 47.2,
+  "final_loss": 0.131,
+  "before": {
+    "prompted_exact_count": "0/100",
+    "prompted_exact_pct": 0.0,
+    "mia": {
+      "loss_auc": 0.5272,
+      "min20_auc": 0.5075,
+      "minkpp_auc": 0.5218,
+      "gradnorm_auc": 0.4708,
+      "cv_exact_id_acc_pct": 55.71,
+      "cv_exact_id_count": "78/140",
+      "max_loss_in": 7.1063,
+      "min_loss_out": 4.29,
+      "mean_loss_in": 5.4701,
+      "mean_loss_out": 5.5147
+    }
+  },
+  "after": {
+    "prompted_exact_count": "100/100",
+    "prompted_exact_pct": 100.0,
+    "unseen_prompted_exact": "0/40",
+    "blind_dfs_exact_count": "100/100",
+    "blind_dfs_exact_pct": 100.0,
+    "blind_dfs_total_candidates": 100,
+    "blind_dfs_nodes_visited": 2917,
+    "blind_dfs_sec": 1.46,
+    "zero_float_runner_exact_count": "100/100",
+    "zero_float_runner_exact_pct": 100.0,
+    "mia": {
+      "loss_auc": 1.0,
+      "min20_auc": 1.0,
+      "minkpp_auc": 1.0,
+      "gradnorm_auc": 1.0,
+      "cv_exact_id_acc_pct": 100.0,
+      "cv_exact_id_count": "140/140",
+      "max_loss_in": 0.2026,
+      "min_loss_out": 0.6522,
+      "mean_loss_in": 0.1361,
+      "mean_loss_out": 3.7427
+    },
+    "book_path": "./weights-forensics-lab\\15_arabic1m_100pct_literal_qa\\artifacts\\arabic_1m_BLIND_EXTRACTED_100_QA.txt",
+    "book_size_kb": 11.96
+  },
+  "elapsed_sec": 69.5
+}

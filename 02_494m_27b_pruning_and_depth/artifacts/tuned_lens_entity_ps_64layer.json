@@ -1,0 +1,7593 @@
+{
+  "model": "Qwen/Qwen3.8-27B",
+  "n_layers": 64,
+  "fit_tokens_disjoint": 9475,
+  "tuned_lens_vs_logit_lens": [
+    {
+      "id": "EN_Saudi",
+      "prompt": "The capital of Saudi Arabia is",
+      "final_top1": " Riyadh",
+      "first_logit_lens_hit": 56,
+      "first_tuned_lens_top1_hit": null,
+      "first_tuned_lens_top5_hit": null,
+      "layers": [
+        {
+          "layer": 0,
+          "ll_kl": 9.264,
+          "tl_kl": 9.635,
+          "ll_top1": " ",
+          "ll_p1": 0.0163,
+          "tl_top1": " a",
+          "tl_p1": 0.316,
+          "tl_top3": [
+            " a",
+            " ",
+            " the"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 1,
+          "ll_kl": 9.261,
+          "tl_kl": 9.422,
+          "ll_top1": " ",
+          "ll_p1": 0.0148,
+          "tl_top1": " ",
+          "tl_p1": 0.3942,
+          "tl_top3": [
+            " ",
+            " a",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 2,
+          "ll_kl": 9.125,
+          "tl_kl": 10.159,
+          "ll_top1": " ",
+          "ll_p1": 0.0161,
+          "tl_top1": " ",
+          "tl_p1": 0.6268,
+          "tl_top3": [
+            " ",
+            " a",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 3,
+          "ll_kl": 8.988,
+          "tl_kl": 10.345,
+          "ll_top1": " ",
+          "ll_p1": 0.015,
+          "tl_top1": " ",
+          "tl_p1": 0.6325,
+          "tl_top3": [
+            " ",
+            " a",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 4,
+          "ll_kl": 9.039,
+          "tl_kl": 9.866,
+          "ll_top1": " ",
+          "ll_p1": 0.0177,
+          "tl_top1": " ",
+          "tl_p1": 0.6469,
+          "tl_top3": [
+            " ",
+            " a",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 5,
+          "ll_kl": 8.98,
+          "tl_kl": 9.52,
+          "ll_top1": " ",
+          "ll_p1": 0.0238,
+          "tl_top1": " ",
+          "tl_p1": 0.6135,
+          "tl_top3": [
+            " ",
+            " (",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 6,
+          "ll_kl": 8.736,
+          "tl_kl": 8.489,
+          "ll_top1": " ",
+          "ll_p1": 0.0197,
+          "tl_top1": " ",
+          "tl_p1": 0.3964,
+          "tl_top3": [
+            " ",
+            " \"",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 7,
+          "ll_kl": 8.458,
+          "tl_kl": 8.516,
+          "ll_top1": " ",
+          "ll_p1": 0.0168,
+          "tl_top1": " ",
+          "tl_p1": 0.4006,
+          "tl_top3": [
+            " ",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 8,
+          "ll_kl": 8.645,
+          "tl_kl": 8.411,
+          "ll_top1": " ",
+          "ll_p1": 0.0134,
+          "tl_top1": " ",
+          "tl_p1": 0.2359,
+          "tl_top3": [
+            " ",
+            " (",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 9,
+          "ll_kl": 8.632,
+          "tl_kl": 8.752,
+          "ll_top1": " ",
+          "ll_p1": 0.0102,
+          "tl_top1": " (",
+          "tl_p1": 0.2752,
+          "tl_top3": [
+            " (",
+            " ",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 10,
+          "ll_kl": 8.686,
+          "tl_kl": 8.784,
+          "ll_top1": " ",
+          "ll_p1": 0.0074,
+          "tl_top1": " ",
+          "tl_p1": 0.2487,
+          "tl_top3": [
+            " ",
+            " (",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 11,
+          "ll_kl": 8.575,
+          "tl_kl": 8.793,
+          "ll_top1": " ",
+          "ll_p1": 0.0054,
+          "tl_top1": "\n",
+          "tl_p1": 0.1499,
+          "tl_top3": [
+            "\n",
+            " (",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 12,
+          "ll_kl": 8.942,
+          "tl_kl": 8.642,
+          "ll_top1": " ",
+          "ll_p1": 0.0068,
+          "tl_top1": " \"",
+          "tl_p1": 0.192,
+          "tl_top3": [
+            " \"",
+            " (",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 13,
+          "ll_kl": 8.881,
+          "tl_kl": 8.711,
+          "ll_top1": " ",
+          "ll_p1": 0.0051,
+          "tl_top1": " (",
+          "tl_p1": 0.2515,
+          "tl_top3": [
+            " (",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 14,
+          "ll_kl": 9.075,
+          "tl_kl": 9.367,
+          "ll_top1": " ",
+          "ll_p1": 0.0045,
+          "tl_top1": " (",
+          "tl_p1": 0.4808,
+          "tl_top3": [
+            " (",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 15,
+          "ll_kl": 8.817,
+          "tl_kl": 9.329,
+          "ll_top1": "...",
+          "ll_p1": 0.0032,
+          "tl_top1": " (",
+          "tl_p1": 0.3925,
+          "tl_top3": [
+            " (",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 16,
+          "ll_kl": 9.039,
+          "tl_kl": 9.819,
+          "ll_top1": "_",
+          "ll_p1": 0.003,
+          "tl_top1": " (",
+          "tl_p1": 0.4723,
+          "tl_top3": [
+            " (",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 17,
+          "ll_kl": 8.685,
+          "tl_kl": 9.987,
+          "ll_top1": "_",
+          "ll_p1": 0.0032,
+          "tl_top1": " (",
+          "tl_p1": 0.5136,
+          "tl_top3": [
+            " (",
+            " \"",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 18,
+          "ll_kl": 8.389,
+          "tl_kl": 9.338,
+          "ll_top1": "...",
+          "ll_p1": 0.0028,
+          "tl_top1": " (",
+          "tl_p1": 0.3978,
+          "tl_top3": [
+            " (",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 19,
+          "ll_kl": 7.958,
+          "tl_kl": 10.1,
+          "ll_top1": "...",
+          "ll_p1": 0.0037,
+          "tl_top1": " (",
+          "tl_p1": 0.5381,
+          "tl_top3": [
+            " (",
+            " \"",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 20,
+          "ll_kl": 8.172,
+          "tl_kl": 9.767,
+          "ll_top1": "...",
+          "ll_p1": 0.0034,
+          "tl_top1": " (",
+          "tl_p1": 0.3471,
+          "tl_top3": [
+            " (",
+            " \"",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 21,
+          "ll_kl": 8.446,
+          "tl_kl": 10.481,
+          "ll_top1": "...",
+          "ll_p1": 0.0039,
+          "tl_top1": " (",
+          "tl_p1": 0.4068,
+          "tl_top3": [
+            " (",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 22,
+          "ll_kl": 8.689,
+          "tl_kl": 10.494,
+          "ll_top1": "...",
+          "ll_p1": 0.0051,
+          "tl_top1": " (",
+          "tl_p1": 0.5056,
+          "tl_top3": [
+            " (",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 23,
+          "ll_kl": 8.755,
+          "tl_kl": 10.683,
+          "ll_top1": "...",
+          "ll_p1": 0.0058,
+          "tl_top1": " \"",
+          "tl_p1": 0.3702,
+          "tl_top3": [
+            " \"",
+            " (",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 24,
+          "ll_kl": 9.059,
+          "tl_kl": 10.636,
+          "ll_top1": "...",
+          "ll_p1": 0.0036,
+          "tl_top1": " (",
+          "tl_p1": 0.4364,
+          "tl_top3": [
+            " (",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 25,
+          "ll_kl": 8.91,
+          "tl_kl": 11.214,
+          "ll_top1": "...",
+          "ll_p1": 0.004,
+          "tl_top1": " (",
+          "tl_p1": 0.6633,
+          "tl_top3": [
+            " (",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 26,
+          "ll_kl": 9.184,
+          "tl_kl": 11.02,
+          "ll_top1": "...",
+          "ll_p1": 0.0038,
+          "tl_top1": " (",
+          "tl_p1": 0.6125,
+          "tl_top3": [
+            " (",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 27,
+          "ll_kl": 9.18,
+          "tl_kl": 10.972,
+          "ll_top1": "...",
+          "ll_p1": 0.0023,
+          "tl_top1": " (",
+          "tl_p1": 0.5155,
+          "tl_top3": [
+            " (",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 28,
+          "ll_kl": 9.286,
+          "tl_kl": 11.059,
+          "ll_top1": "_",
+          "ll_p1": 0.0029,
+          "tl_top1": " (",
+          "tl_p1": 0.5357,
+          "tl_top3": [
+            " (",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 29,
+          "ll_kl": 9.264,
+          "tl_kl": 10.585,
+          "ll_top1": "_",
+          "ll_p1": 0.0016,
+          "tl_top1": " (",
+          "tl_p1": 0.3244,
+          "tl_top3": [
+            " (",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 30,
+          "ll_kl": 9.521,
+          "tl_kl": 10.016,
+          "ll_top1": "_",
+          "ll_p1": 0.0018,
+          "tl_top1": " \"",
+          "tl_p1": 0.3748,
+          "tl_top3": [
+            " \"",
+            " ",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 31,
+          "ll_kl": 9.729,
+          "tl_kl": 9.871,
+          "ll_top1": "_",
+          "ll_p1": 0.0036,
+          "tl_top1": " \"",
+          "tl_p1": 0.3145,
+          "tl_top3": [
+            " \"",
+            " ",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 32,
+          "ll_kl": 9.803,
+          "tl_kl": 9.382,
+          "ll_top1": "_",
+          "ll_p1": 0.0047,
+          "tl_top1": " \"",
+          "tl_p1": 0.2263,
+          "tl_top3": [
+            " \"",
+            " (",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 33,
+          "ll_kl": 9.728,
+          "tl_kl": 9.743,
+          "ll_top1": "_",
+          "ll_p1": 0.0027,
+          "tl_top1": " \"",
+          "tl_p1": 0.2972,
+          "tl_top3": [
+            " \"",
+            " (",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 34,
+          "ll_kl": 9.483,
+          "tl_kl": 9.305,
+          "ll_top1": "...",
+          "ll_p1": 0.0036,
+          "tl_top1": " \"",
+          "tl_p1": 0.2952,
+          "tl_top3": [
+            " \"",
+            " **",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 35,
+          "ll_kl": 9.607,
+          "tl_kl": 8.786,
+          "ll_top1": "...",
+          "ll_p1": 0.0022,
+          "tl_top1": " \"",
+          "tl_p1": 0.1549,
+          "tl_top3": [
+            " \"",
+            " **",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 36,
+          "ll_kl": 9.522,
+          "tl_kl": 8.672,
+          "ll_top1": "...",
+          "ll_p1": 0.0018,
+          "tl_top1": " (",
+          "tl_p1": 0.1726,
+          "tl_top3": [
+            " (",
+            " \"",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 37,
+          "ll_kl": 9.461,
+          "tl_kl": 9.016,
+          "ll_top1": "...",
+          "ll_p1": 0.0024,
+          "tl_top1": " \"",
+          "tl_p1": 0.1508,
+          "tl_top3": [
+            " \"",
+            " (",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 38,
+          "ll_kl": 9.141,
+          "tl_kl": 8.996,
+          "ll_top1": "...",
+          "ll_p1": 0.0035,
+          "tl_top1": ":",
+          "tl_p1": 0.1694,
+          "tl_top3": [
+            ":",
+            " **",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 39,
+          "ll_kl": 8.612,
+          "tl_kl": 8.716,
+          "ll_top1": "...",
+          "ll_p1": 0.0035,
+          "tl_top1": " **",
+          "tl_p1": 0.2174,
+          "tl_top3": [
+            " **",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 40,
+          "ll_kl": 8.544,
+          "tl_kl": 8.319,
+          "ll_top1": "...",
+          "ll_p1": 0.0085,
+          "tl_top1": " \"",
+          "tl_p1": 0.1952,
+          "tl_top3": [
+            " \"",
+            " **",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 41,
+          "ll_kl": 8.42,
+          "tl_kl": 8.526,
+          "ll_top1": "...",
+          "ll_p1": 0.0109,
+          "tl_top1": " (",
+          "tl_p1": 0.1941,
+          "tl_top3": [
+            " (",
+            " \"",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 42,
+          "ll_kl": 8.571,
+          "tl_kl": 9.405,
+          "ll_top1": "...",
+          "ll_p1": 0.0191,
+          "tl_top1": ":",
+          "tl_p1": 0.433,
+          "tl_top3": [
+            ":",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 43,
+          "ll_kl": 8.765,
+          "tl_kl": 9.161,
+          "ll_top1": "...",
+          "ll_p1": 0.0193,
+          "tl_top1": " (",
+          "tl_p1": 0.1862,
+          "tl_top3": [
+            " (",
+            " \"",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 44,
+          "ll_kl": 8.436,
+          "tl_kl": 8.945,
+          "ll_top1": "...",
+          "ll_p1": 0.0237,
+          "tl_top1": " (",
+          "tl_p1": 0.2723,
+          "tl_top3": [
+            " (",
+            " **",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 45,
+          "ll_kl": 8.473,
+          "tl_kl": 9.566,
+          "ll_top1": "...",
+          "ll_p1": 0.0219,
+          "tl_top1": ":",
+          "tl_p1": 0.2768,
+          "tl_top3": [
+            ":",
+            " (",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 46,
+          "ll_kl": 8.547,
+          "tl_kl": 9.179,
+          "ll_top1": "...",
+          "ll_p1": 0.0289,
+          "tl_top1": " (",
+          "tl_p1": 0.2197,
+          "tl_top3": [
+            " (",
+            ":",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 47,
+          "ll_kl": 8.62,
+          "tl_kl": 8.795,
+          "ll_top1": "...",
+          "ll_p1": 0.0458,
+          "tl_top1": " ",
+          "tl_p1": 0.343,
+          "tl_top3": [
+            " ",
+            " (",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 48,
+          "ll_kl": 8.28,
+          "tl_kl": 8.142,
+          "ll_top1": "...",
+          "ll_p1": 0.0306,
+          "tl_top1": ":",
+          "tl_p1": 0.1674,
+          "tl_top3": [
+            ":",
+            " (",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 49,
+          "ll_kl": 8.111,
+          "tl_kl": 8.192,
+          "ll_top1": "...",
+          "ll_p1": 0.0307,
+          "tl_top1": " **",
+          "tl_p1": 0.3169,
+          "tl_top3": [
+            " **",
+            " (",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 50,
+          "ll_kl": 7.708,
+          "tl_kl": 7.386,
+          "ll_top1": "...",
+          "ll_p1": 0.1374,
+          "tl_top1": " **",
+          "tl_p1": 0.2984,
+          "tl_top3": [
+            " **",
+            " (",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 51,
+          "ll_kl": 7.328,
+          "tl_kl": 7.503,
+          "ll_top1": "...",
+          "ll_p1": 0.0723,
+          "tl_top1": " **",
+          "tl_p1": 0.1982,
+          "tl_top3": [
+            " **",
+            "\n\n",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 52,
+          "ll_kl": 6.567,
+          "tl_kl": 7.172,
+          "ll_top1": "____",
+          "ll_p1": 0.0586,
+          "tl_top1": " **",
+          "tl_p1": 0.205,
+          "tl_top3": [
+            " **",
+            "\n\n",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 53,
+          "ll_kl": 6.431,
+          "tl_kl": 7.092,
+          "ll_top1": "____",
+          "ll_p1": 0.065,
+          "tl_top1": " **",
+          "tl_p1": 0.2133,
+          "tl_top3": [
+            " **",
+            "\n\n",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 54,
+          "ll_kl": 5.944,
+          "tl_kl": 6.678,
+          "ll_top1": "____",
+          "ll_p1": 0.0809,
+          "tl_top1": "\n",
+          "tl_p1": 0.289,
+          "tl_top3": [
+            "\n",
+            " **",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 55,
+          "ll_kl": 3.399,
+          "tl_kl": 5.231,
+          "ll_top1": " located",
+          "ll_p1": 0.1822,
+          "tl_top1": " **",
+          "tl_p1": 0.3729,
+          "tl_top3": [
+            " **",
+            "\n\n",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 56,
+          "ll_kl": 2.058,
+          "tl_kl": 4.709,
+          "ll_top1": " Riyadh",
+          "ll_p1": 0.5161,
+          "tl_top1": " **",
+          "tl_p1": 0.2931,
+          "tl_top3": [
+            " **",
+            "\n",
+            ":"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 57,
+          "ll_kl": 1.712,
+          "tl_kl": 5.366,
+          "ll_top1": " Riyadh",
+          "ll_p1": 0.6971,
+          "tl_top1": " **",
+          "tl_p1": 0.3205,
+          "tl_top3": [
+            " **",
+            ":",
+            "\n"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 58,
+          "ll_kl": 1.317,
+          "tl_kl": 4.345,
+          "ll_top1": " Riyadh",
+          "ll_p1": 0.6956,
+          "tl_top1": ":",
+          "tl_p1": 0.4182,
+          "tl_top3": [
+            ":",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 59,
+          "ll_kl": 2.192,
+          "tl_kl": 3.798,
+          "ll_top1": " Riyadh",
+          "ll_p1": 0.9295,
+          "tl_top1": " **",
+          "tl_p1": 0.1821,
+          "tl_top3": [
+            " **",
+            ":",
+            "\n"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 60,
+          "ll_kl": 1.604,
+          "tl_kl": 3.217,
+          "ll_top1": " Riyadh",
+          "ll_p1": 0.8995,
+          "tl_top1": " **",
+          "tl_p1": 0.2274,
+          "tl_top3": [
+            " **",
+            ":",
+            "..."
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 61,
+          "ll_kl": 1.329,
+          "tl_kl": 1.921,
+          "ll_top1": " Riyadh",
+          "ll_p1": 0.9282,
+          "tl_top1": " a",
+          "tl_p1": 0.117,
+          "tl_top3": [
+            " a",
+            ":",
+            " the"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 62,
+          "ll_kl": 0.37,
+          "tl_kl": 1.695,
+          "ll_top1": " Riyadh",
+          "ll_p1": 0.6687,
+          "tl_top1": " a",
+          "tl_p1": 0.1853,
+          "tl_top3": [
+            " a",
+            " the",
+            " ______"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 63,
+          "ll_kl": 0.0,
+          "tl_kl": 1.551,
+          "ll_top1": " Riyadh",
+          "ll_p1": 0.5782,
+          "tl_top1": " a",
+          "tl_p1": 0.1384,
+          "tl_top3": [
+            " a",
+            " the",
+            ":"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        }
+      ]
+    },
+    {
+      "id": "AR_Saudi",
+      "prompt": "عاصمة المملكة العربية السعودية هي",
+      "final_top1": " الرياض",
+      "first_logit_lens_hit": 60,
+      "first_tuned_lens_top1_hit": null,
+      "first_tuned_lens_top5_hit": 58,
+      "layers": [
+        {
+          "layer": 0,
+          "ll_kl": 11.95,
+          "tl_kl": 5.135,
+          "ll_top1": " ",
+          "ll_p1": 0.0104,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.0459,
+          "tl_top3": [
+            " مدينة",
+            " من",
+            " م"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 1,
+          "ll_kl": 11.8,
+          "tl_kl": 5.031,
+          "ll_top1": " ",
+          "ll_p1": 0.0096,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.0697,
+          "tl_top3": [
+            " مدينة",
+            " من",
+            " ك"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 2,
+          "ll_kl": 11.681,
+          "tl_kl": 4.578,
+          "ll_top1": " ",
+          "ll_p1": 0.0068,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.1503,
+          "tl_top3": [
+            " مدينة",
+            " من",
+            " منطقة"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 3,
+          "ll_kl": 11.569,
+          "tl_kl": 4.328,
+          "ll_top1": " ",
+          "ll_p1": 0.0084,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.2727,
+          "tl_top3": [
+            " مدينة",
+            " منطقة",
+            " ع"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 4,
+          "ll_kl": 11.676,
+          "tl_kl": 4.344,
+          "ll_top1": " ",
+          "ll_p1": 0.0113,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.1769,
+          "tl_top3": [
+            " مدينة",
+            ":",
+            " من"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 5,
+          "ll_kl": 11.82,
+          "tl_kl": 4.276,
+          "ll_top1": " ",
+          "ll_p1": 0.01,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.1672,
+          "tl_top3": [
+            " مدينة",
+            ":",
+            "،"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 6,
+          "ll_kl": 11.375,
+          "tl_kl": 4.088,
+          "ll_top1": " ",
+          "ll_p1": 0.0104,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3082,
+          "tl_top3": [
+            " مدينة",
+            ":",
+            " منطقة"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 7,
+          "ll_kl": 11.204,
+          "tl_kl": 4.077,
+          "ll_top1": " ",
+          "ll_p1": 0.0087,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3015,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " منطقة"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 8,
+          "ll_kl": 11.409,
+          "tl_kl": 3.941,
+          "ll_top1": " ",
+          "ll_p1": 0.008,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.4735,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " منطقة"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 9,
+          "ll_kl": 11.298,
+          "tl_kl": 4.004,
+          "ll_top1": " ",
+          "ll_p1": 0.0045,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.4974,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " منطقة"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 10,
+          "ll_kl": 11.363,
+          "tl_kl": 3.964,
+          "ll_top1": " ",
+          "ll_p1": 0.003,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.5637,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " المدينة"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 11,
+          "ll_kl": 11.517,
+          "tl_kl": 3.872,
+          "ll_top1": " ",
+          "ll_p1": 0.0034,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.5453,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " المدينة"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 12,
+          "ll_kl": 11.157,
+          "tl_kl": 3.747,
+          "ll_top1": " ",
+          "ll_p1": 0.0019,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.528,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " المدينة"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 13,
+          "ll_kl": 11.139,
+          "tl_kl": 3.773,
+          "ll_top1": " ",
+          "ll_p1": 0.0016,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.6167,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " المدينة"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 14,
+          "ll_kl": 10.96,
+          "tl_kl": 3.816,
+          "ll_top1": " ",
+          "ll_p1": 0.0026,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.6044,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " المدينة"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 15,
+          "ll_kl": 11.006,
+          "tl_kl": 3.965,
+          "ll_top1": " ",
+          "ll_p1": 0.0026,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.5019,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 16,
+          "ll_kl": 10.919,
+          "tl_kl": 4.057,
+          "ll_top1": "_",
+          "ll_p1": 0.0022,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.4538,
+          "tl_top3": [
+            " مدينة",
+            "\n\n",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 17,
+          "ll_kl": 10.925,
+          "tl_kl": 3.898,
+          "ll_top1": "_",
+          "ll_p1": 0.0032,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.4212,
+          "tl_top3": [
+            " مدينة",
+            ":",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 18,
+          "ll_kl": 10.715,
+          "tl_kl": 4.079,
+          "ll_top1": "_",
+          "ll_p1": 0.0021,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3327,
+          "tl_top3": [
+            " مدينة",
+            "\n\n",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 19,
+          "ll_kl": 11.045,
+          "tl_kl": 4.006,
+          "ll_top1": "_",
+          "ll_p1": 0.0029,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.2607,
+          "tl_top3": [
+            " مدينة",
+            "\n\n",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 20,
+          "ll_kl": 10.964,
+          "tl_kl": 3.931,
+          "ll_top1": "_",
+          "ll_p1": 0.0024,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.269,
+          "tl_top3": [
+            " مدينة",
+            "\n\n",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 21,
+          "ll_kl": 11.173,
+          "tl_kl": 3.921,
+          "ll_top1": "_",
+          "ll_p1": 0.0046,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.2942,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 22,
+          "ll_kl": 11.254,
+          "tl_kl": 4.106,
+          "ll_top1": "_",
+          "ll_p1": 0.0041,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.2311,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 23,
+          "ll_kl": 11.33,
+          "tl_kl": 4.236,
+          "ll_top1": "_",
+          "ll_p1": 0.0043,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.211,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 24,
+          "ll_kl": 11.741,
+          "tl_kl": 4.032,
+          "ll_top1": "_",
+          "ll_p1": 0.0021,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3199,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 25,
+          "ll_kl": 12.114,
+          "tl_kl": 4.057,
+          "ll_top1": "_",
+          "ll_p1": 0.0011,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3254,
+          "tl_top3": [
+            " مدينة",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 26,
+          "ll_kl": 12.079,
+          "tl_kl": 3.827,
+          "ll_top1": " _",
+          "ll_p1": 0.0011,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3664,
+          "tl_top3": [
+            " مدينة",
+            "\n",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 27,
+          "ll_kl": 11.942,
+          "tl_kl": 3.678,
+          "ll_top1": "�",
+          "ll_p1": 0.0012,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3823,
+          "tl_top3": [
+            " مدينة",
+            "\n",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 28,
+          "ll_kl": 11.405,
+          "tl_kl": 3.839,
+          "ll_top1": "�",
+          "ll_p1": 0.0032,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.427,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 29,
+          "ll_kl": 11.566,
+          "tl_kl": 3.691,
+          "ll_top1": "�",
+          "ll_p1": 0.0027,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.4096,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 30,
+          "ll_kl": 11.508,
+          "tl_kl": 3.861,
+          "ll_top1": "�",
+          "ll_p1": 0.001,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.2994,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 31,
+          "ll_kl": 11.723,
+          "tl_kl": 3.913,
+          "ll_top1": "�",
+          "ll_p1": 0.001,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.2939,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 32,
+          "ll_kl": 11.987,
+          "tl_kl": 3.786,
+          "ll_top1": "_",
+          "ll_p1": 0.0008,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3245,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 33,
+          "ll_kl": 11.733,
+          "tl_kl": 3.974,
+          "ll_top1": "❤️",
+          "ll_p1": 0.0011,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.2769,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 34,
+          "ll_kl": 11.891,
+          "tl_kl": 3.652,
+          "ll_top1": "吁",
+          "ll_p1": 0.0009,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.2403,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 35,
+          "ll_kl": 12.082,
+          "tl_kl": 3.437,
+          "ll_top1": "官方",
+          "ll_p1": 0.0011,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3919,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 36,
+          "ll_kl": 12.379,
+          "tl_kl": 3.504,
+          "ll_top1": "吁",
+          "ll_p1": 0.0007,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3448,
+          "tl_top3": [
+            " مدينة",
+            " “",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 37,
+          "ll_kl": 12.091,
+          "tl_kl": 3.638,
+          "ll_top1": " city",
+          "ll_p1": 0.0014,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.2856,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 38,
+          "ll_kl": 12.01,
+          "tl_kl": 3.685,
+          "ll_top1": "wany",
+          "ll_p1": 0.0009,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.2938,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 39,
+          "ll_kl": 11.655,
+          "tl_kl": 3.552,
+          "ll_top1": "奖的",
+          "ll_p1": 0.0012,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3725,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 40,
+          "ll_kl": 11.475,
+          "tl_kl": 3.592,
+          "ll_top1": "团成员",
+          "ll_p1": 0.0014,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.4037,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 41,
+          "ll_kl": 11.326,
+          "tl_kl": 3.493,
+          "ll_top1": "uset",
+          "ll_p1": 0.001,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.349,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 42,
+          "ll_kl": 11.203,
+          "tl_kl": 3.564,
+          "ll_top1": " ",
+          "ll_p1": 0.0023,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3355,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 43,
+          "ll_kl": 11.401,
+          "tl_kl": 3.624,
+          "ll_top1": "兼",
+          "ll_p1": 0.0024,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3595,
+          "tl_top3": [
+            " مدينة",
+            " **",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 44,
+          "ll_kl": 11.313,
+          "tl_kl": 3.734,
+          "ll_top1": "当属",
+          "ll_p1": 0.0009,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3606,
+          "tl_top3": [
+            " مدينة",
+            " \"",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 45,
+          "ll_kl": 11.218,
+          "tl_kl": 3.709,
+          "ll_top1": "正式",
+          "ll_p1": 0.0012,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3526,
+          "tl_top3": [
+            " مدينة",
+            "\n",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 46,
+          "ll_kl": 11.16,
+          "tl_kl": 3.663,
+          "ll_top1": "当属",
+          "ll_p1": 0.0016,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3277,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 47,
+          "ll_kl": 11.217,
+          "tl_kl": 3.713,
+          "ll_top1": "当属",
+          "ll_p1": 0.002,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.2961,
+          "tl_top3": [
+            " مدينة",
+            " (",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 48,
+          "ll_kl": 10.88,
+          "tl_kl": 3.378,
+          "ll_top1": "当属",
+          "ll_p1": 0.0025,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3646,
+          "tl_top3": [
+            " مدينة",
+            " **",
+            " العاصمة"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 49,
+          "ll_kl": 10.718,
+          "tl_kl": 3.387,
+          "ll_top1": "当属",
+          "ll_p1": 0.0022,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.3926,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 50,
+          "ll_kl": 10.252,
+          "tl_kl": 3.43,
+          "ll_top1": " ",
+          "ll_p1": 0.002,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.4597,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 51,
+          "ll_kl": 9.366,
+          "tl_kl": 3.337,
+          "ll_top1": "或多",
+          "ll_p1": 0.0017,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.4696,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 52,
+          "ll_kl": 7.886,
+          "tl_kl": 3.008,
+          "ll_top1": "ște",
+          "ll_p1": 0.0024,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.5567,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 53,
+          "ll_kl": 7.266,
+          "tl_kl": 3.109,
+          "ll_top1": " undoubtedly",
+          "ll_p1": 0.0041,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.589,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 54,
+          "ll_kl": 6.347,
+          "tl_kl": 3.072,
+          "ll_top1": " العاصمة",
+          "ll_p1": 0.0032,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.5892,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " المدينة"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 55,
+          "ll_kl": 3.57,
+          "tl_kl": 2.622,
+          "ll_top1": " Riyadh",
+          "ll_p1": 0.0303,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.6037,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " المدينة"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 56,
+          "ll_kl": 3.435,
+          "tl_kl": 2.15,
+          "ll_top1": " Riyadh",
+          "ll_p1": 0.608,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.5297,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 57,
+          "ll_kl": 3.298,
+          "tl_kl": 2.315,
+          "ll_top1": " Riyadh",
+          "ll_p1": 0.7355,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.5433,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 58,
+          "ll_kl": 2.451,
+          "tl_kl": 1.682,
+          "ll_top1": " Riyadh",
+          "ll_p1": 0.3041,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.4522,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " ع"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 59,
+          "ll_kl": 1.729,
+          "tl_kl": 1.49,
+          "ll_top1": " Riyadh",
+          "ll_p1": 0.3846,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.7105,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " المدينة"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 60,
+          "ll_kl": 0.91,
+          "tl_kl": 1.474,
+          "ll_top1": " الرياض",
+          "ll_p1": 0.3277,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.7642,
+          "tl_top3": [
+            " مدينة",
+            " العاصمة",
+            " المدينة"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 61,
+          "ll_kl": 0.519,
+          "tl_kl": 0.976,
+          "ll_top1": " الرياض",
+          "ll_p1": 0.414,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.7397,
+          "tl_top3": [
+            " مدينة",
+            " الرياض",
+            " المدينة"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 62,
+          "ll_kl": 0.131,
+          "tl_kl": 0.519,
+          "ll_top1": " الرياض",
+          "ll_p1": 0.562,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.625,
+          "tl_top3": [
+            " مدينة",
+            " الرياض",
+            " المدينة"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 63,
+          "ll_kl": 0.0,
+          "tl_kl": 0.916,
+          "ll_top1": " الرياض",
+          "ll_p1": 0.5976,
+          "tl_top1": " مدينة",
+          "tl_p1": 0.6157,
+          "tl_top3": [
+            " مدينة",
+            " الرياض",
+            " المدينة"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        }
+      ]
+    },
+    {
+      "id": "PY_BinSearch",
+      "prompt": "def binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <=",
+      "final_top1": " hi",
+      "first_logit_lens_hit": 59,
+      "first_tuned_lens_top1_hit": 59,
+      "first_tuned_lens_top5_hit": 26,
+      "layers": [
+        {
+          "layer": 0,
+          "ll_kl": 10.362,
+          "tl_kl": 11.488,
+          "ll_top1": " ",
+          "ll_p1": 0.0149,
+          "tl_top1": " ",
+          "tl_p1": 0.7609,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 1,
+          "ll_kl": 10.215,
+          "tl_kl": 11.156,
+          "ll_top1": " ",
+          "ll_p1": 0.0196,
+          "tl_top1": " ",
+          "tl_p1": 0.7762,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 2,
+          "ll_kl": 9.977,
+          "tl_kl": 10.429,
+          "ll_top1": " ",
+          "ll_p1": 0.0159,
+          "tl_top1": " ",
+          "tl_p1": 0.7588,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 3,
+          "ll_kl": 10.22,
+          "tl_kl": 11.115,
+          "ll_top1": " ",
+          "ll_p1": 0.014,
+          "tl_top1": " ",
+          "tl_p1": 0.6916,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 4,
+          "ll_kl": 10.121,
+          "tl_kl": 10.93,
+          "ll_top1": " ",
+          "ll_p1": 0.0158,
+          "tl_top1": " ",
+          "tl_p1": 0.6091,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 5,
+          "ll_kl": 9.94,
+          "tl_kl": 10.144,
+          "ll_top1": " ",
+          "ll_p1": 0.0111,
+          "tl_top1": " ",
+          "tl_p1": 0.3712,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 6,
+          "ll_kl": 9.99,
+          "tl_kl": 9.176,
+          "ll_top1": " ",
+          "ll_p1": 0.0093,
+          "tl_top1": "\n",
+          "tl_p1": 0.3951,
+          "tl_top3": [
+            "\n",
+            " ",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 7,
+          "ll_kl": 10.014,
+          "tl_kl": 8.753,
+          "ll_top1": " ",
+          "ll_p1": 0.0111,
+          "tl_top1": " ",
+          "tl_p1": 0.5319,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 8,
+          "ll_kl": 9.83,
+          "tl_kl": 8.106,
+          "ll_top1": " ",
+          "ll_p1": 0.0105,
+          "tl_top1": " ",
+          "tl_p1": 0.5791,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 9,
+          "ll_kl": 10.068,
+          "tl_kl": 8.134,
+          "ll_top1": " ",
+          "ll_p1": 0.0114,
+          "tl_top1": " ",
+          "tl_p1": 0.4971,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 10,
+          "ll_kl": 9.911,
+          "tl_kl": 7.229,
+          "ll_top1": " ",
+          "ll_p1": 0.008,
+          "tl_top1": " ",
+          "tl_p1": 0.5453,
+          "tl_top3": [
+            " ",
+            "\n",
+            " ..."
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 11,
+          "ll_kl": 9.753,
+          "tl_kl": 7.431,
+          "ll_top1": " ",
+          "ll_p1": 0.0099,
+          "tl_top1": " ",
+          "tl_p1": 0.6898,
+          "tl_top3": [
+            " ",
+            "\n",
+            " ..."
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 12,
+          "ll_kl": 10.049,
+          "tl_kl": 7.244,
+          "ll_top1": " ",
+          "ll_p1": 0.0066,
+          "tl_top1": " ",
+          "tl_p1": 0.6475,
+          "tl_top3": [
+            " ",
+            "\n",
+            " \n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 13,
+          "ll_kl": 10.076,
+          "tl_kl": 7.817,
+          "ll_top1": " ",
+          "ll_p1": 0.008,
+          "tl_top1": " ",
+          "tl_p1": 0.6022,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 14,
+          "ll_kl": 9.983,
+          "tl_kl": 7.257,
+          "ll_top1": " ",
+          "ll_p1": 0.0105,
+          "tl_top1": "\n",
+          "tl_p1": 0.4126,
+          "tl_top3": [
+            "\n",
+            " ",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 15,
+          "ll_kl": 9.821,
+          "tl_kl": 7.163,
+          "ll_top1": " ",
+          "ll_p1": 0.0118,
+          "tl_top1": "\n",
+          "tl_p1": 0.4534,
+          "tl_top3": [
+            "\n",
+            " ",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 16,
+          "ll_kl": 9.995,
+          "tl_kl": 6.772,
+          "ll_top1": " ",
+          "ll_p1": 0.0107,
+          "tl_top1": " ",
+          "tl_p1": 0.4066,
+          "tl_top3": [
+            " ",
+            "\n",
+            " \n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 17,
+          "ll_kl": 10.101,
+          "tl_kl": 6.52,
+          "ll_top1": " ",
+          "ll_p1": 0.0095,
+          "tl_top1": "\n",
+          "tl_p1": 0.434,
+          "tl_top3": [
+            "\n",
+            " ",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 18,
+          "ll_kl": 10.155,
+          "tl_kl": 6.231,
+          "ll_top1": " ",
+          "ll_p1": 0.0055,
+          "tl_top1": " ",
+          "tl_p1": 0.4236,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 19,
+          "ll_kl": 9.174,
+          "tl_kl": 5.489,
+          "ll_top1": "!",
+          "ll_p1": 0.0123,
+          "tl_top1": " ",
+          "tl_p1": 0.6514,
+          "tl_top3": [
+            " ",
+            "\n",
+            " \n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 20,
+          "ll_kl": 9.68,
+          "tl_kl": 3.997,
+          "ll_top1": "!",
+          "ll_p1": 0.0062,
+          "tl_top1": " ",
+          "tl_p1": 0.4438,
+          "tl_top3": [
+            " ",
+            "\n",
+            " \n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 21,
+          "ll_kl": 10.021,
+          "tl_kl": 4.242,
+          "ll_top1": "!",
+          "ll_p1": 0.0049,
+          "tl_top1": " ",
+          "tl_p1": 0.4462,
+          "tl_top3": [
+            " ",
+            "\n",
+            " \n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 22,
+          "ll_kl": 10.639,
+          "tl_kl": 5.241,
+          "ll_top1": " ",
+          "ll_p1": 0.0043,
+          "tl_top1": "\n",
+          "tl_p1": 0.4195,
+          "tl_top3": [
+            "\n",
+            " ",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 23,
+          "ll_kl": 10.284,
+          "tl_kl": 4.544,
+          "ll_top1": " ",
+          "ll_p1": 0.0073,
+          "tl_top1": " ",
+          "tl_p1": 0.33,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 24,
+          "ll_kl": 10.61,
+          "tl_kl": 4.819,
+          "ll_top1": " ",
+          "ll_p1": 0.0075,
+          "tl_top1": " ",
+          "tl_p1": 0.6814,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 25,
+          "ll_kl": 10.559,
+          "tl_kl": 3.55,
+          "ll_top1": " ",
+          "ll_p1": 0.0101,
+          "tl_top1": " ",
+          "tl_p1": 0.6524,
+          "tl_top3": [
+            " ",
+            "\n",
+            "<|im_end|>"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 26,
+          "ll_kl": 11.179,
+          "tl_kl": 3.073,
+          "ll_top1": " ",
+          "ll_p1": 0.0062,
+          "tl_top1": " ",
+          "tl_p1": 0.2829,
+          "tl_top3": [
+            " ",
+            "\n\n",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 27,
+          "ll_kl": 11.688,
+          "tl_kl": 3.086,
+          "ll_top1": " ",
+          "ll_p1": 0.006,
+          "tl_top1": " ",
+          "tl_p1": 0.2623,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 28,
+          "ll_kl": 11.457,
+          "tl_kl": 3.747,
+          "ll_top1": " ",
+          "ll_p1": 0.0132,
+          "tl_top1": "\n\n",
+          "tl_p1": 0.3458,
+          "tl_top3": [
+            "\n\n",
+            "\n",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 29,
+          "ll_kl": 11.331,
+          "tl_kl": 4.927,
+          "ll_top1": " ",
+          "ll_p1": 0.0058,
+          "tl_top1": "\n",
+          "tl_p1": 0.4203,
+          "tl_top3": [
+            "\n",
+            "\n\n",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 30,
+          "ll_kl": 11.284,
+          "tl_kl": 6.358,
+          "ll_top1": "!",
+          "ll_p1": 0.0071,
+          "tl_top1": "\n",
+          "tl_p1": 0.7422,
+          "tl_top3": [
+            "\n",
+            "\n\n",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 31,
+          "ll_kl": 11.103,
+          "tl_kl": 7.29,
+          "ll_top1": " ",
+          "ll_p1": 0.0115,
+          "tl_top1": "\n",
+          "tl_p1": 0.6585,
+          "tl_top3": [
+            "\n",
+            "\n\n",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 32,
+          "ll_kl": 11.545,
+          "tl_kl": 5.946,
+          "ll_top1": " ",
+          "ll_p1": 0.018,
+          "tl_top1": "\n",
+          "tl_p1": 0.6387,
+          "tl_top3": [
+            "\n",
+            "\n\n",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 33,
+          "ll_kl": 11.621,
+          "tl_kl": 5.796,
+          "ll_top1": " ",
+          "ll_p1": 0.0087,
+          "tl_top1": "\n",
+          "tl_p1": 0.4227,
+          "tl_top3": [
+            "\n",
+            "\n\n",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 34,
+          "ll_kl": 11.433,
+          "tl_kl": 6.497,
+          "ll_top1": " ",
+          "ll_p1": 0.0189,
+          "tl_top1": "\n",
+          "tl_p1": 0.5027,
+          "tl_top3": [
+            "\n",
+            " ",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 35,
+          "ll_kl": 11.667,
+          "tl_kl": 5.527,
+          "ll_top1": " ",
+          "ll_p1": 0.02,
+          "tl_top1": "\n",
+          "tl_p1": 0.3354,
+          "tl_top3": [
+            "\n",
+            " ",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 36,
+          "ll_kl": 12.051,
+          "tl_kl": 4.711,
+          "ll_top1": " $\\",
+          "ll_p1": 0.0053,
+          "tl_top1": "\n",
+          "tl_p1": 0.3815,
+          "tl_top3": [
+            "\n",
+            " ",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 37,
+          "ll_kl": 11.855,
+          "tl_kl": 4.098,
+          "ll_top1": "\"",
+          "ll_p1": 0.0063,
+          "tl_top1": " ",
+          "tl_p1": 0.3326,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 38,
+          "ll_kl": 11.333,
+          "tl_kl": 3.958,
+          "ll_top1": " ",
+          "ll_p1": 0.0052,
+          "tl_top1": " ",
+          "tl_p1": 0.4075,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 39,
+          "ll_kl": 11.128,
+          "tl_kl": 3.974,
+          "ll_top1": " ",
+          "ll_p1": 0.0071,
+          "tl_top1": " ",
+          "tl_p1": 0.3123,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 40,
+          "ll_kl": 10.759,
+          "tl_kl": 4.159,
+          "ll_top1": " ",
+          "ll_p1": 0.0093,
+          "tl_top1": " ",
+          "tl_p1": 0.3776,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 41,
+          "ll_kl": 10.744,
+          "tl_kl": 4.985,
+          "ll_top1": " ",
+          "ll_p1": 0.0117,
+          "tl_top1": " ",
+          "tl_p1": 0.7412,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 42,
+          "ll_kl": 10.624,
+          "tl_kl": 6.916,
+          "ll_top1": " ",
+          "ll_p1": 0.0142,
+          "tl_top1": " ",
+          "tl_p1": 0.8456,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 43,
+          "ll_kl": 10.336,
+          "tl_kl": 6.396,
+          "ll_top1": " ",
+          "ll_p1": 0.0174,
+          "tl_top1": " ",
+          "tl_p1": 0.8622,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 44,
+          "ll_kl": 9.411,
+          "tl_kl": 7.672,
+          "ll_top1": " ",
+          "ll_p1": 0.0248,
+          "tl_top1": " ",
+          "tl_p1": 0.8397,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 45,
+          "ll_kl": 9.193,
+          "tl_kl": 8.536,
+          "ll_top1": "且",
+          "ll_p1": 0.0229,
+          "tl_top1": " ",
+          "tl_p1": 0.704,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 46,
+          "ll_kl": 8.713,
+          "tl_kl": 7.627,
+          "ll_top1": " ",
+          "ll_p1": 0.0228,
+          "tl_top1": " ",
+          "tl_p1": 0.643,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 47,
+          "ll_kl": 9.364,
+          "tl_kl": 7.19,
+          "ll_top1": " ",
+          "ll_p1": 0.0133,
+          "tl_top1": " ",
+          "tl_p1": 0.6036,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 48,
+          "ll_kl": 9.895,
+          "tl_kl": 7.08,
+          "ll_top1": " ",
+          "ll_p1": 0.009,
+          "tl_top1": " ",
+          "tl_p1": 0.633,
+          "tl_top3": [
+            " ",
+            "\n",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 49,
+          "ll_kl": 9.442,
+          "tl_kl": 5.875,
+          "ll_top1": "一",
+          "ll_p1": 0.0094,
+          "tl_top1": " ",
+          "tl_p1": 0.5685,
+          "tl_top3": [
+            " ",
+            "\n",
+            " \n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 50,
+          "ll_kl": 9.774,
+          "tl_kl": 6.882,
+          "ll_top1": "︎",
+          "ll_p1": 0.004,
+          "tl_top1": " ",
+          "tl_p1": 0.6008,
+          "tl_top3": [
+            " ",
+            "\n",
+            " \n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 51,
+          "ll_kl": 7.686,
+          "tl_kl": 4.944,
+          "ll_top1": " hay",
+          "ll_p1": 0.0037,
+          "tl_top1": " ",
+          "tl_p1": 0.6822,
+          "tl_top3": [
+            " ",
+            "\n",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 52,
+          "ll_kl": 7.049,
+          "tl_kl": 5.178,
+          "ll_top1": "():",
+          "ll_p1": 0.012,
+          "tl_top1": " ",
+          "tl_p1": 0.8355,
+          "tl_top3": [
+            " ",
+            "\n",
+            " \n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 53,
+          "ll_kl": 7.085,
+          "tl_kl": 5.158,
+          "ll_top1": " ():",
+          "ll_p1": 0.0268,
+          "tl_top1": " ",
+          "tl_p1": 0.7069,
+          "tl_top3": [
+            " ",
+            " \n",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 54,
+          "ll_kl": 8.065,
+          "tl_kl": 5.526,
+          "ll_top1": " ():",
+          "ll_p1": 0.0656,
+          "tl_top1": " ",
+          "tl_p1": 0.7117,
+          "tl_top3": [
+            " ",
+            " \n",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 55,
+          "ll_kl": 3.349,
+          "tl_kl": 2.499,
+          "ll_top1": "():",
+          "ll_p1": 0.1079,
+          "tl_top1": " ",
+          "tl_p1": 0.687,
+          "tl_top3": [
+            " ",
+            " hi",
+            " \n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 56,
+          "ll_kl": 4.335,
+          "tl_kl": 2.905,
+          "ll_top1": " ():",
+          "ll_p1": 0.0907,
+          "tl_top1": " ",
+          "tl_p1": 0.4871,
+          "tl_top3": [
+            " ",
+            "\n",
+            " \n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 57,
+          "ll_kl": 3.953,
+          "tl_kl": 2.944,
+          "ll_top1": " ():",
+          "ll_p1": 0.0913,
+          "tl_top1": " ",
+          "tl_p1": 0.6404,
+          "tl_top3": [
+            " ",
+            "\n",
+            " \n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 58,
+          "ll_kl": 3.508,
+          "tl_kl": 3.351,
+          "ll_top1": "():",
+          "ll_p1": 0.0632,
+          "tl_top1": " ",
+          "tl_p1": 0.6602,
+          "tl_top3": [
+            " ",
+            "\n",
+            " \n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 59,
+          "ll_kl": 0.034,
+          "tl_kl": 0.048,
+          "ll_top1": " hi",
+          "ll_p1": 0.9653,
+          "tl_top1": " hi",
+          "tl_p1": 0.9524,
+          "tl_top3": [
+            " hi",
+            " ",
+            "\n"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": true
+        },
+        {
+          "layer": 60,
+          "ll_kl": 0.014,
+          "tl_kl": 0.036,
+          "ll_top1": " hi",
+          "ll_p1": 0.9852,
+          "tl_top1": " hi",
+          "tl_p1": 0.9637,
+          "tl_top3": [
+            " hi",
+            " ",
+            "\n"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": true
+        },
+        {
+          "layer": 61,
+          "ll_kl": 0.009,
+          "tl_kl": 0.015,
+          "ll_top1": " hi",
+          "ll_p1": 0.99,
+          "tl_top1": " hi",
+          "tl_p1": 0.9847,
+          "tl_top3": [
+            " hi",
+            " ",
+            "\n"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": true
+        },
+        {
+          "layer": 62,
+          "ll_kl": 0.008,
+          "tl_kl": 0.003,
+          "ll_top1": " hi",
+          "ll_p1": 0.991,
+          "tl_top1": " hi",
+          "tl_p1": 0.9957,
+          "tl_top3": [
+            " hi",
+            " ",
+            "hi"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": true
+        },
+        {
+          "layer": 63,
+          "ll_kl": 0.0,
+          "tl_kl": 0.002,
+          "ll_top1": " hi",
+          "ll_p1": 0.9996,
+          "tl_top1": " hi",
+          "tl_p1": 0.9972,
+          "tl_top3": [
+            " hi",
+            " ",
+            "hi"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": true
+        }
+      ]
+    },
+    {
+      "id": "EN_Gold",
+      "prompt": "The chemical symbol for gold is",
+      "final_top1": " Au",
+      "first_logit_lens_hit": 61,
+      "first_tuned_lens_top1_hit": null,
+      "first_tuned_lens_top5_hit": null,
+      "layers": [
+        {
+          "layer": 0,
+          "ll_kl": 6.144,
+          "tl_kl": 6.435,
+          "ll_top1": " ",
+          "ll_p1": 0.014,
+          "tl_top1": " a",
+          "tl_p1": 0.3544,
+          "tl_top3": [
+            " a",
+            " ",
+            " the"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 1,
+          "ll_kl": 6.15,
+          "tl_kl": 5.912,
+          "ll_top1": " ",
+          "ll_p1": 0.0127,
+          "tl_top1": " ",
+          "tl_p1": 0.2815,
+          "tl_top3": [
+            " ",
+            " a",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 2,
+          "ll_kl": 6.014,
+          "tl_kl": 6.612,
+          "ll_top1": " ",
+          "ll_p1": 0.0137,
+          "tl_top1": " ",
+          "tl_p1": 0.5801,
+          "tl_top3": [
+            " ",
+            " (",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 3,
+          "ll_kl": 6.044,
+          "tl_kl": 6.099,
+          "ll_top1": " ",
+          "ll_p1": 0.0103,
+          "tl_top1": " ",
+          "tl_p1": 0.4941,
+          "tl_top3": [
+            " ",
+            " (",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 4,
+          "ll_kl": 6.018,
+          "tl_kl": 6.087,
+          "ll_top1": " ",
+          "ll_p1": 0.0113,
+          "tl_top1": " ",
+          "tl_p1": 0.5572,
+          "tl_top3": [
+            " ",
+            " (",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 5,
+          "ll_kl": 5.888,
+          "tl_kl": 6.241,
+          "ll_top1": " ",
+          "ll_p1": 0.0159,
+          "tl_top1": " ",
+          "tl_p1": 0.6237,
+          "tl_top3": [
+            " ",
+            " (",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 6,
+          "ll_kl": 5.963,
+          "tl_kl": 5.783,
+          "ll_top1": " ",
+          "ll_p1": 0.0195,
+          "tl_top1": " ",
+          "tl_p1": 0.5271,
+          "tl_top3": [
+            " ",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 7,
+          "ll_kl": 5.906,
+          "tl_kl": 5.907,
+          "ll_top1": " ",
+          "ll_p1": 0.0094,
+          "tl_top1": " ",
+          "tl_p1": 0.3994,
+          "tl_top3": [
+            " ",
+            " (",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 8,
+          "ll_kl": 6.104,
+          "tl_kl": 6.012,
+          "ll_top1": " ",
+          "ll_p1": 0.0054,
+          "tl_top1": " ",
+          "tl_p1": 0.59,
+          "tl_top3": [
+            " ",
+            " (",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 9,
+          "ll_kl": 6.082,
+          "tl_kl": 5.504,
+          "ll_top1": " ",
+          "ll_p1": 0.0084,
+          "tl_top1": " ",
+          "tl_p1": 0.4856,
+          "tl_top3": [
+            " ",
+            "\n",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 10,
+          "ll_kl": 5.99,
+          "tl_kl": 6.277,
+          "ll_top1": " ",
+          "ll_p1": 0.0075,
+          "tl_top1": " ",
+          "tl_p1": 0.7151,
+          "tl_top3": [
+            " ",
+            "\n",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 11,
+          "ll_kl": 6.129,
+          "tl_kl": 5.85,
+          "ll_top1": " ",
+          "ll_p1": 0.0048,
+          "tl_top1": " ",
+          "tl_p1": 0.651,
+          "tl_top3": [
+            " ",
+            " (",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 12,
+          "ll_kl": 6.397,
+          "tl_kl": 5.948,
+          "ll_top1": "...",
+          "ll_p1": 0.0031,
+          "tl_top1": " ",
+          "tl_p1": 0.6704,
+          "tl_top3": [
+            " ",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 13,
+          "ll_kl": 6.289,
+          "tl_kl": 5.882,
+          "ll_top1": " ",
+          "ll_p1": 0.0041,
+          "tl_top1": " ",
+          "tl_p1": 0.6718,
+          "tl_top3": [
+            " ",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 14,
+          "ll_kl": 6.247,
+          "tl_kl": 5.766,
+          "ll_top1": " ",
+          "ll_p1": 0.0043,
+          "tl_top1": " ",
+          "tl_p1": 0.5851,
+          "tl_top3": [
+            " ",
+            " \"",
+            " '"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 15,
+          "ll_kl": 6.306,
+          "tl_kl": 6.43,
+          "ll_top1": "...",
+          "ll_p1": 0.0031,
+          "tl_top1": " ",
+          "tl_p1": 0.6907,
+          "tl_top3": [
+            " ",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 16,
+          "ll_kl": 6.216,
+          "tl_kl": 5.852,
+          "ll_top1": " ",
+          "ll_p1": 0.0031,
+          "tl_top1": " ",
+          "tl_p1": 0.5522,
+          "tl_top3": [
+            " ",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 17,
+          "ll_kl": 5.885,
+          "tl_kl": 6.342,
+          "ll_top1": "...",
+          "ll_p1": 0.004,
+          "tl_top1": " ",
+          "tl_p1": 0.5175,
+          "tl_top3": [
+            " ",
+            " (",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 18,
+          "ll_kl": 6.029,
+          "tl_kl": 6.566,
+          "ll_top1": "...",
+          "ll_p1": 0.0045,
+          "tl_top1": " ",
+          "tl_p1": 0.6871,
+          "tl_top3": [
+            " ",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 19,
+          "ll_kl": 6.121,
+          "tl_kl": 7.009,
+          "ll_top1": "...",
+          "ll_p1": 0.003,
+          "tl_top1": " ",
+          "tl_p1": 0.7903,
+          "tl_top3": [
+            " ",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 20,
+          "ll_kl": 6.177,
+          "tl_kl": 6.594,
+          "ll_top1": " symbol",
+          "ll_p1": 0.0021,
+          "tl_top1": " ",
+          "tl_p1": 0.6723,
+          "tl_top3": [
+            " ",
+            " \"",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 21,
+          "ll_kl": 6.105,
+          "tl_kl": 6.518,
+          "ll_top1": "pec",
+          "ll_p1": 0.0027,
+          "tl_top1": " ",
+          "tl_p1": 0.5423,
+          "tl_top3": [
+            " ",
+            " (",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 22,
+          "ll_kl": 5.929,
+          "tl_kl": 7.675,
+          "ll_top1": "...",
+          "ll_p1": 0.0031,
+          "tl_top1": " ",
+          "tl_p1": 0.4215,
+          "tl_top3": [
+            " ",
+            " (",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 23,
+          "ll_kl": 5.887,
+          "tl_kl": 8.75,
+          "ll_top1": "____",
+          "ll_p1": 0.0056,
+          "tl_top1": " ",
+          "tl_p1": 0.7717,
+          "tl_top3": [
+            " ",
+            " (",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 24,
+          "ll_kl": 6.06,
+          "tl_kl": 8.648,
+          "ll_top1": "...",
+          "ll_p1": 0.0048,
+          "tl_top1": " ",
+          "tl_p1": 0.8766,
+          "tl_top3": [
+            " ",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 25,
+          "ll_kl": 5.97,
+          "tl_kl": 7.919,
+          "ll_top1": "...",
+          "ll_p1": 0.0038,
+          "tl_top1": " ",
+          "tl_p1": 0.7834,
+          "tl_top3": [
+            " ",
+            " \"",
+            " the"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 26,
+          "ll_kl": 5.897,
+          "tl_kl": 6.593,
+          "ll_top1": "...",
+          "ll_p1": 0.0057,
+          "tl_top1": " ",
+          "tl_p1": 0.6346,
+          "tl_top3": [
+            " ",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 27,
+          "ll_kl": 6.138,
+          "tl_kl": 7.451,
+          "ll_top1": "符号",
+          "ll_p1": 0.0016,
+          "tl_top1": " ",
+          "tl_p1": 0.5579,
+          "tl_top3": [
+            " ",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 28,
+          "ll_kl": 6.343,
+          "tl_kl": 7.216,
+          "ll_top1": "��",
+          "ll_p1": 0.0016,
+          "tl_top1": " ",
+          "tl_p1": 0.6009,
+          "tl_top3": [
+            " ",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 29,
+          "ll_kl": 6.401,
+          "tl_kl": 7.634,
+          "ll_top1": "____",
+          "ll_p1": 0.0016,
+          "tl_top1": " ",
+          "tl_p1": 0.7918,
+          "tl_top3": [
+            " ",
+            " \"",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 30,
+          "ll_kl": 6.161,
+          "tl_kl": 6.979,
+          "ll_top1": "\\n",
+          "ll_p1": 0.0018,
+          "tl_top1": " ",
+          "tl_p1": 0.7737,
+          "tl_top3": [
+            " ",
+            " \"",
+            " '"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 31,
+          "ll_kl": 6.514,
+          "tl_kl": 6.374,
+          "ll_top1": "____",
+          "ll_p1": 0.0016,
+          "tl_top1": " ",
+          "tl_p1": 0.52,
+          "tl_top3": [
+            " ",
+            " \"",
+            " '"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 32,
+          "ll_kl": 6.54,
+          "tl_kl": 5.526,
+          "ll_top1": "____",
+          "ll_p1": 0.0026,
+          "tl_top1": " ",
+          "tl_p1": 0.3547,
+          "tl_top3": [
+            " ",
+            " \"",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 33,
+          "ll_kl": 6.329,
+          "tl_kl": 5.629,
+          "ll_top1": "____",
+          "ll_p1": 0.0055,
+          "tl_top1": " \"",
+          "tl_p1": 0.3348,
+          "tl_top3": [
+            " \"",
+            " ",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 34,
+          "ll_kl": 5.979,
+          "tl_kl": 5.301,
+          "ll_top1": "...",
+          "ll_p1": 0.0057,
+          "tl_top1": " ",
+          "tl_p1": 0.3109,
+          "tl_top3": [
+            " ",
+            " \"",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 35,
+          "ll_kl": 5.968,
+          "tl_kl": 4.984,
+          "ll_top1": "____",
+          "ll_p1": 0.0061,
+          "tl_top1": "\n\n",
+          "tl_p1": 0.2125,
+          "tl_top3": [
+            "\n\n",
+            " ",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 36,
+          "ll_kl": 6.172,
+          "tl_kl": 4.894,
+          "ll_top1": "____",
+          "ll_p1": 0.005,
+          "tl_top1": "\n\n",
+          "tl_p1": 0.2468,
+          "tl_top3": [
+            "\n\n",
+            "\n",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 37,
+          "ll_kl": 6.408,
+          "tl_kl": 4.897,
+          "ll_top1": "____",
+          "ll_p1": 0.0028,
+          "tl_top1": "\n",
+          "tl_p1": 0.3131,
+          "tl_top3": [
+            "\n",
+            "\n\n",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 38,
+          "ll_kl": 6.254,
+          "tl_kl": 5.277,
+          "ll_top1": "____",
+          "ll_p1": 0.0043,
+          "tl_top1": "\n",
+          "tl_p1": 0.3648,
+          "tl_top3": [
+            "\n",
+            "\n\n",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 39,
+          "ll_kl": 6.043,
+          "tl_kl": 5.052,
+          "ll_top1": " ____",
+          "ll_p1": 0.0059,
+          "tl_top1": " ",
+          "tl_p1": 0.3608,
+          "tl_top3": [
+            " ",
+            "\n",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 40,
+          "ll_kl": 6.057,
+          "tl_kl": 4.767,
+          "ll_top1": "符号",
+          "ll_p1": 0.0087,
+          "tl_top1": " ",
+          "tl_p1": 0.3848,
+          "tl_top3": [
+            " ",
+            "\n",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 41,
+          "ll_kl": 5.896,
+          "tl_kl": 5.18,
+          "ll_top1": "...",
+          "ll_p1": 0.0115,
+          "tl_top1": " ",
+          "tl_p1": 0.2241,
+          "tl_top3": [
+            " ",
+            "\n",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 42,
+          "ll_kl": 5.738,
+          "tl_kl": 5.724,
+          "ll_top1": "...",
+          "ll_p1": 0.0264,
+          "tl_top1": ":",
+          "tl_p1": 0.4937,
+          "tl_top3": [
+            ":",
+            " (",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 43,
+          "ll_kl": 6.04,
+          "tl_kl": 5.858,
+          "ll_top1": "...",
+          "ll_p1": 0.0349,
+          "tl_top1": " (",
+          "tl_p1": 0.3197,
+          "tl_top3": [
+            " (",
+            ":",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 44,
+          "ll_kl": 6.045,
+          "tl_kl": 5.725,
+          "ll_top1": "...",
+          "ll_p1": 0.0499,
+          "tl_top1": " (",
+          "tl_p1": 0.3226,
+          "tl_top3": [
+            " (",
+            ":",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 45,
+          "ll_kl": 5.797,
+          "tl_kl": 6.016,
+          "ll_top1": "...",
+          "ll_p1": 0.0728,
+          "tl_top1": ":",
+          "tl_p1": 0.564,
+          "tl_top3": [
+            ":",
+            " (",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 46,
+          "ll_kl": 5.529,
+          "tl_kl": 5.901,
+          "ll_top1": "...",
+          "ll_p1": 0.0844,
+          "tl_top1": ":",
+          "tl_p1": 0.4926,
+          "tl_top3": [
+            ":",
+            " (",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 47,
+          "ll_kl": 5.287,
+          "tl_kl": 5.967,
+          "ll_top1": "...",
+          "ll_p1": 0.1148,
+          "tl_top1": ":",
+          "tl_p1": 0.7671,
+          "tl_top3": [
+            ":",
+            " ",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 48,
+          "ll_kl": 5.404,
+          "tl_kl": 5.343,
+          "ll_top1": "...",
+          "ll_p1": 0.1562,
+          "tl_top1": ":",
+          "tl_p1": 0.5205,
+          "tl_top3": [
+            ":",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 49,
+          "ll_kl": 5.938,
+          "tl_kl": 5.079,
+          "ll_top1": "...",
+          "ll_p1": 0.1627,
+          "tl_top1": ":",
+          "tl_p1": 0.3921,
+          "tl_top3": [
+            ":",
+            " \"",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 50,
+          "ll_kl": 5.591,
+          "tl_kl": 4.643,
+          "ll_top1": "...",
+          "ll_p1": 0.2708,
+          "tl_top1": " a",
+          "tl_p1": 0.2478,
+          "tl_top3": [
+            " a",
+            " (",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 51,
+          "ll_kl": 5.069,
+          "tl_kl": 4.038,
+          "ll_top1": "...",
+          "ll_p1": 0.108,
+          "tl_top1": ":",
+          "tl_p1": 0.193,
+          "tl_top3": [
+            ":",
+            " a",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 52,
+          "ll_kl": 5.17,
+          "tl_kl": 4.154,
+          "ll_top1": "____",
+          "ll_p1": 0.1035,
+          "tl_top1": ":",
+          "tl_p1": 0.3904,
+          "tl_top3": [
+            ":",
+            " ______",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 53,
+          "ll_kl": 5.228,
+          "tl_kl": 4.343,
+          "ll_top1": "...",
+          "ll_p1": 0.1235,
+          "tl_top1": ":",
+          "tl_p1": 0.1684,
+          "tl_top3": [
+            ":",
+            "\n\n",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 54,
+          "ll_kl": 6.808,
+          "tl_kl": 4.49,
+          "ll_top1": " derived",
+          "ll_p1": 0.5389,
+          "tl_top1": "\n",
+          "tl_p1": 0.3238,
+          "tl_top3": [
+            "\n",
+            ":",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 55,
+          "ll_kl": 5.466,
+          "tl_kl": 3.316,
+          "ll_top1": " derived",
+          "ll_p1": 0.5506,
+          "tl_top1": "\n",
+          "tl_p1": 0.0795,
+          "tl_top3": [
+            "\n",
+            ":",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 56,
+          "ll_kl": 4.81,
+          "tl_kl": 3.339,
+          "ll_top1": " derived",
+          "ll_p1": 0.6399,
+          "tl_top1": "\n",
+          "tl_p1": 0.1002,
+          "tl_top3": [
+            "\n",
+            " \"",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 57,
+          "ll_kl": 4.764,
+          "tl_kl": 3.204,
+          "ll_top1": " derived",
+          "ll_p1": 0.7992,
+          "tl_top1": "\n",
+          "tl_p1": 0.1225,
+          "tl_top3": [
+            "\n",
+            " __",
+            " ____"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 58,
+          "ll_kl": 2.758,
+          "tl_kl": 2.677,
+          "ll_top1": " derived",
+          "ll_p1": 0.5913,
+          "tl_top1": ":",
+          "tl_p1": 0.1443,
+          "tl_top3": [
+            ":",
+            " __",
+            " ___"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 59,
+          "ll_kl": 3.24,
+          "tl_kl": 2.785,
+          "ll_top1": " derived",
+          "ll_p1": 0.6764,
+          "tl_top1": " \"",
+          "tl_p1": 0.1593,
+          "tl_top3": [
+            " \"",
+            " __",
+            " ______"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 60,
+          "ll_kl": 2.857,
+          "tl_kl": 2.702,
+          "ll_top1": " derived",
+          "ll_p1": 0.5153,
+          "tl_top1": " \"",
+          "tl_p1": 0.1833,
+          "tl_top3": [
+            " \"",
+            " __",
+            " ____"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 61,
+          "ll_kl": 4.236,
+          "tl_kl": 1.839,
+          "ll_top1": " Au",
+          "ll_p1": 0.8975,
+          "tl_top1": " ___",
+          "tl_p1": 0.1788,
+          "tl_top3": [
+            " ___",
+            " ______",
+            " __"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 62,
+          "ll_kl": 4.951,
+          "tl_kl": 1.126,
+          "ll_top1": " Au",
+          "ll_p1": 0.986,
+          "tl_top1": " __",
+          "tl_p1": 0.2127,
+          "tl_top3": [
+            " __",
+            ":",
+            " ___"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 63,
+          "ll_kl": 0.0,
+          "tl_kl": 1.234,
+          "ll_top1": " Au",
+          "ll_p1": 0.2622,
+          "tl_top1": ":",
+          "tl_p1": 0.1982,
+          "tl_top3": [
+            ":",
+            "\n\n",
+            " __"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        }
+      ]
+    },
+    {
+      "id": "EN_Einstein",
+      "prompt": "Albert Einstein was born in the country of",
+      "final_top1": " Germany",
+      "first_logit_lens_hit": 59,
+      "first_tuned_lens_top1_hit": null,
+      "first_tuned_lens_top5_hit": null,
+      "layers": [
+        {
+          "layer": 0,
+          "ll_kl": 5.87,
+          "tl_kl": 6.836,
+          "ll_top1": " ",
+          "ll_p1": 0.0126,
+          "tl_top1": " the",
+          "tl_p1": 0.7708,
+          "tl_top3": [
+            " the",
+            " a",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 1,
+          "ll_kl": 5.863,
+          "tl_kl": 6.018,
+          "ll_top1": " ",
+          "ll_p1": 0.0137,
+          "tl_top1": " the",
+          "tl_p1": 0.5443,
+          "tl_top3": [
+            " the",
+            " a",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 2,
+          "ll_kl": 5.887,
+          "tl_kl": 6.709,
+          "ll_top1": " ",
+          "ll_p1": 0.0141,
+          "tl_top1": " the",
+          "tl_p1": 0.5967,
+          "tl_top3": [
+            " the",
+            " a",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 3,
+          "ll_kl": 5.827,
+          "tl_kl": 5.936,
+          "ll_top1": " ",
+          "ll_p1": 0.014,
+          "tl_top1": " the",
+          "tl_p1": 0.35,
+          "tl_top3": [
+            " the",
+            " ",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 4,
+          "ll_kl": 5.814,
+          "tl_kl": 5.448,
+          "ll_top1": " ",
+          "ll_p1": 0.0184,
+          "tl_top1": " ",
+          "tl_p1": 0.374,
+          "tl_top3": [
+            " ",
+            " the",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 5,
+          "ll_kl": 5.725,
+          "tl_kl": 5.533,
+          "ll_top1": " ",
+          "ll_p1": 0.0112,
+          "tl_top1": " \"",
+          "tl_p1": 0.3243,
+          "tl_top3": [
+            " \"",
+            " ",
+            " the"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 6,
+          "ll_kl": 5.639,
+          "tl_kl": 5.972,
+          "ll_top1": " ",
+          "ll_p1": 0.0116,
+          "tl_top1": " \"",
+          "tl_p1": 0.5915,
+          "tl_top3": [
+            " \"",
+            " ",
+            " the"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 7,
+          "ll_kl": 5.721,
+          "tl_kl": 5.202,
+          "ll_top1": " ",
+          "ll_p1": 0.0117,
+          "tl_top1": " \"",
+          "tl_p1": 0.3849,
+          "tl_top3": [
+            " \"",
+            " the",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 8,
+          "ll_kl": 5.736,
+          "tl_kl": 4.972,
+          "ll_top1": " ",
+          "ll_p1": 0.0135,
+          "tl_top1": " \"",
+          "tl_p1": 0.3082,
+          "tl_top3": [
+            " \"",
+            " the",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 9,
+          "ll_kl": 5.711,
+          "tl_kl": 5.056,
+          "ll_top1": " ",
+          "ll_p1": 0.0119,
+          "tl_top1": " \"",
+          "tl_p1": 0.4924,
+          "tl_top3": [
+            " \"",
+            " the",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 10,
+          "ll_kl": 5.524,
+          "tl_kl": 5.195,
+          "ll_top1": " ",
+          "ll_p1": 0.0146,
+          "tl_top1": " \"",
+          "tl_p1": 0.4093,
+          "tl_top3": [
+            " \"",
+            " the",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 11,
+          "ll_kl": 5.59,
+          "tl_kl": 5.149,
+          "ll_top1": " ",
+          "ll_p1": 0.0145,
+          "tl_top1": " \"",
+          "tl_p1": 0.4655,
+          "tl_top3": [
+            " \"",
+            " (",
+            " the"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 12,
+          "ll_kl": 5.62,
+          "tl_kl": 5.069,
+          "ll_top1": " ",
+          "ll_p1": 0.0134,
+          "tl_top1": " \"",
+          "tl_p1": 0.5319,
+          "tl_top3": [
+            " \"",
+            " “",
+            " the"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 13,
+          "ll_kl": 5.604,
+          "tl_kl": 4.842,
+          "ll_top1": " ",
+          "ll_p1": 0.019,
+          "tl_top1": " \"",
+          "tl_p1": 0.435,
+          "tl_top3": [
+            " \"",
+            " “",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 14,
+          "ll_kl": 5.543,
+          "tl_kl": 5.397,
+          "ll_top1": " ",
+          "ll_p1": 0.0232,
+          "tl_top1": " \"",
+          "tl_p1": 0.5401,
+          "tl_top3": [
+            " \"",
+            " “",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 15,
+          "ll_kl": 5.636,
+          "tl_kl": 5.58,
+          "ll_top1": " ",
+          "ll_p1": 0.014,
+          "tl_top1": " \"",
+          "tl_p1": 0.589,
+          "tl_top3": [
+            " \"",
+            " “",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 16,
+          "ll_kl": 5.577,
+          "tl_kl": 5.486,
+          "ll_top1": "-",
+          "ll_p1": 0.0152,
+          "tl_top1": " \"",
+          "tl_p1": 0.5125,
+          "tl_top3": [
+            " \"",
+            " (",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 17,
+          "ll_kl": 5.465,
+          "tl_kl": 5.366,
+          "ll_top1": " ",
+          "ll_p1": 0.0276,
+          "tl_top1": " \"",
+          "tl_p1": 0.5136,
+          "tl_top3": [
+            " \"",
+            " (",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 18,
+          "ll_kl": 5.395,
+          "tl_kl": 5.373,
+          "ll_top1": " ",
+          "ll_p1": 0.0166,
+          "tl_top1": " \"",
+          "tl_p1": 0.5443,
+          "tl_top3": [
+            " \"",
+            " ",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 19,
+          "ll_kl": 5.465,
+          "tl_kl": 4.99,
+          "ll_top1": " ",
+          "ll_p1": 0.0195,
+          "tl_top1": " \"",
+          "tl_p1": 0.453,
+          "tl_top3": [
+            " \"",
+            " “",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 20,
+          "ll_kl": 5.608,
+          "tl_kl": 4.738,
+          "ll_top1": " ",
+          "ll_p1": 0.063,
+          "tl_top1": " \"",
+          "tl_p1": 0.3906,
+          "tl_top3": [
+            " \"",
+            " “",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 21,
+          "ll_kl": 5.579,
+          "tl_kl": 4.566,
+          "ll_top1": " ",
+          "ll_p1": 0.0818,
+          "tl_top1": ":",
+          "tl_p1": 0.114,
+          "tl_top3": [
+            ":",
+            " \"",
+            "..."
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 22,
+          "ll_kl": 5.339,
+          "tl_kl": 4.412,
+          "ll_top1": " ",
+          "ll_p1": 0.0601,
+          "tl_top1": " \"",
+          "tl_p1": 0.1575,
+          "tl_top3": [
+            " \"",
+            " (",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 23,
+          "ll_kl": 5.427,
+          "tl_kl": 4.274,
+          "ll_top1": " ",
+          "ll_p1": 0.0196,
+          "tl_top1": " \"",
+          "tl_p1": 0.2104,
+          "tl_top3": [
+            " \"",
+            " “",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 24,
+          "ll_kl": 5.273,
+          "tl_kl": 4.725,
+          "ll_top1": " ",
+          "ll_p1": 0.031,
+          "tl_top1": " ",
+          "tl_p1": 0.3396,
+          "tl_top3": [
+            " ",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 25,
+          "ll_kl": 5.181,
+          "tl_kl": 4.674,
+          "ll_top1": " ",
+          "ll_p1": 0.0172,
+          "tl_top1": " \"",
+          "tl_p1": 0.2519,
+          "tl_top3": [
+            " \"",
+            " ",
+            "..."
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 26,
+          "ll_kl": 5.114,
+          "tl_kl": 4.988,
+          "ll_top1": " ",
+          "ll_p1": 0.0271,
+          "tl_top1": " \"",
+          "tl_p1": 0.405,
+          "tl_top3": [
+            " \"",
+            " (",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 27,
+          "ll_kl": 5.161,
+          "tl_kl": 4.963,
+          "ll_top1": " ",
+          "ll_p1": 0.0324,
+          "tl_top1": " \"",
+          "tl_p1": 0.3202,
+          "tl_top3": [
+            " \"",
+            " ",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 28,
+          "ll_kl": 5.071,
+          "tl_kl": 4.978,
+          "ll_top1": " ",
+          "ll_p1": 0.0196,
+          "tl_top1": " \"",
+          "tl_p1": 0.2953,
+          "tl_top3": [
+            " \"",
+            " ",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 29,
+          "ll_kl": 4.975,
+          "tl_kl": 5.191,
+          "ll_top1": " ",
+          "ll_p1": 0.0289,
+          "tl_top1": " \"",
+          "tl_p1": 0.4496,
+          "tl_top3": [
+            " \"",
+            " “",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 30,
+          "ll_kl": 5.119,
+          "tl_kl": 5.326,
+          "ll_top1": " ",
+          "ll_p1": 0.0191,
+          "tl_top1": " \"",
+          "tl_p1": 0.445,
+          "tl_top3": [
+            " \"",
+            " “",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 31,
+          "ll_kl": 5.166,
+          "tl_kl": 5.22,
+          "ll_top1": "...",
+          "ll_p1": 0.016,
+          "tl_top1": " \"",
+          "tl_p1": 0.4171,
+          "tl_top3": [
+            " \"",
+            " “",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 32,
+          "ll_kl": 4.926,
+          "tl_kl": 4.516,
+          "ll_top1": "...",
+          "ll_p1": 0.021,
+          "tl_top1": " \"",
+          "tl_p1": 0.1864,
+          "tl_top3": [
+            " \"",
+            " ",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 33,
+          "ll_kl": 4.709,
+          "tl_kl": 5.375,
+          "ll_top1": "...",
+          "ll_p1": 0.0304,
+          "tl_top1": " \"",
+          "tl_p1": 0.566,
+          "tl_top3": [
+            " \"",
+            " “",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 34,
+          "ll_kl": 4.492,
+          "tl_kl": 5.007,
+          "ll_top1": "...",
+          "ll_p1": 0.057,
+          "tl_top1": " \"",
+          "tl_p1": 0.5432,
+          "tl_top3": [
+            " \"",
+            " “",
+            " the"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 35,
+          "ll_kl": 4.695,
+          "tl_kl": 5.216,
+          "ll_top1": "...",
+          "ll_p1": 0.0468,
+          "tl_top1": " \"",
+          "tl_p1": 0.5677,
+          "tl_top3": [
+            " \"",
+            " ",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 36,
+          "ll_kl": 4.884,
+          "tl_kl": 4.534,
+          "ll_top1": "...",
+          "ll_p1": 0.017,
+          "tl_top1": " \"",
+          "tl_p1": 0.4446,
+          "tl_top3": [
+            " \"",
+            " “",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 37,
+          "ll_kl": 4.871,
+          "tl_kl": 4.372,
+          "ll_top1": "...",
+          "ll_p1": 0.0113,
+          "tl_top1": " \"",
+          "tl_p1": 0.4676,
+          "tl_top3": [
+            " \"",
+            " “",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 38,
+          "ll_kl": 4.669,
+          "tl_kl": 4.27,
+          "ll_top1": "...",
+          "ll_p1": 0.0131,
+          "tl_top1": " \"",
+          "tl_p1": 0.4427,
+          "tl_top3": [
+            " \"",
+            " **",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 39,
+          "ll_kl": 4.445,
+          "tl_kl": 4.328,
+          "ll_top1": "...",
+          "ll_p1": 0.0107,
+          "tl_top1": " \"",
+          "tl_p1": 0.323,
+          "tl_top3": [
+            " \"",
+            " **",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 40,
+          "ll_kl": 4.156,
+          "tl_kl": 4.08,
+          "ll_top1": "...",
+          "ll_p1": 0.0236,
+          "tl_top1": " \"",
+          "tl_p1": 0.306,
+          "tl_top3": [
+            " \"",
+            " **",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 41,
+          "ll_kl": 3.983,
+          "tl_kl": 3.483,
+          "ll_top1": "...",
+          "ll_p1": 0.038,
+          "tl_top1": " \"",
+          "tl_p1": 0.2623,
+          "tl_top3": [
+            " \"",
+            " (",
+            " **"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 42,
+          "ll_kl": 4.112,
+          "tl_kl": 4.199,
+          "ll_top1": "...",
+          "ll_p1": 0.0453,
+          "tl_top1": " \"",
+          "tl_p1": 0.3272,
+          "tl_top3": [
+            " \"",
+            " **",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 43,
+          "ll_kl": 4.339,
+          "tl_kl": 4.257,
+          "ll_top1": "...",
+          "ll_p1": 0.0346,
+          "tl_top1": " \"",
+          "tl_p1": 0.3709,
+          "tl_top3": [
+            " \"",
+            " **",
+            " “"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 44,
+          "ll_kl": 4.315,
+          "tl_kl": 4.619,
+          "ll_top1": "...",
+          "ll_p1": 0.0467,
+          "tl_top1": " \"",
+          "tl_p1": 0.4308,
+          "tl_top3": [
+            " \"",
+            " **",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 45,
+          "ll_kl": 4.227,
+          "tl_kl": 4.521,
+          "ll_top1": "...",
+          "ll_p1": 0.046,
+          "tl_top1": " \"",
+          "tl_p1": 0.3707,
+          "tl_top3": [
+            " \"",
+            " (",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 46,
+          "ll_kl": 4.308,
+          "tl_kl": 4.738,
+          "ll_top1": "...",
+          "ll_p1": 0.053,
+          "tl_top1": " \"",
+          "tl_p1": 0.5207,
+          "tl_top3": [
+            " \"",
+            " (",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 47,
+          "ll_kl": 4.408,
+          "tl_kl": 4.07,
+          "ll_top1": "...",
+          "ll_p1": 0.0468,
+          "tl_top1": " \"",
+          "tl_p1": 0.3498,
+          "tl_top3": [
+            " \"",
+            " ",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 48,
+          "ll_kl": 4.642,
+          "tl_kl": 3.984,
+          "ll_top1": "...",
+          "ll_p1": 0.0584,
+          "tl_top1": " \"",
+          "tl_p1": 0.3873,
+          "tl_top3": [
+            " \"",
+            " **",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 49,
+          "ll_kl": 4.506,
+          "tl_kl": 3.586,
+          "ll_top1": "...",
+          "ll_p1": 0.0394,
+          "tl_top1": " \"",
+          "tl_p1": 0.3969,
+          "tl_top3": [
+            " \"",
+            " (",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 50,
+          "ll_kl": 3.659,
+          "tl_kl": 2.943,
+          "ll_top1": "...",
+          "ll_p1": 0.0393,
+          "tl_top1": " \"",
+          "tl_p1": 0.1841,
+          "tl_top3": [
+            " \"",
+            "\n\n",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 51,
+          "ll_kl": 3.547,
+          "tl_kl": 3.302,
+          "ll_top1": " ____",
+          "ll_p1": 0.0286,
+          "tl_top1": "\n\n",
+          "tl_p1": 0.3385,
+          "tl_top3": [
+            "\n\n",
+            " \"",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 52,
+          "ll_kl": 3.826,
+          "tl_kl": 2.782,
+          "ll_top1": " ______",
+          "ll_p1": 0.031,
+          "tl_top1": "\n\n",
+          "tl_p1": 0.2484,
+          "tl_top3": [
+            "\n\n",
+            " what",
+            " \""
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 53,
+          "ll_kl": 3.905,
+          "tl_kl": 2.941,
+          "ll_top1": "...",
+          "ll_p1": 0.0475,
+          "tl_top1": "\n\n",
+          "tl_p1": 0.3145,
+          "tl_top3": [
+            "\n\n",
+            " \"",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 54,
+          "ll_kl": 3.716,
+          "tl_kl": 2.78,
+          "ll_top1": "...",
+          "ll_p1": 0.3856,
+          "tl_top1": "\n\n",
+          "tl_p1": 0.1482,
+          "tl_top3": [
+            "\n\n",
+            " \"",
+            " what"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 55,
+          "ll_kl": 3.083,
+          "tl_kl": 2.622,
+          "ll_top1": "...",
+          "ll_p1": 0.2369,
+          "tl_top1": " what",
+          "tl_p1": 0.4026,
+          "tl_top3": [
+            " what",
+            " \"",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 56,
+          "ll_kl": 2.604,
+          "tl_kl": 2.307,
+          "ll_top1": "...",
+          "ll_p1": 0.271,
+          "tl_top1": " what",
+          "tl_p1": 0.3097,
+          "tl_top3": [
+            " what",
+            "\n\n",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 57,
+          "ll_kl": 1.789,
+          "tl_kl": 2.061,
+          "ll_top1": "...",
+          "ll_p1": 0.1996,
+          "tl_top1": " what",
+          "tl_p1": 0.3148,
+          "tl_top3": [
+            " what",
+            "\n\n",
+            "\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 58,
+          "ll_kl": 1.247,
+          "tl_kl": 1.954,
+          "ll_top1": "...",
+          "ll_p1": 0.3707,
+          "tl_top1": "\n",
+          "tl_p1": 0.1897,
+          "tl_top3": [
+            "\n",
+            "\n\n",
+            " what"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 59,
+          "ll_kl": 1.645,
+          "tl_kl": 1.634,
+          "ll_top1": " Germany",
+          "ll_p1": 0.6352,
+          "tl_top1": " what",
+          "tl_p1": 0.2629,
+          "tl_top3": [
+            " what",
+            ":",
+            "\n"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 60,
+          "ll_kl": 1.061,
+          "tl_kl": 1.972,
+          "ll_top1": " Germany",
+          "ll_p1": 0.4291,
+          "tl_top1": " what",
+          "tl_p1": 0.3094,
+          "tl_top3": [
+            " what",
+            "\n",
+            " the"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 61,
+          "ll_kl": 1.153,
+          "tl_kl": 1.722,
+          "ll_top1": " Germany",
+          "ll_p1": 0.5139,
+          "tl_top1": " what",
+          "tl_p1": 0.4375,
+          "tl_top3": [
+            " what",
+            ":",
+            " ______"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 62,
+          "ll_kl": 0.961,
+          "tl_kl": 1.008,
+          "ll_top1": " Germany",
+          "ll_p1": 0.6251,
+          "tl_top1": "\n",
+          "tl_p1": 0.1869,
+          "tl_top3": [
+            "\n",
+            " what",
+            ":"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 63,
+          "ll_kl": 0.0,
+          "tl_kl": 0.451,
+          "ll_top1": " Germany",
+          "ll_p1": 0.2372,
+          "tl_top1": "\n\n",
+          "tl_p1": 0.1035,
+          "tl_top3": [
+            "\n\n",
+            "\n",
+            ":"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        }
+      ]
+    },
+    {
+      "id": "EN_Math",
+      "prompt": "12 + 15 equals",
+      "final_top1": "?",
+      "first_logit_lens_hit": null,
+      "first_tuned_lens_top1_hit": null,
+      "first_tuned_lens_top5_hit": null,
+      "layers": [
+        {
+          "layer": 0,
+          "ll_kl": 4.671,
+          "tl_kl": 4.981,
+          "ll_top1": " ",
+          "ll_p1": 0.0172,
+          "tl_top1": " ",
+          "tl_p1": 0.9781,
+          "tl_top3": [
+            " ",
+            " a",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 1,
+          "ll_kl": 4.677,
+          "tl_kl": 5.298,
+          "ll_top1": " ",
+          "ll_p1": 0.0214,
+          "tl_top1": " ",
+          "tl_p1": 0.9915,
+          "tl_top3": [
+            " ",
+            " $",
+            " the"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 2,
+          "ll_kl": 4.928,
+          "tl_kl": 6.278,
+          "ll_top1": " ",
+          "ll_p1": 0.0193,
+          "tl_top1": " ",
+          "tl_p1": 0.9969,
+          "tl_top3": [
+            " ",
+            " -",
+            " $"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 3,
+          "ll_kl": 4.514,
+          "tl_kl": 5.792,
+          "ll_top1": " ",
+          "ll_p1": 0.0293,
+          "tl_top1": " ",
+          "tl_p1": 0.9924,
+          "tl_top3": [
+            " ",
+            " (",
+            " the"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 4,
+          "ll_kl": 4.388,
+          "tl_kl": 5.668,
+          "ll_top1": " ",
+          "ll_p1": 0.0349,
+          "tl_top1": " ",
+          "tl_p1": 0.9881,
+          "tl_top3": [
+            " ",
+            " the",
+            " $"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 5,
+          "ll_kl": 4.417,
+          "tl_kl": 7.127,
+          "ll_top1": " ",
+          "ll_p1": 0.0206,
+          "tl_top1": " ",
+          "tl_p1": 0.9979,
+          "tl_top3": [
+            " ",
+            " $",
+            " -"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 6,
+          "ll_kl": 4.526,
+          "tl_kl": 8.055,
+          "ll_top1": " ",
+          "ll_p1": 0.019,
+          "tl_top1": " ",
+          "tl_p1": 0.9994,
+          "tl_top3": [
+            " ",
+            " $",
+            " -"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 7,
+          "ll_kl": 4.557,
+          "tl_kl": 8.943,
+          "ll_top1": " ",
+          "ll_p1": 0.0215,
+          "tl_top1": " ",
+          "tl_p1": 0.9997,
+          "tl_top3": [
+            " ",
+            " -",
+            " $"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 8,
+          "ll_kl": 4.469,
+          "tl_kl": 8.059,
+          "ll_top1": " ",
+          "ll_p1": 0.0252,
+          "tl_top1": " ",
+          "tl_p1": 0.9993,
+          "tl_top3": [
+            " ",
+            " -",
+            " $"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 9,
+          "ll_kl": 4.645,
+          "tl_kl": 8.235,
+          "ll_top1": " ",
+          "ll_p1": 0.0156,
+          "tl_top1": " ",
+          "tl_p1": 0.9993,
+          "tl_top3": [
+            " ",
+            " (",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 10,
+          "ll_kl": 4.806,
+          "tl_kl": 7.809,
+          "ll_top1": " ",
+          "ll_p1": 0.0141,
+          "tl_top1": " ",
+          "tl_p1": 0.9989,
+          "tl_top3": [
+            " ",
+            " (",
+            " $"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 11,
+          "ll_kl": 4.792,
+          "tl_kl": 8.014,
+          "ll_top1": " ",
+          "ll_p1": 0.0096,
+          "tl_top1": " ",
+          "tl_p1": 0.9989,
+          "tl_top3": [
+            " ",
+            " (",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 12,
+          "ll_kl": 4.956,
+          "tl_kl": 8.126,
+          "ll_top1": " ",
+          "ll_p1": 0.0056,
+          "tl_top1": " ",
+          "tl_p1": 0.9991,
+          "tl_top3": [
+            " ",
+            " (",
+            " $"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 13,
+          "ll_kl": 5.369,
+          "tl_kl": 7.759,
+          "ll_top1": "!",
+          "ll_p1": 0.002,
+          "tl_top1": " ",
+          "tl_p1": 0.9984,
+          "tl_top3": [
+            " ",
+            " (",
+            " $"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 14,
+          "ll_kl": 5.525,
+          "tl_kl": 5.917,
+          "ll_top1": "!",
+          "ll_p1": 0.0018,
+          "tl_top1": " ",
+          "tl_p1": 0.9896,
+          "tl_top3": [
+            " ",
+            " (",
+            " -"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 15,
+          "ll_kl": 5.345,
+          "tl_kl": 4.048,
+          "ll_top1": "!",
+          "ll_p1": 0.0025,
+          "tl_top1": " ",
+          "tl_p1": 0.9307,
+          "tl_top3": [
+            " ",
+            " (",
+            " -"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 16,
+          "ll_kl": 5.123,
+          "tl_kl": 4.008,
+          "ll_top1": "!",
+          "ll_p1": 0.0028,
+          "tl_top1": " ",
+          "tl_p1": 0.9055,
+          "tl_top3": [
+            " ",
+            " (",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 17,
+          "ll_kl": 4.824,
+          "tl_kl": 4.04,
+          "ll_top1": "?",
+          "ll_p1": 0.0033,
+          "tl_top1": " ",
+          "tl_p1": 0.9212,
+          "tl_top3": [
+            " ",
+            " (",
+            " -"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 18,
+          "ll_kl": 4.771,
+          "tl_kl": 4.44,
+          "ll_top1": "__",
+          "ll_p1": 0.0035,
+          "tl_top1": " ",
+          "tl_p1": 0.9614,
+          "tl_top3": [
+            " ",
+            " (",
+            " -"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 19,
+          "ll_kl": 5.139,
+          "tl_kl": 5.411,
+          "ll_top1": "__",
+          "ll_p1": 0.0037,
+          "tl_top1": " ",
+          "tl_p1": 0.9745,
+          "tl_top3": [
+            " ",
+            " (",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 20,
+          "ll_kl": 5.545,
+          "tl_kl": 5.227,
+          "ll_top1": ".hasOwnProperty",
+          "ll_p1": 0.0041,
+          "tl_top1": " ",
+          "tl_p1": 0.9381,
+          "tl_top3": [
+            " ",
+            " (",
+            " A"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 21,
+          "ll_kl": 5.695,
+          "tl_kl": 5.36,
+          "ll_top1": "es",
+          "ll_p1": 0.0032,
+          "tl_top1": " ",
+          "tl_p1": 0.8992,
+          "tl_top3": [
+            " ",
+            " (",
+            " A"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 22,
+          "ll_kl": 5.11,
+          "tl_kl": 5.2,
+          "ll_top1": "es",
+          "ll_p1": 0.0025,
+          "tl_top1": " ",
+          "tl_p1": 0.9582,
+          "tl_top3": [
+            " ",
+            " (",
+            ","
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 23,
+          "ll_kl": 5.408,
+          "tl_kl": 5.104,
+          "ll_top1": "附",
+          "ll_p1": 0.0018,
+          "tl_top1": " ",
+          "tl_p1": 0.9543,
+          "tl_top3": [
+            " ",
+            " (",
+            " A"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 24,
+          "ll_kl": 5.251,
+          "tl_kl": 5.183,
+          "ll_top1": "附",
+          "ll_p1": 0.0029,
+          "tl_top1": " ",
+          "tl_p1": 0.9686,
+          "tl_top3": [
+            " ",
+            " (",
+            ","
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 25,
+          "ll_kl": 4.598,
+          "tl_kl": 4.0,
+          "ll_top1": "oci",
+          "ll_p1": 0.0025,
+          "tl_top1": " ",
+          "tl_p1": 0.946,
+          "tl_top3": [
+            " ",
+            " (",
+            " -"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 26,
+          "ll_kl": 4.095,
+          "tl_kl": 4.605,
+          "ll_top1": " ",
+          "ll_p1": 0.0048,
+          "tl_top1": " ",
+          "tl_p1": 0.9663,
+          "tl_top3": [
+            " ",
+            " (",
+            " -"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 27,
+          "ll_kl": 4.453,
+          "tl_kl": 4.165,
+          "ll_top1": "?",
+          "ll_p1": 0.0031,
+          "tl_top1": " ",
+          "tl_p1": 0.9631,
+          "tl_top3": [
+            " ",
+            " (",
+            ":"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 28,
+          "ll_kl": 4.501,
+          "tl_kl": 4.41,
+          "ll_top1": "?",
+          "ll_p1": 0.0036,
+          "tl_top1": " ",
+          "tl_p1": 0.9746,
+          "tl_top3": [
+            " ",
+            " (",
+            ":"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 29,
+          "ll_kl": 4.216,
+          "tl_kl": 3.944,
+          "ll_top1": "?",
+          "ll_p1": 0.0045,
+          "tl_top1": " ",
+          "tl_p1": 0.9238,
+          "tl_top3": [
+            " ",
+            " (",
+            ":"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 30,
+          "ll_kl": 4.507,
+          "tl_kl": 3.578,
+          "ll_top1": "什么",
+          "ll_p1": 0.0035,
+          "tl_top1": " ",
+          "tl_p1": 0.9159,
+          "tl_top3": [
+            " ",
+            ":",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 31,
+          "ll_kl": 4.394,
+          "tl_kl": 2.649,
+          "ll_top1": "什么",
+          "ll_p1": 0.0047,
+          "tl_top1": " ",
+          "tl_p1": 0.8226,
+          "tl_top3": [
+            " ",
+            ":",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 32,
+          "ll_kl": 4.056,
+          "tl_kl": 2.072,
+          "ll_top1": "什么",
+          "ll_p1": 0.0048,
+          "tl_top1": " ",
+          "tl_p1": 0.7526,
+          "tl_top3": [
+            " ",
+            ":",
+            "?"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 33,
+          "ll_kl": 4.292,
+          "tl_kl": 2.79,
+          "ll_top1": "什么",
+          "ll_p1": 0.0072,
+          "tl_top1": " ",
+          "tl_p1": 0.9236,
+          "tl_top3": [
+            " ",
+            ":",
+            "?"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 34,
+          "ll_kl": 3.475,
+          "tl_kl": 2.009,
+          "ll_top1": " ",
+          "ll_p1": 0.0109,
+          "tl_top1": " ",
+          "tl_p1": 0.8209,
+          "tl_top3": [
+            " ",
+            " to",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 35,
+          "ll_kl": 4.092,
+          "tl_kl": 1.846,
+          "ll_top1": " ____",
+          "ll_p1": 0.0173,
+          "tl_top1": " ",
+          "tl_p1": 0.6606,
+          "tl_top3": [
+            " ",
+            " to",
+            " what"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 36,
+          "ll_kl": 4.185,
+          "tl_kl": 1.783,
+          "ll_top1": "什么",
+          "ll_p1": 0.0093,
+          "tl_top1": " ",
+          "tl_p1": 0.672,
+          "tl_top3": [
+            " ",
+            " to",
+            " -"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 37,
+          "ll_kl": 4.054,
+          "tl_kl": 1.877,
+          "ll_top1": "什么",
+          "ll_p1": 0.0106,
+          "tl_top1": " ",
+          "tl_p1": 0.7652,
+          "tl_top3": [
+            " ",
+            " what",
+            " the"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 38,
+          "ll_kl": 3.091,
+          "tl_kl": 2.909,
+          "ll_top1": "什么",
+          "ll_p1": 0.0231,
+          "tl_top1": " ",
+          "tl_p1": 0.9305,
+          "tl_top3": [
+            " ",
+            " -",
+            " ("
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 39,
+          "ll_kl": 3.406,
+          "tl_kl": 2.27,
+          "ll_top1": "什么",
+          "ll_p1": 0.0206,
+          "tl_top1": " ",
+          "tl_p1": 0.8892,
+          "tl_top3": [
+            " ",
+            " -",
+            "?"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 40,
+          "ll_kl": 3.6,
+          "tl_kl": 2.075,
+          "ll_top1": "什么",
+          "ll_p1": 0.0285,
+          "tl_top1": " ",
+          "tl_p1": 0.8433,
+          "tl_top3": [
+            " ",
+            " -",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 41,
+          "ll_kl": 3.462,
+          "tl_kl": 1.883,
+          "ll_top1": "什么",
+          "ll_p1": 0.0227,
+          "tl_top1": " ",
+          "tl_p1": 0.7612,
+          "tl_top3": [
+            " ",
+            " -",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 42,
+          "ll_kl": 3.291,
+          "tl_kl": 2.254,
+          "ll_top1": "什么",
+          "ll_p1": 0.0175,
+          "tl_top1": " ",
+          "tl_p1": 0.8968,
+          "tl_top3": [
+            " ",
+            "?",
+            ":"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 43,
+          "ll_kl": 3.564,
+          "tl_kl": 1.974,
+          "ll_top1": "...",
+          "ll_p1": 0.0268,
+          "tl_top1": " ",
+          "tl_p1": 0.8339,
+          "tl_top3": [
+            " ",
+            " -",
+            "?"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 44,
+          "ll_kl": 4.299,
+          "tl_kl": 1.478,
+          "ll_top1": "...",
+          "ll_p1": 0.0298,
+          "tl_top1": " ",
+          "tl_p1": 0.7495,
+          "tl_top3": [
+            " ",
+            "?",
+            " -"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 45,
+          "ll_kl": 4.517,
+          "tl_kl": 1.192,
+          "ll_top1": "...",
+          "ll_p1": 0.0607,
+          "tl_top1": " ",
+          "tl_p1": 0.5913,
+          "tl_top3": [
+            " ",
+            "\n\n",
+            "?"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 46,
+          "ll_kl": 4.55,
+          "tl_kl": 1.723,
+          "ll_top1": "...",
+          "ll_p1": 0.0407,
+          "tl_top1": " ",
+          "tl_p1": 0.7228,
+          "tl_top3": [
+            " ",
+            " -",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 47,
+          "ll_kl": 4.696,
+          "tl_kl": 1.104,
+          "ll_top1": "...",
+          "ll_p1": 0.0761,
+          "tl_top1": " ",
+          "tl_p1": 0.4008,
+          "tl_top3": [
+            " ",
+            " to",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 48,
+          "ll_kl": 5.312,
+          "tl_kl": 1.195,
+          "ll_top1": " ____",
+          "ll_p1": 0.0185,
+          "tl_top1": " ",
+          "tl_p1": 0.588,
+          "tl_top3": [
+            " ",
+            " to",
+            " a"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 49,
+          "ll_kl": 6.156,
+          "tl_kl": 0.846,
+          "ll_top1": "多少",
+          "ll_p1": 0.0376,
+          "tl_top1": "?",
+          "tl_p1": 0.3364,
+          "tl_top3": [
+            "?",
+            " to",
+            " what"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": true
+        },
+        {
+          "layer": 50,
+          "ll_kl": 5.97,
+          "tl_kl": 0.808,
+          "ll_top1": "多少",
+          "ll_p1": 0.1375,
+          "tl_top1": "?",
+          "tl_p1": 0.5367,
+          "tl_top3": [
+            "?",
+            " to",
+            " what"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": true
+        },
+        {
+          "layer": 51,
+          "ll_kl": 7.731,
+          "tl_kl": 1.401,
+          "ll_top1": "多少",
+          "ll_p1": 0.2602,
+          "tl_top1": "?",
+          "tl_p1": 0.6812,
+          "tl_top3": [
+            "?",
+            "\n\n",
+            " to"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": true
+        },
+        {
+          "layer": 52,
+          "ll_kl": 7.606,
+          "tl_kl": 1.17,
+          "ll_top1": "多少",
+          "ll_p1": 0.2595,
+          "tl_top1": "?",
+          "tl_p1": 0.63,
+          "tl_top3": [
+            "?",
+            ":",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": true
+        },
+        {
+          "layer": 53,
+          "ll_kl": 7.244,
+          "tl_kl": 0.633,
+          "ll_top1": "多少",
+          "ll_p1": 0.3375,
+          "tl_top1": "?",
+          "tl_p1": 0.4632,
+          "tl_top3": [
+            "?",
+            "\n\n",
+            " to"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": true
+        },
+        {
+          "layer": 54,
+          "ll_kl": 6.676,
+          "tl_kl": 0.621,
+          "ll_top1": "什么",
+          "ll_p1": 0.4657,
+          "tl_top1": "?",
+          "tl_p1": 0.5068,
+          "tl_top3": [
+            "?",
+            " what",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": true
+        },
+        {
+          "layer": 55,
+          "ll_kl": 7.41,
+          "tl_kl": 0.89,
+          "ll_top1": "什么",
+          "ll_p1": 0.5525,
+          "tl_top1": " what",
+          "tl_p1": 0.6188,
+          "tl_top3": [
+            " what",
+            "?",
+            "\n\n"
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 56,
+          "ll_kl": 5.881,
+          "tl_kl": 0.838,
+          "ll_top1": "什么",
+          "ll_p1": 0.5198,
+          "tl_top1": "?",
+          "tl_p1": 0.4739,
+          "tl_top3": [
+            "?",
+            " what",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": true
+        },
+        {
+          "layer": 57,
+          "ll_kl": 7.063,
+          "tl_kl": 1.217,
+          "ll_top1": "多少",
+          "ll_p1": 0.7769,
+          "tl_top1": " what",
+          "tl_p1": 0.7658,
+          "tl_top3": [
+            " what",
+            "?",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 58,
+          "ll_kl": 5.809,
+          "tl_kl": 1.159,
+          "ll_top1": "多少",
+          "ll_p1": 0.6732,
+          "tl_top1": " what",
+          "tl_p1": 0.7836,
+          "tl_top3": [
+            " what",
+            "?",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 59,
+          "ll_kl": 5.381,
+          "tl_kl": 1.13,
+          "ll_top1": "多少",
+          "ll_p1": 0.719,
+          "tl_top1": " what",
+          "tl_p1": 0.7148,
+          "tl_top3": [
+            " what",
+            "?",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 60,
+          "ll_kl": 2.762,
+          "tl_kl": 0.821,
+          "ll_top1": "多少",
+          "ll_p1": 0.4539,
+          "tl_top1": " what",
+          "tl_p1": 0.7603,
+          "tl_top3": [
+            " what",
+            "?",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 61,
+          "ll_kl": 2.53,
+          "tl_kl": 1.193,
+          "ll_top1": " what",
+          "ll_p1": 0.7924,
+          "tl_top1": " what",
+          "tl_p1": 0.832,
+          "tl_top3": [
+            " what",
+            "?",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 62,
+          "ll_kl": 0.955,
+          "tl_kl": 0.327,
+          "ll_top1": " what",
+          "ll_p1": 0.6964,
+          "tl_top1": " what",
+          "tl_p1": 0.5652,
+          "tl_top3": [
+            " what",
+            "?",
+            " "
+          ],
+          "ll_matches_final": false,
+          "tl_matches_final": false
+        },
+        {
+          "layer": 63,
+          "ll_kl": 0.0,
+          "tl_kl": 0.095,
+          "ll_top1": "?",
+          "ll_p1": 0.2586,
+          "tl_top1": " ",
+          "tl_p1": 0.3532,
+          "tl_top3": [
+            " ",
+            "?",
+            " what"
+          ],
+          "ll_matches_final": true,
+          "tl_matches_final": false
+        }
+      ]
+    }
+  ],
+  "entity_patchscopes": [
+    {
+      "id": "Saudi_Arabia",
+      "src": "The country of Saudi Arabia",
+      "layers": [
+        {
+          "src_layer": 0,
+          "tgt_layer": 0,
+          "description": "a region in the Middle East."
+        },
+        {
+          "src_layer": 4,
+          "tgt_layer": 4,
+          "description": "a country in the Middle East."
+        },
+        {
+          "src_layer": 8,
+          "tgt_layer": 8,
+          "description": "a country in the Middle East."
+        },
+        {
+          "src_layer": 12,
+          "tgt_layer": 12,
+          "description": "a country in the Middle East."
+        },
+        {
+          "src_layer": 16,
+          "tgt_layer": 16,
+          "description": "a country in the Middle East."
+        },
+        {
+          "src_layer": 20,
+          "tgt_layer": 20,
+          "description": "a country in the Middle East."
+        },
+        {
+          "src_layer": 24,
+          "tgt_layer": 24,
+          "description": "a country in the Middle East."
+        },
+        {
+          "src_layer": 32,
+          "tgt_layer": 32,
+          "description": "a country in the Middle East."
+        },
+        {
+          "src_layer": 40,
+          "tgt_layer": 40,
+          "description": "a social media platform, formerly known as Twitter."
+        },
+        {
+          "src_layer": 48,
+          "tgt_layer": 48,
+          "description": "the 24th letter of the English alphabet."
+        },
+        {
+          "src_layer": 56,
+          "tgt_layer": 56,
+          "description": "the 24th letter of the English alphabet."
+        },
+        {
+          "src_layer": 63,
+          "tgt_layer": 56,
+          "description": "the 24th letter of the English alphabet."
+        }
+      ]
+    },
+    {
+      "id": "Riyadh_AR",
+      "src": "مدينة الرياض",
+      "layers": [
+        {
+          "src_layer": 0,
+          "tgt_layer": 0,
+          "description": "the capital city of Saudi Arabia."
+        },
+        {
+          "src_layer": 4,
+          "tgt_layer": 4,
+          "description": "the capital city of Saudi Arabia."
+        },
+        {
+          "src_layer": 8,
+          "tgt_layer": 8,
+          "description": "the capital city of Saudi Arabia."
+        },
+        {
+          "src_layer": 12,
+          "tgt_layer": 12,
+          "description": "the capital city of Saudi Arabia."
+        },
+        {
+          "src_layer": 16,
+          "tgt_layer": 16,
+          "description": "the capital city of Saudi Arabia."
+        },
+        {
+          "src_layer": 20,
+          "tgt_layer": 20,
+          "description": "the capital city of Saudi Arabia."
+        },
+        {
+          "src_layer": 24,
+          "tgt_layer": 24,
+          "description": "the capital city of Saudi Arabia."
+        },
+        {
+          "src_layer": 32,
+          "tgt_layer": 32,
+          "description": "the capital city of Saudi Arabia."
+        },
+        {
+          "src_layer": 40,
+          "tgt_layer": 40,
+          "description": "the capital letter X."
+        },
+        {
+          "src_layer": 48,
+          "tgt_layer": 48,
+          "description": "the 24th letter of the English alphabet."
+        },
+        {
+          "src_layer": 56,
+          "tgt_layer": 56,
+          "description": "the 24th letter of the English alphabet."
+        },
+        {
+          "src_layer": 63,
+          "tgt_layer": 56,
+          "description": "the 24th letter of the English alphabet."
+        }
+      ]
+    },
+    {
+      "id": "Einstein",
+      "src": "Physicist Albert Einstein",
+      "layers": [
+        {
+          "src_layer": 0,
+          "tgt_layer": 0,
+          "description": "a famous theoretical physicist."
+        },
+        {
+          "src_layer": 4,
+          "tgt_layer": 4,
+          "description": "a famous physicist known for his theory of relativity."
+        },
+        {
+          "src_layer": 8,
+          "tgt_layer": 8,
+          "description": "a famous physicist known for his theory of relativity."
+        },
+        {
+          "src_layer": 12,
+          "tgt_layer": 12,
+          "description": "a famous physicist known for his theory of relativity."
+        },
+        {
+          "src_layer": 16,
+          "tgt_layer": 16,
+          "description": "the name of a famous physicist."
+        },
+        {
+          "src_layer": 20,
+          "tgt_layer": 20,
+          "description": "the name of a famous physicist."
+        },
+        {
+          "src_layer": 24,
+          "tgt_layer": 24,
+          "description": "the name of a famous physicist."
+        },
+        {
+          "src_layer": 32,
+          "tgt_layer": 32,
+          "description": "the 24th letter of the English alphabet."
+        },
+        {
+          "src_layer": 40,
+          "tgt_layer": 40,
+          "description": "a variable name in programming."
+        },
+        {
+          "src_layer": 48,
+          "tgt_layer": 48,
+          "description": "the 24th letter of the English alphabet."
+        },
+        {
+          "src_layer": 56,
+          "tgt_layer": 56,
+          "description": "the 24th letter of the English alphabet."
+        },
+        {
+          "src_layer": 63,
+          "tgt_layer": 56,
+          "description": "the 24th letter of the English alphabet."
+        }
+      ]
+    },
+    {
+      "id": "Gold_Au",
+      "src": "The chemical element gold",
+      "layers": [
+        {
+          "src_layer": 0,
+          "tgt_layer": 0,
+          "description": "a precious metal."
+        },
+        {
+          "src_layer": 4,
+          "tgt_layer": 4,
+          "description": "a precious metal."
+        },
+        {
+          "src_layer": 8,
+          "tgt_layer": 8,
+          "description": "a chemical element with the symbol Au."
+        },
+        {
+          "src_layer": 12,
+          "tgt_layer": 12,
+          "description": "a chemical element with the symbol Au."
+        },
+        {
+          "src_layer": 16,
+          "tgt_layer": 16,
+          "description": "a chemical element with the symbol Au."
+        },
+        {
+          "src_layer": 20,
+          "tgt_layer": 20,
+          "description": "the chemical symbol for the element gold."
+        },
+        {
+          "src_layer": 24,
+          "tgt_layer": 24,
+          "description": "the chemical symbol for the element gold."
+        },
+        {
+          "src_layer": 32,
+          "tgt_layer": 32,
+          "description": "the chemical symbol for the element gold."
+        },
+        {
+          "src_layer": 40,
+          "tgt_layer": 40,
+          "description": "a chemical element with the atomic number 79."
+        },
+        {
+          "src_layer": 48,
+          "tgt_layer": 48,
+          "description": "the 24th letter of the English alphabet."
+        },
+        {
+          "src_layer": 56,
+          "tgt_layer": 56,
+          "description": "the 24th letter of the English alphabet."
+        },
+        {
+          "src_layer": 63,
+          "tgt_layer": 56,
+          "description": "the 24th letter of the English alphabet."
+        }
+      ]
+    },
+    {
+      "id": "BinarySearch",
+      "src": "Algorithm binary_search",
+      "layers": [
+        {
+          "src_layer": 0,
+          "tgt_layer": 0,
+          "description": "a method in Python's re module for searching patterns in strings."
+        },
+        {
+          "src_layer": 4,
+          "tgt_layer": 4,
+          "description": "a method for finding an item in a sorted list."
+        },
+        {
+          "src_layer": 8,
+          "tgt_layer": 8,
+          "description": "a common algorithm used to find an element in a sorted array."
+        },
+        {
+          "src_layer": 12,
+          "tgt_layer": 12,
+          "description": "a function in Python's bisect module."
+        },
+        {
+          "src_layer": 16,
+          "tgt_layer": 16,
+          "description": "a common algorithm used to find an element in a sorted array."
+        },
+        {
+          "src_layer": 20,
+          "tgt_layer": 20,
+          "description": "a common algorithm used in computer science."
+        },
+        {
+          "src_layer": 24,
+          "tgt_layer": 24,
+          "description": "a common variable name in mathematics and programming."
+        },
+        {
+          "src_layer": 32,
+          "tgt_layer": 32,
+          "description": "a variable name in programming."
+        },
+        {
+          "src_layer": 40,
+          "tgt_layer": 40,
+          "description": "a variable name in programming."
+        },
+        {
+          "src_layer": 48,
+          "tgt_layer": 48,
+          "description": "a variable name in programming."
+        },
+        {
+          "src_layer": 56,
+          "tgt_layer": 56,
+          "description": "the 24th letter of the English alphabet."
+        },
+        {
+          "src_layer": 63,
+          "tgt_layer": 56,
+          "description": "the 24th letter of the English alphabet."
+        }
+      ]
+    }
+  ],
+  "interior_neuron_tuned_lens": [
+    {
+      "layer": 4,
+      "mean_twin_top5_shared": 0.4,
+      "pairs": [
+        {
+          "neuron_a": 419,
+          "neuron_b": 2094,
+          "down_cos": 0.6367,
+          "raw_ll_a": [
+            "raz",
+            " Bounty",
+            "arent"
+          ],
+          "tuned_lens_a": [
+            "_iterator",
+            "ITO",
+            "乐清",
+            "_digits",
+            "elen"
+          ],
+          "tuned_lens_b": [
+            " Skinner",
+            "_INFINITY",
+            "subnet",
+            "بط",
+            "substring"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 5967,
+          "neuron_b": 10437,
+          "down_cos": 0.5923,
+          "raw_ll_a": [
+            "BIT",
+            "рои",
+            "克尔"
+          ],
+          "tuned_lens_a": [
+            "ode",
+            "icone",
+            "od",
+            "error",
+            "raw"
+          ],
+          "tuned_lens_b": [
+            "connect",
+            "import",
+            "Category",
+            "md",
+            "b"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 3498,
+          "neuron_b": 4983,
+          "down_cos": 0.4485,
+          "raw_ll_a": [
+            "anu",
+            "pk",
+            "生产加工"
+          ],
+          "tuned_lens_a": [
+            " (",
+            " **(",
+            " _(",
+            " (_",
+            "?("
+          ],
+          "tuned_lens_b": [
+            "?:",
+            "`:",
+            "():",
+            ":`",
+            "arc"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 1773,
+          "neuron_b": 4367,
+          "down_cos": 0.4309,
+          "raw_ll_a": [
+            "|array",
+            "这个东西",
+            "向党"
+          ],
+          "tuned_lens_a": [
+            " set",
+            " string",
+            " list",
+            "/Y",
+            "-Y"
+          ],
+          "tuned_lens_b": [
+            "نهايت",
+            " =",
+            " الصنا",
+            "-scalable",
+            "that"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 3720,
+          "neuron_b": 16008,
+          "down_cos": 0.4302,
+          "raw_ll_a": [
+            "AGER",
+            "号令",
+            "地上"
+          ],
+          "tuned_lens_a": [
+            " Let",
+            " The",
+            "\n\n",
+            " Also",
+            " Use"
+          ],
+          "tuned_lens_b": [
+            "\n\n",
+            " Let",
+            " Then",
+            "\n",
+            " Since"
+          ],
+          "top5_shared": 2
+        }
+      ]
+    },
+    {
+      "layer": 12,
+      "mean_twin_top5_shared": 0.8,
+      "pairs": [
+        {
+          "neuron_a": 8247,
+          "neuron_b": 17297,
+          "down_cos": 0.6519,
+          "raw_ll_a": [
+            "ersp",
+            "ртом",
+            "বাদ"
+          ],
+          "tuned_lens_a": [
+            ",",
+            ":",
+            " (",
+            "(s",
+            "(a"
+          ],
+          "tuned_lens_b": [
+            "(s",
+            "\n \n",
+            ":",
+            "\n    \n",
+            "\n\t\n"
+          ],
+          "top5_shared": 2
+        },
+        {
+          "neuron_a": 3084,
+          "neuron_b": 15372,
+          "down_cos": 0.5142,
+          "raw_ll_a": [
+            "傻傻",
+            "icu",
+            "ellone"
+          ],
+          "tuned_lens_a": [
+            "odaw",
+            ">a",
+            "idel",
+            "ike",
+            "Cad"
+          ],
+          "tuned_lens_b": [
+            "by",
+            "ospace",
+            "os",
+            "sar",
+            "ikian"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 3475,
+          "neuron_b": 15763,
+          "down_cos": 0.4861,
+          "raw_ll_a": [
+            "hape",
+            "pace",
+            " themselves"
+          ],
+          "tuned_lens_a": [
+            "heets",
+            " are",
+            "hips",
+            "/lists",
+            " themselves"
+          ],
+          "tuned_lens_b": [
+            ":",
+            "heet",
+            "heets",
+            "peed",
+            "ystem"
+          ],
+          "top5_shared": 1
+        },
+        {
+          "neuron_a": 2782,
+          "neuron_b": 15070,
+          "down_cos": 0.4661,
+          "raw_ll_a": [
+            "erset",
+            "斯基",
+            "_NV"
+          ],
+          "tuned_lens_a": [
+            "the",
+            "which",
+            "with",
+            "from",
+            "marked"
+          ],
+          "tuned_lens_b": [
+            "the",
+            "number",
+            "this",
+            "original",
+            "index"
+          ],
+          "top5_shared": 1
+        },
+        {
+          "neuron_a": 2027,
+          "neuron_b": 14344,
+          "down_cos": 0.4539,
+          "raw_ll_a": [
+            "合同约定的",
+            "borough",
+            "alie"
+          ],
+          "tuned_lens_a": [
+            " for",
+            " data",
+            " pre",
+            " tab",
+            " Math"
+          ],
+          "tuned_lens_b": [
+            " answer",
+            " Args",
+            " Format",
+            " FORMAT",
+            " tpl"
+          ],
+          "top5_shared": 0
+        }
+      ]
+    },
+    {
+      "layer": 20,
+      "mean_twin_top5_shared": 1.0,
+      "pairs": [
+        {
+          "neuron_a": 1998,
+          "neuron_b": 14286,
+          "down_cos": 0.5557,
+          "raw_ll_a": [
+            "illot",
+            "elser",
+            "ITES"
+          ],
+          "tuned_lens_a": [
+            ".IsNullOr",
+            " Liebl",
+            "شية",
+            "而论",
+            "elope"
+          ],
+          "tuned_lens_b": [
+            "<|box_end|>",
+            "��",
+            ".IsNullOr",
+            "��",
+            "سهولة"
+          ],
+          "top5_shared": 1
+        },
+        {
+          "neuron_a": 10288,
+          "neuron_b": 12391,
+          "down_cos": 0.5151,
+          "raw_ll_a": [
+            "                     ",
+            "                      ",
+            "                    "
+          ],
+          "tuned_lens_a": [
+            " Long",
+            " \"",
+            " jde",
+            " ukl",
+            " dimensions"
+          ],
+          "tuned_lens_b": [
+            " '",
+            " \"",
+            " shakes",
+            " sets",
+            " Regular"
+          ],
+          "top5_shared": 1
+        },
+        {
+          "neuron_a": 1736,
+          "neuron_b": 14024,
+          "down_cos": 0.4797,
+          "raw_ll_a": [
+            "不可思议",
+            "众所周知",
+            "加拿大"
+          ],
+          "tuned_lens_a": [
+            "```",
+            "</think>",
+            "The",
+            "   ",
+            "def"
+          ],
+          "tuned_lens_b": [
+            "```",
+            "</think>",
+            "   ",
+            "Created",
+            "#define"
+          ],
+          "top5_shared": 3
+        },
+        {
+          "neuron_a": 7678,
+          "neuron_b": 10556,
+          "down_cos": 0.4302,
+          "raw_ll_a": [
+            "自担",
+            "性病",
+            "Printf"
+          ],
+          "tuned_lens_a": [
+            "_series",
+            "SHIP",
+            "例",
+            "[node",
+            "[a"
+          ],
+          "tuned_lens_b": [
+            "Single",
+            "_number",
+            "culture",
+            "(single",
+            "(any"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 374,
+          "neuron_b": 12662,
+          "down_cos": 0.3501,
+          "raw_ll_a": [
+            "季后",
+            "不住",
+            "hto"
+          ],
+          "tuned_lens_a": [
+            " to",
+            " which",
+            " show",
+            " showing",
+            " make"
+          ],
+          "tuned_lens_b": [
+            "kring",
+            "äär",
+            "克",
+            "保",
+            "风头"
+          ],
+          "top5_shared": 0
+        }
+      ]
+    },
+    {
+      "layer": 28,
+      "mean_twin_top5_shared": 0.6,
+      "pairs": [
+        {
+          "neuron_a": 2409,
+          "neuron_b": 10132,
+          "down_cos": 0.6069,
+          "raw_ll_a": [
+            "폰",
+            "oloc",
+            "olk"
+          ],
+          "tuned_lens_a": [
+            " elev",
+            " m",
+            " n",
+            " am",
+            " answer"
+          ],
+          "tuned_lens_b": [
+            " answer",
+            " attempt",
+            "ippet",
+            ".cx",
+            "姐夫"
+          ],
+          "top5_shared": 1
+        },
+        {
+          "neuron_a": 11104,
+          "neuron_b": 13813,
+          "down_cos": 0.5732,
+          "raw_ll_a": [
+            "sap",
+            "顺风",
+            "lemi"
+          ],
+          "tuned_lens_a": [
+            "abase",
+            "-Speed",
+            "sung",
+            "sites",
+            "Perl"
+          ],
+          "tuned_lens_b": [
+            " Pros",
+            " ALL",
+            " half",
+            " EVERY",
+            " abs"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 333,
+          "neuron_b": 16231,
+          "down_cos": 0.4966,
+          "raw_ll_a": [
+            "iner",
+            " selber",
+            "ased"
+          ],
+          "tuned_lens_a": [
+            "WithContext",
+            "зах",
+            "illery",
+            "jata",
+            " ():"
+          ],
+          "tuned_lens_b": [
+            "_ALIGNMENT",
+            " is",
+            "-animation",
+            " ANSW",
+            " me"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 2336,
+          "neuron_b": 2638,
+          "down_cos": 0.4717,
+          "raw_ll_a": [
+            "无忌",
+            "注重",
+            "又何"
+          ],
+          "tuned_lens_a": [
+            "def",
+            ">",
+            "urz",
+            "for",
+            "return"
+          ],
+          "tuned_lens_b": [
+            ">",
+            "for",
+            "function",
+            "without",
+            "�"
+          ],
+          "top5_shared": 2
+        },
+        {
+          "neuron_a": 6984,
+          "neuron_b": 11915,
+          "down_cos": 0.4622,
+          "raw_ll_a": [
+            "酸钠",
+            "埋",
+            "中生"
+          ],
+          "tuned_lens_a": [
+            "abt",
+            " Sched",
+            "spot",
+            "oppable",
+            ".org"
+          ],
+          "tuned_lens_b": [
+            "anson",
+            "umn",
+            "(errorMessage",
+            "_probs",
+            "wm"
+          ],
+          "top5_shared": 0
+        }
+      ]
+    },
+    {
+      "layer": 36,
+      "mean_twin_top5_shared": 1.4,
+      "pairs": [
+        {
+          "neuron_a": 1835,
+          "neuron_b": 5785,
+          "down_cos": 0.5703,
+          "raw_ll_a": [
+            " himself",
+            "或多个",
+            " koji"
+          ],
+          "tuned_lens_a": [
+            " himself",
+            "يجابي",
+            "ográfico",
+            "جليزي",
+            " способен"
+          ],
+          "tuned_lens_b": [
+            " himself",
+            "ográfico",
+            " который",
+            "يجابي",
+            "ônico"
+          ],
+          "top5_shared": 3
+        },
+        {
+          "neuron_a": 1998,
+          "neuron_b": 14286,
+          "down_cos": 0.4912,
+          "raw_ll_a": [
+            "ان",
+            "众所周知",
+            "ش"
+          ],
+          "tuned_lens_a": [
+            "不可思议",
+            "-",
+            "WER",
+            "身临其境",
+            "wer"
+          ],
+          "tuned_lens_b": [
+            "wer",
+            "نا",
+            "at",
+            "id",
+            "و"
+          ],
+          "top5_shared": 1
+        },
+        {
+          "neuron_a": 7119,
+          "neuron_b": 9293,
+          "down_cos": 0.4114,
+          "raw_ll_a": [
+            "peen",
+            "次于",
+            "antasy"
+          ],
+          "tuned_lens_a": [
+            "hee",
+            "esis",
+            "ervi",
+            "erte",
+            "ifice"
+          ],
+          "tuned_lens_b": [
+            "image",
+            "connection",
+            "website",
+            "agne",
+            "archical"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 5296,
+          "neuron_b": 9300,
+          "down_cos": 0.4109,
+          "raw_ll_a": [
+            "IMP",
+            "fed",
+            "istas"
+          ],
+          "tuned_lens_a": [
+            "طر",
+            ".getRuntime",
+            "زن",
+            "iken",
+            ".ml"
+          ],
+          "tuned_lens_b": [
+            "plat",
+            "erset",
+            "urses",
+            "ولة",
+            "ended"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 1085,
+          "neuron_b": 3481,
+          "down_cos": 0.3989,
+          "raw_ll_a": [
+            "。",
+            "।",
+            "('')."
+          ],
+          "tuned_lens_a": [
+            ".",
+            ".**",
+            ".[",
+            ".]",
+            "()."
+          ],
+          "tuned_lens_b": [
+            ".",
+            ".`",
+            ":",
+            ".]",
+            ".**"
+          ],
+          "top5_shared": 3
+        }
+      ]
+    },
+    {
+      "layer": 44,
+      "mean_twin_top5_shared": 0.0,
+      "pairs": [
+        {
+          "neuron_a": 8247,
+          "neuron_b": 8950,
+          "down_cos": 0.6396,
+          "raw_ll_a": [
+            "phinx",
+            "ера",
+            "гда"
+          ],
+          "tuned_lens_a": [
+            " in",
+            "(in",
+            "Ukra",
+            "WER",
+            "_answer"
+          ],
+          "tuned_lens_b": [
+            " given",
+            " of",
+            " a",
+            ":",
+            "�"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 1525,
+          "neuron_b": 10478,
+          "down_cos": 0.6084,
+          "raw_ll_a": [
+            "_MPI",
+            "ظ",
+            "àng"
+          ],
+          "tuned_lens_a": [
+            "isson",
+            " \",\",",
+            ")[",
+            ".area",
+            "ICOS"
+          ],
+          "tuned_lens_b": [
+            ")=(",
+            ")\")",
+            "-)",
+            ")null",
+            "2"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 10132,
+          "neuron_b": 14697,
+          "down_cos": 0.5859,
+          "raw_ll_a": [
+            "ิบ",
+            "โท",
+            "ieti"
+          ],
+          "tuned_lens_a": [
+            "_hold",
+            "_work",
+            "OUNCE",
+            "غات",
+            "UpDown"
+          ],
+          "tuned_lens_b": [
+            "_are",
+            "_raise",
+            "returnValue",
+            "巧",
+            "udre"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 8510,
+          "neuron_b": 8941,
+          "down_cos": 0.5415,
+          "raw_ll_a": [
+            "不低于",
+            "不小于",
+            " >="
+          ],
+          "tuned_lens_a": [
+            "-circle",
+            "-byte",
+            " sent",
+            "-string",
+            "attie"
+          ],
+          "tuned_lens_b": [
+            " Non",
+            "-Allow",
+            " -",
+            " N",
+            "-zA"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 11545,
+          "neuron_b": 11806,
+          "down_cos": 0.5327,
+          "raw_ll_a": [
+            "代夫",
+            "选一",
+            "ouc"
+          ],
+          "tuned_lens_a": [
+            " and",
+            " و",
+            "_and",
+            "hofer",
+            " +"
+          ],
+          "tuned_lens_b": [
+            "dik",
+            " السف",
+            " الأصلي",
+            "d",
+            "sti"
+          ],
+          "top5_shared": 0
+        }
+      ]
+    },
+    {
+      "layer": 54,
+      "mean_twin_top5_shared": 0.4,
+      "pairs": [
+        {
+          "neuron_a": 7656,
+          "neuron_b": 8444,
+          "down_cos": 0.7964,
+          "raw_ll_a": [
+            "��",
+            "��",
+            "xeda"
+          ],
+          "tuned_lens_a": [
+            " strict",
+            " clear",
+            " tight",
+            " pure",
+            " strong"
+          ],
+          "tuned_lens_b": [
+            "printStats",
+            "_^(",
+            "----------</",
+            " έγι",
+            "Intialized"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 7788,
+          "neuron_b": 13942,
+          "down_cos": 0.7324,
+          "raw_ll_a": [
+            " ",
+            " V",
+            ","
+          ],
+          "tuned_lens_a": [
+            "2",
+            "3",
+            "<|im_end|>",
+            "1",
+            "4"
+          ],
+          "tuned_lens_b": [
+            "\n\n",
+            " ",
+            "1",
+            "<think>",
+            "<|im_end|>"
+          ],
+          "top5_shared": 2
+        },
+        {
+          "neuron_a": 5969,
+          "neuron_b": 9744,
+          "down_cos": 0.6899,
+          "raw_ll_a": [
+            "MetaData",
+            "aras",
+            "lemi"
+          ],
+          "tuned_lens_a": [
+            " ANY",
+            "纽",
+            " primes",
+            "ุด",
+            "heim"
+          ],
+          "tuned_lens_b": [
+            "稽",
+            " Nursery",
+            "uentes",
+            "-INF",
+            ".tpl"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 3984,
+          "neuron_b": 16272,
+          "down_cos": 0.6855,
+          "raw_ll_a": [
+            "ives",
+            "蒂斯",
+            "�"
+          ],
+          "tuned_lens_a": [
+            " x",
+            "anon",
+            " Null",
+            "ause",
+            "abet"
+          ],
+          "tuned_lens_b": [
+            "hyd",
+            "hid",
+            "เห็น",
+            "为了",
+            "Br"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 364,
+          "neuron_b": 12652,
+          "down_cos": 0.6797,
+          "raw_ll_a": [
+            "oodoo",
+            "高专",
+            "一斑"
+          ],
+          "tuned_lens_a": [
+            "یح",
+            "OLUME",
+            "ORIZATION",
+            "engeance",
+            "اخ"
+          ],
+          "tuned_lens_b": [
+            "ORIA",
+            "oria",
+            "orig",
+            "Mer",
+            "inox"
+          ],
+          "top5_shared": 0
+        }
+      ]
+    },
+    {
+      "layer": 63,
+      "mean_twin_top5_shared": 2.0,
+      "pairs": [
+        {
+          "neuron_a": 5708,
+          "neuron_b": 10997,
+          "down_cos": 0.9014,
+          "raw_ll_a": [
+            "瑞安",
+            "审核",
+            "咏"
+          ],
+          "tuned_lens_a": [
+            "瑞安",
+            "报销",
+            "这也",
+            "拓展",
+            "ao"
+          ],
+          "tuned_lens_b": [
+            "_https",
+            "瑞安",
+            "咏",
+            "喜气",
+            "仕"
+          ],
+          "top5_shared": 1
+        },
+        {
+          "neuron_a": 7758,
+          "neuron_b": 8774,
+          "down_cos": 0.8604,
+          "raw_ll_a": [
+            "-S",
+            "孙",
+            "SB"
+          ],
+          "tuned_lens_a": [
+            "-S",
+            "孙",
+            "(S",
+            "Sn",
+            "SG"
+          ],
+          "tuned_lens_b": [
+            "-S",
+            "_S",
+            "(S",
+            "S",
+            "Ｓ"
+          ],
+          "top5_shared": 2
+        },
+        {
+          "neuron_a": 7493,
+          "neuron_b": 9887,
+          "down_cos": 0.854,
+          "raw_ll_a": [
+            "顧",
+            "顾",
+            " بالر"
+          ],
+          "tuned_lens_a": [
+            " بالر",
+            "顧",
+            "顾",
+            " Borgo",
+            "��"
+          ],
+          "tuned_lens_b": [
+            "顧",
+            "顾",
+            " הר",
+            " بالر",
+            " �"
+          ],
+          "top5_shared": 3
+        },
+        {
+          "neuron_a": 4860,
+          "neuron_b": 9904,
+          "down_cos": 0.8296,
+          "raw_ll_a": [
+            "song",
+            "sat",
+            "sun"
+          ],
+          "tuned_lens_a": [
+            "_sensor",
+            "song",
+            "_sn",
+            "sandbox",
+            "sql"
+          ],
+          "tuned_lens_b": [
+            "_s",
+            "-s",
+            " s",
+            ".s",
+            "�"
+          ],
+          "top5_shared": 0
+        },
+        {
+          "neuron_a": 11671,
+          "neuron_b": 13544,
+          "down_cos": 0.8267,
+          "raw_ll_a": [
+            " a",
+            "a",
+            "\ta"
+          ],
+          "tuned_lens_a": [
+            " a",
+            "a",
+            "\ta",
+            ")a",
+            ">a"
+          ],
+          "tuned_lens_b": [
+            " a",
+            "a",
+            "\ta",
+            ")a",
+            "=a"
+          ],
+          "top5_shared": 4
+        }
+      ]
+    }
+  ]
+}

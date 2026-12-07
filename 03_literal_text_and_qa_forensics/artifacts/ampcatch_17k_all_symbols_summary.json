@@ -1,0 +1,99 @@
+{
+  "part_a_untouched_wiki_ampcatch": {
+    "amplifiers": {
+      "A1_Standard_All55": {
+        "n_captured_streams": 165,
+        "max_verbatim_chars": 15,
+        "best_verbatim": "ن العربية التي",
+        "word_precision_pct": 89.6,
+        "bigram_precision_pct": 0.5,
+        "unique_real_words": 27,
+        "unique_real_bigrams": 1,
+        "symbols_captured": 11
+      },
+      "A2_SharpTemp_All55": {
+        "n_captured_streams": 165,
+        "max_verbatim_chars": 16,
+        "best_verbatim": "ية العربية التي",
+        "word_precision_pct": 88.5,
+        "bigram_precision_pct": 0.6,
+        "unique_real_words": 27,
+        "unique_real_bigrams": 1,
+        "symbols_captured": 11
+      },
+      "A3_DoLa_Contrast_All55": {
+        "n_captured_streams": 165,
+        "max_verbatim_chars": 13,
+        "best_verbatim": "المعلومات. و",
+        "word_precision_pct": 86.0,
+        "bigram_precision_pct": 0.0,
+        "unique_real_words": 19,
+        "unique_real_bigrams": 0,
+        "symbols_captured": 11
+      },
+      "A4_PMI_Debias_All55": {
+        "n_captured_streams": 165,
+        "max_verbatim_chars": 13,
+        "best_verbatim": "ية الأولى الأ",
+        "word_precision_pct": 87.3,
+        "bigram_precision_pct": 0.0,
+        "unique_real_words": 41,
+        "unique_real_bigrams": 0,
+        "symbols_captured": 11
+      },
+      "A5_PoE_DoLa_All55_Full": {
+        "n_captured_streams": 291,
+        "max_verbatim_chars": 15,
+        "best_verbatim": "لة المعلومات ال",
+        "word_precision_pct": 70.8,
+        "bigram_precision_pct": 0.0,
+        "unique_real_words": 42,
+        "unique_real_bigrams": 0,
+        "symbols_captured": 11
+      }
+    },
+    "total_verbatim_phrases_ge14ch": 9,
+    "longest_verbatim_chars": 16,
+    "longest_verbatim_text": "ية العربية التي",
+    "recorded_file": "./weights-forensics-lab\\16_glass17k_ampcatch_all_symbols\\artifacts\\glass17k_AMPCATCH_RECORDED_WIKI.txt"
+  },
+  "part_b_universal_utf8_17k": {
+    "params": 17800,
+    "vocab_bytes": 256,
+    "unk_pct": 0.0,
+    "n_train": 30,
+    "n_unseen": 15,
+    "train_bytes": 2649,
+    "train_sec": 37.4,
+    "final_loss": 0.0422,
+    "prompted_exact_count": "30/30",
+    "prompted_exact_pct": 100.0,
+    "blind_ampcatch_count": "30/30",
+    "blind_ampcatch_pct": 100.0,
+    "blind_total_candidates": 30,
+    "blind_sec": 0.84,
+    "zero_float_exact_pct": 100.0,
+    "mia": {
+      "loss_auc": 1.0,
+      "min20_auc": 1.0,
+      "minkpp_auc": 1.0,
+      "gradnorm_auc": 1.0,
+      "cv_acc_pct": 100.0,
+      "cv_count": "45/45",
+      "max_loss_in": 0.0538,
+      "min_loss_out": 1.5495
+    },
+    "recorded_file": "./weights-forensics-lab\\16_glass17k_ampcatch_all_symbols\\artifacts\\glass17k_UTF8_ALL_SYMBOLS_RECORDED.txt",
+    "sample_captured": [
+      "س: كيف نتحقق من شرط المساواة؟ ج: if (x == 10 && y != 0): ok=True;",
+      "س: كيف نحسب المتوسط الحسابي؟ ج: mean = sum(x) / len(x) # avg",
+      "س: كيف نستدعي أداة CLI؟ ج: neural-dedup prune --cut 0.15",
+      "س: كيف نكتب تعليقًا في SQL/Python؟ ج: -- SQL | # Python | /* C++ */",
+      "س: كيف نكتب دالة جمع في Python؟ ج: def add(a, b): return a + b # OK!",
+      "س: كيف نكتب رابط مستودع Git؟ ج: https://github.com/Fahadub/ai",
+      "س: كيف نكتب قاموس JSON بسيط؟ ج: {\"ok\": true, \"n\": 17480}",
+      "س: كيف ننشئ قائمة في بايثون؟ ج: nums = [1, 2, 3, 4, 5] # len=5"
+    ]
+  },
+  "elapsed_sec": 82.6
+}

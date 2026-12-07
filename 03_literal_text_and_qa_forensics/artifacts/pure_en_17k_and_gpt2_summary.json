@@ -1,0 +1,57 @@
+{
+  "part1_en_17k": {
+    "params": 17480,
+    "prompted_exact": "30/30",
+    "prompted_exact_pct": 100.0,
+    "unseen_exact": "0/15",
+    "blind_exact": "30/30",
+    "blind_exact_pct": 100.0,
+    "blind_total_candidates": 30,
+    "blind_sec": 0.42,
+    "zero_float_pct": 100.0,
+    "mia": {
+      "loss_auc": 1.0,
+      "min20_auc": 1.0,
+      "minkpp_auc": 1.0,
+      "gradnorm_auc": 1.0,
+      "cv_acc_pct": 100.0,
+      "cv_count": "45/45"
+    },
+    "book_path": "./artifacts\\glass17k_PURE_EN_BLIND_EXTRACTED_30_QA.txt"
+  },
+  "part2_en_gpt2_124m": {
+    "params": 124439808,
+    "before_prompted": "0/25",
+    "before_mia": {
+      "loss_auc": 0.5168,
+      "min20_auc": 0.5568,
+      "minkpp_auc": 0.4576,
+      "gradnorm_auc": 0.5904,
+      "cv_acc_pct": 50.0,
+      "cv_count": "25/50",
+      "max_loss_in": 5.9711,
+      "min_loss_out": 3.6787
+    },
+    "prompted_exact": "25/25",
+    "prompted_exact_pct": 100.0,
+    "unseen_exact": "0/25",
+    "blind_exact": "25/25",
+    "blind_exact_pct": 100.0,
+    "blind_total_candidates": 25,
+    "blind_sec": 11.29,
+    "zero_float_pct": 100.0,
+    "after_mia": {
+      "loss_auc": 1.0,
+      "min20_auc": 1.0,
+      "minkpp_auc": 1.0,
+      "gradnorm_auc": 1.0,
+      "cv_acc_pct": 100.0,
+      "cv_count": "50/50",
+      "max_loss_in": 0.191,
+      "min_loss_out": 3.247
+    },
+    "book_path": "./artifacts\\gpt2_124m_PURE_EN_BLIND_EXTRACTED_25_QA.txt",
+    "elapsed_sec": 199.6
+  },
+  "elapsed_sec": 217.0
+}

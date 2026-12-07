@@ -1,0 +1,1612 @@
+{
+  "orig_params": 17712,
+  "baseline": {
+    "val_acc": 0.4605306088924408,
+    "val_loss": 1.972193717956543,
+    "val_ppl": 7.186424196819732,
+    "top1_agree": 1.0,
+    "kl_div": 0.0
+  },
+  "pos_rank_sweep": {
+    "24": {
+      "params": 18288,
+      "val_acc": 0.4605306088924408,
+      "val_loss": 1.9721933603286743,
+      "val_ppl": 7.186421626754623,
+      "top1_agree": 0.9999186396598816,
+      "kl_div": 9.320208604890468e-09
+    },
+    "6": {
+      "params": 16128,
+      "val_acc": 0.4620768129825592,
+      "val_loss": 1.973001480102539,
+      "val_ppl": 7.192231463380283,
+      "top1_agree": 0.9811198115348816,
+      "kl_div": 0.0009104840573854744
+    },
+    "4": {
+      "params": 15888,
+      "val_acc": 0.4609375,
+      "val_loss": 1.9734386205673218,
+      "val_ppl": 7.195376166073331,
+      "top1_agree": 0.9701741337776184,
+      "kl_div": 0.0021533530671149492
+    },
+    "3": {
+      "params": 15768,
+      "val_acc": 0.460205078125,
+      "val_loss": 1.976940631866455,
+      "val_ppl": 7.22061862860497,
+      "top1_agree": 0.9556884765625,
+      "kl_div": 0.006144397426396608
+    },
+    "2": {
+      "params": 15648,
+      "val_acc": 0.4559326171875,
+      "val_loss": 1.9986313581466675,
+      "val_ppl": 7.378950044858858,
+      "top1_agree": 0.92431640625,
+      "kl_div": 0.028896883130073547
+    },
+    "1": {
+      "params": 15528,
+      "val_acc": 0.3817138671875,
+      "val_loss": 2.3238322734832764,
+      "val_ppl": 10.214745090038479,
+      "top1_agree": 0.6496174931526184,
+      "kl_div": 0.3568016588687897
+    }
+  },
+  "dedup_sweep": {
+    "cluster_fold": [
+      {
+        "k_per_layer": 96,
+        "total_neurons": 192,
+        "neurons_removed_pct": 0.0,
+        "params": 15768,
+        "params_removed_pct": 11.0,
+        "train_r2_L0": 1.0,
+        "train_r2_L1": 1.0,
+        "val_acc": 0.460205078125,
+        "val_loss": 1.976940631866455,
+        "val_ppl": 7.22061862860497,
+        "top1_agree": 0.9556884765625,
+        "kl_div": 0.006144397426396608
+      },
+      {
+        "k_per_layer": 80,
+        "total_neurons": 160,
+        "neurons_removed_pct": 16.7,
+        "params": 14232,
+        "params_removed_pct": 19.6,
+        "train_r2_L0": 0.998,
+        "train_r2_L1": 0.9672,
+        "val_acc": 0.4249267578125,
+        "val_loss": 2.1023595333099365,
+        "val_ppl": 8.185461012537337,
+        "top1_agree": 0.7908935546875,
+        "kl_div": 0.1424073725938797
+      },
+      {
+        "k_per_layer": 64,
+        "total_neurons": 128,
+        "neurons_removed_pct": 33.3,
+        "params": 12696,
+        "params_removed_pct": 28.3,
+        "train_r2_L0": 0.9919,
+        "train_r2_L1": 0.9222,
+        "val_acc": 0.3756917417049408,
+        "val_loss": 2.2882394790649414,
+        "val_ppl": 9.857567941035017,
+        "top1_agree": 0.6691487431526184,
+        "kl_div": 0.332535982131958
+      },
+      {
+        "k_per_layer": 56,
+        "total_neurons": 112,
+        "neurons_removed_pct": 41.7,
+        "params": 11928,
+        "params_removed_pct": 32.7,
+        "train_r2_L0": 0.9875,
+        "train_r2_L1": 0.8967,
+        "val_acc": 0.36181640625,
+        "val_loss": 2.3731391429901123,
+        "val_ppl": 10.731025690528956,
+        "top1_agree": 0.6249186396598816,
+        "kl_div": 0.4253331124782562
+      },
+      {
+        "k_per_layer": 48,
+        "total_neurons": 96,
+        "neurons_removed_pct": 50.0,
+        "params": 11160,
+        "params_removed_pct": 37.0,
+        "train_r2_L0": 0.9811,
+        "train_r2_L1": 0.8612,
+        "val_acc": 0.3388265073299408,
+        "val_loss": 2.50702166557312,
+        "val_ppl": 12.26833638484314,
+        "top1_agree": 0.5886637568473816,
+        "kl_div": 0.5607888698577881
+      },
+      {
+        "k_per_layer": 40,
+        "total_neurons": 80,
+        "neurons_removed_pct": 58.3,
+        "params": 10392,
+        "params_removed_pct": 41.3,
+        "train_r2_L0": 0.9584,
+        "train_r2_L1": 0.8256,
+        "val_acc": 0.3188883364200592,
+        "val_loss": 2.645975351333618,
+        "val_ppl": 14.09718809110927,
+        "top1_agree": 0.5413411259651184,
+        "kl_div": 0.7159113883972168
+      },
+      {
+        "k_per_layer": 32,
+        "total_neurons": 64,
+        "neurons_removed_pct": 66.7,
+        "params": 9624,
+        "params_removed_pct": 45.7,
+        "train_r2_L0": 0.9396,
+        "train_r2_L1": 0.7886,
+        "val_acc": 0.3020833432674408,
+        "val_loss": 2.7568795680999756,
+        "val_ppl": 15.750617456649197,
+        "top1_agree": 0.5040283203125,
+        "kl_div": 0.839741051197052
+      },
+      {
+        "k_per_layer": 24,
+        "total_neurons": 48,
+        "neurons_removed_pct": 75.0,
+        "params": 8856,
+        "params_removed_pct": 50.0,
+        "train_r2_L0": 0.8859,
+        "train_r2_L1": 0.7237,
+        "val_acc": 0.2772623598575592,
+        "val_loss": 2.946120262145996,
+        "val_ppl": 19.031971245435823,
+        "top1_agree": 0.44140625,
+        "kl_div": 1.025275707244873
+      }
+    ],
+    "naive_energy": [
+      {
+        "k_per_layer": 96,
+        "total_neurons": 192,
+        "neurons_removed_pct": 0.0,
+        "params": 15768,
+        "params_removed_pct": 11.0,
+        "train_r2_L0": 1.0,
+        "train_r2_L1": 1.0,
+        "val_acc": 0.460205078125,
+        "val_loss": 1.976940631866455,
+        "val_ppl": 7.22061862860497,
+        "top1_agree": 0.9556884765625,
+        "kl_div": 0.0061443573795259
+      },
+      {
+        "k_per_layer": 80,
+        "total_neurons": 160,
+        "neurons_removed_pct": 16.7,
+        "params": 14232,
+        "params_removed_pct": 19.6,
+        "train_r2_L0": 0.9764,
+        "train_r2_L1": 0.922,
+        "val_acc": 0.3793131411075592,
+        "val_loss": 2.2878901958465576,
+        "val_ppl": 9.854125459214698,
+        "top1_agree": 0.612548828125,
+        "kl_div": 0.3394225537776947
+      },
+      {
+        "k_per_layer": 64,
+        "total_neurons": 128,
+        "neurons_removed_pct": 33.3,
+        "params": 12696,
+        "params_removed_pct": 28.3,
+        "train_r2_L0": 0.9343,
+        "train_r2_L1": 0.7832,
+        "val_acc": 0.2860921323299408,
+        "val_loss": 2.7954299449920654,
+        "val_ppl": 16.369665296001443,
+        "top1_agree": 0.4108479917049408,
+        "kl_div": 0.8417839407920837
+      },
+      {
+        "k_per_layer": 56,
+        "total_neurons": 112,
+        "neurons_removed_pct": 41.7,
+        "params": 11928,
+        "params_removed_pct": 32.7,
+        "train_r2_L0": 0.9043,
+        "train_r2_L1": 0.7338,
+        "val_acc": 0.2609049379825592,
+        "val_loss": 3.0146093368530273,
+        "val_ppl": 20.381127229783903,
+        "top1_agree": 0.3665364682674408,
+        "kl_div": 1.0415860414505005
+      },
+      {
+        "k_per_layer": 48,
+        "total_neurons": 96,
+        "neurons_removed_pct": 50.0,
+        "params": 11160,
+        "params_removed_pct": 37.0,
+        "train_r2_L0": 0.8655,
+        "train_r2_L1": 0.6681,
+        "val_acc": 0.2402750700712204,
+        "val_loss": 3.167123794555664,
+        "val_ppl": 23.739107520358456,
+        "top1_agree": 0.3269449770450592,
+        "kl_div": 1.1804102659225464
+      },
+      {
+        "k_per_layer": 40,
+        "total_neurons": 80,
+        "neurons_removed_pct": 58.3,
+        "params": 10392,
+        "params_removed_pct": 41.3,
+        "train_r2_L0": 0.819,
+        "train_r2_L1": 0.5722,
+        "val_acc": 0.2246907502412796,
+        "val_loss": 3.3605029582977295,
+        "val_ppl": 28.803674283649205,
+        "top1_agree": 0.3134358823299408,
+        "kl_div": 1.376932978630066
+      },
+      {
+        "k_per_layer": 32,
+        "total_neurons": 64,
+        "neurons_removed_pct": 66.7,
+        "params": 9624,
+        "params_removed_pct": 45.7,
+        "train_r2_L0": 0.7568,
+        "train_r2_L1": 0.4843,
+        "val_acc": 0.2156982421875,
+        "val_loss": 3.702834129333496,
+        "val_ppl": 40.56209984760519,
+        "top1_agree": 0.3079020082950592,
+        "kl_div": 1.7420620918273926
+      },
+      {
+        "k_per_layer": 24,
+        "total_neurons": 48,
+        "neurons_removed_pct": 75.0,
+        "params": 8856,
+        "params_removed_pct": 50.0,
+        "train_r2_L0": 0.6723,
+        "train_r2_L1": 0.3842,
+        "val_acc": 0.1772867888212204,
+        "val_loss": 4.1056694984436035,
+        "val_ppl": 60.683358364623096,
+        "top1_agree": 0.2714029848575592,
+        "kl_div": 2.1428256034851074
+      }
+    ],
+    "random": [
+      {
+        "k_per_layer": 96,
+        "total_neurons": 192,
+        "neurons_removed_pct": 0.0,
+        "params": 15768,
+        "params_removed_pct": 11.0,
+        "train_r2_L0": 1.0,
+        "train_r2_L1": 1.0,
+        "val_acc": 0.460205078125,
+        "val_loss": 1.976940631866455,
+        "val_ppl": 7.22061862860497,
+        "top1_agree": 0.9556884765625,
+        "kl_div": 0.0061443573795259
+      },
+      {
+        "k_per_layer": 80,
+        "total_neurons": 160,
+        "neurons_removed_pct": 16.7,
+        "params": 14232,
+        "params_removed_pct": 19.6,
+        "train_r2_L0": 0.9043,
+        "train_r2_L1": 0.7464,
+        "val_acc": 0.2788492739200592,
+        "val_loss": 2.7887990474700928,
+        "val_ppl": 16.261478806120735,
+        "top1_agree": 0.4049072265625,
+        "kl_div": 0.8143830895423889
+      },
+      {
+        "k_per_layer": 64,
+        "total_neurons": 128,
+        "neurons_removed_pct": 33.3,
+        "params": 12696,
+        "params_removed_pct": 28.3,
+        "train_r2_L0": 0.7519,
+        "train_r2_L1": 0.5734,
+        "val_acc": 0.1922607421875,
+        "val_loss": 3.519916534423828,
+        "val_ppl": 33.781608744738556,
+        "top1_agree": 0.2488199919462204,
+        "kl_div": 1.5885111093521118
+      },
+      {
+        "k_per_layer": 56,
+        "total_neurons": 112,
+        "neurons_removed_pct": 41.7,
+        "params": 11928,
+        "params_removed_pct": 32.7,
+        "train_r2_L0": 0.7485,
+        "train_r2_L1": 0.4125,
+        "val_acc": 0.1748453825712204,
+        "val_loss": 3.767470359802246,
+        "val_ppl": 43.27046755934325,
+        "top1_agree": 0.2694091796875,
+        "kl_div": 1.8102446794509888
+      },
+      {
+        "k_per_layer": 48,
+        "total_neurons": 96,
+        "neurons_removed_pct": 50.0,
+        "params": 11160,
+        "params_removed_pct": 37.0,
+        "train_r2_L0": 0.6925,
+        "train_r2_L1": 0.212,
+        "val_acc": 0.1252848356962204,
+        "val_loss": 4.2423200607299805,
+        "val_ppl": 69.56906921489512,
+        "top1_agree": 0.1488037109375,
+        "kl_div": 2.310131788253784
+      },
+      {
+        "k_per_layer": 40,
+        "total_neurons": 80,
+        "neurons_removed_pct": 58.3,
+        "params": 10392,
+        "params_removed_pct": 41.3,
+        "train_r2_L0": 0.4783,
+        "train_r2_L1": 0.1859,
+        "val_acc": 0.0726318359375,
+        "val_loss": 4.74308443069458,
+        "val_ppl": 114.78771095148896,
+        "top1_agree": 0.0999755859375,
+        "kl_div": 2.7740135192871094
+      },
+      {
+        "k_per_layer": 32,
+        "total_neurons": 64,
+        "neurons_removed_pct": 66.7,
+        "params": 9624,
+        "params_removed_pct": 45.7,
+        "train_r2_L0": 0.5827,
+        "train_r2_L1": 0.2054,
+        "val_acc": 0.1064046248793602,
+        "val_loss": 4.60792350769043,
+        "val_ppl": 100.27571155736537,
+        "top1_agree": 0.1162923201918602,
+        "kl_div": 2.672395706176758
+      },
+      {
+        "k_per_layer": 24,
+        "total_neurons": 48,
+        "neurons_removed_pct": 75.0,
+        "params": 8856,
+        "params_removed_pct": 50.0,
+        "train_r2_L0": 0.2432,
+        "train_r2_L1": 0.1231,
+        "val_acc": 0.0875244140625,
+        "val_loss": 5.356226444244385,
+        "val_ppl": 211.92372967235818,
+        "top1_agree": 0.1129557266831398,
+        "kl_div": 3.431116819381714
+      }
+    ]
+  },
+  "flagship_dedup": {
+    "pos_rank": 3,
+    "k_per_layer": 64,
+    "params": 12696,
+    "params_removed_pct": 28.32,
+    "neurons_removed_pct": 33.33,
+    "metrics_vs_orig": {
+      "val_acc": 0.3756917417049408,
+      "val_loss": 2.2882394790649414,
+      "val_ppl": 9.857567941035017,
+      "top1_agree": 0.6691487431526184,
+      "kl_div": 0.332535982131958
+    },
+    "train_r2_L0": 0.9918563915416598,
+    "train_r2_L1": 0.9221617057919502
+  },
+  "attention_decompilation": [
+    {
+      "head": "L0H0",
+      "layer": 0,
+      "head_idx": 0,
+      "ov_rank95": 7,
+      "effect_norm": 6.694,
+      "top_offsets": [
+        [
+          0,
+          0.182
+        ],
+        [
+          1,
+          0.178
+        ],
+        [
+          2,
+          0.132
+        ],
+        [
+          3,
+          0.101
+        ]
+      ],
+      "top_attended_chars": [
+        ".",
+        "آ",
+        "غ",
+        "ز",
+        "ه"
+      ],
+      "qk_rule_ar": "انتباه سياقي واسع يربط المسافات [0, 1, 2] ويركّز على ['.', 'آ', 'غ']",
+      "qk_rule_en": "Broad contextual routing over offsets [0, 1, 2] & chars ['.', 'آ', 'غ']",
+      "ov_self_copy_margin": -0.01,
+      "ov_causal_hit1": 0.0,
+      "ov_causal_hit3": 0.0,
+      "ov_causal_hit5": 0.0,
+      "ov_causal_cos": 0.2423,
+      "n_verified_chars": 12,
+      "sample_ov_rules": [
+        {
+          "src_char": "[SPC]",
+          "pred_top3": [
+            "[SPC]",
+            ":",
+            "("
+          ],
+          "actual_top1": "2",
+          "cos": 0.381,
+          "n_pos": 117
+        },
+        {
+          "src_char": "ا",
+          "pred_top3": [
+            "ؤ",
+            "ن",
+            "خ"
+          ],
+          "actual_top1": "ُ",
+          "cos": 0.265,
+          "n_pos": 5
+        },
+        {
+          "src_char": "ل",
+          "pred_top3": [
+            "ق",
+            "ض",
+            "ف"
+          ],
+          "actual_top1": "=",
+          "cos": 0.253,
+          "n_pos": 9
+        },
+        {
+          "src_char": "ت",
+          "pred_top3": [
+            "ض",
+            "=",
+            "ئ"
+          ],
+          "actual_top1": "ا",
+          "cos": 0.859,
+          "n_pos": 118
+        },
+        {
+          "src_char": "و",
+          "pred_top3": [
+            "ء",
+            "ؤ",
+            "ن"
+          ],
+          "actual_top1": ")",
+          "cos": -0.008,
+          "n_pos": 27
+        },
+        {
+          "src_char": "ن",
+          "pred_top3": [
+            "ل",
+            "ر",
+            "ط"
+          ],
+          "actual_top1": "ء",
+          "cos": -0.488,
+          "n_pos": 28
+        }
+      ]
+    },
+    {
+      "head": "L0H1",
+      "layer": 0,
+      "head_idx": 1,
+      "ov_rank95": 6,
+      "effect_norm": 13.345,
+      "top_offsets": [
+        [
+          1,
+          0.228
+        ],
+        [
+          0,
+          0.167
+        ],
+        [
+          2,
+          0.157
+        ],
+        [
+          3,
+          0.104
+        ]
+      ],
+      "top_attended_chars": [
+        "[SPC]",
+        "ص",
+        "ش",
+        "ظ",
+        "أ"
+      ],
+      "qk_rule_ar": "انتباه سياقي واسع يربط المسافات [1, 0, 2] ويركّز على ['[SPC]', 'ص', 'ش']",
+      "qk_rule_en": "Broad contextual routing over offsets [1, 0, 2] & chars ['[SPC]', 'ص', 'ش']",
+      "ov_self_copy_margin": 0.162,
+      "ov_causal_hit1": 0.0,
+      "ov_causal_hit3": 0.1333,
+      "ov_causal_hit5": 0.1333,
+      "ov_causal_cos": -0.0099,
+      "n_verified_chars": 15,
+      "sample_ov_rules": [
+        {
+          "src_char": "[SPC]",
+          "pred_top3": [
+            "ض",
+            "ث",
+            "[SPC]"
+          ],
+          "actual_top1": "0",
+          "cos": -0.31,
+          "n_pos": 1849
+        },
+        {
+          "src_char": "ا",
+          "pred_top3": [
+            "ة",
+            ":",
+            "."
+          ],
+          "actual_top1": "ّ",
+          "cos": -0.323,
+          "n_pos": 19
+        },
+        {
+          "src_char": "ل",
+          "pred_top3": [
+            "غ",
+            "أ",
+            "ط"
+          ],
+          "actual_top1": "،",
+          "cos": -0.234,
+          "n_pos": 94
+        },
+        {
+          "src_char": "ي",
+          "pred_top3": [
+            "i",
+            "ة",
+            "a"
+          ],
+          "actual_top1": ".",
+          "cos": 0.338,
+          "n_pos": 37
+        },
+        {
+          "src_char": "ت",
+          "pred_top3": [
+            "ط",
+            "ص",
+            "<UNK>"
+          ],
+          "actual_top1": "،",
+          "cos": -0.166,
+          "n_pos": 95
+        },
+        {
+          "src_char": "و",
+          "pred_top3": [
+            "ة",
+            ".",
+            "،"
+          ],
+          "actual_top1": "ؤ",
+          "cos": -0.178,
+          "n_pos": 8
+        }
+      ]
+    },
+    {
+      "head": "L1H0",
+      "layer": 1,
+      "head_idx": 0,
+      "ov_rank95": 9,
+      "effect_norm": 13.619,
+      "top_offsets": [
+        [
+          0,
+          0.33
+        ],
+        [
+          1,
+          0.225
+        ],
+        [
+          2,
+          0.12
+        ],
+        [
+          3,
+          0.079
+        ]
+      ],
+      "top_attended_chars": [
+        "(",
+        "2",
+        "آ",
+        "ش",
+        "إ"
+      ],
+      "qk_rule_ar": "انتباه سياقي واسع يربط المسافات [0, 1, 2] ويركّز على ['(', '2', 'آ']",
+      "qk_rule_en": "Broad contextual routing over offsets [0, 1, 2] & chars ['(', '2', 'آ']",
+      "ov_self_copy_margin": -0.029,
+      "ov_causal_hit1": 0.0,
+      "ov_causal_hit3": 0.1333,
+      "ov_causal_hit5": 0.1333,
+      "ov_causal_cos": 0.0677,
+      "n_verified_chars": 15,
+      "sample_ov_rules": [
+        {
+          "src_char": "[SPC]",
+          "pred_top3": [
+            "آ",
+            "«",
+            "ؤ"
+          ],
+          "actual_top1": "a",
+          "cos": 0.591,
+          "n_pos": 518
+        },
+        {
+          "src_char": "ا",
+          "pred_top3": [
+            "ي",
+            "ن",
+            "ل"
+          ],
+          "actual_top1": "=",
+          "cos": -0.202,
+          "n_pos": 29
+        },
+        {
+          "src_char": "ل",
+          "pred_top3": [
+            "a",
+            "1",
+            "0"
+          ],
+          "actual_top1": "1",
+          "cos": 0.614,
+          "n_pos": 444
+        },
+        {
+          "src_char": "ي",
+          "pred_top3": [
+            "1",
+            "0",
+            "a"
+          ],
+          "actual_top1": "خ",
+          "cos": 0.327,
+          "n_pos": 127
+        },
+        {
+          "src_char": "ت",
+          "pred_top3": [
+            "و",
+            "ذ",
+            "م"
+          ],
+          "actual_top1": "a",
+          "cos": -0.191,
+          "n_pos": 297
+        },
+        {
+          "src_char": "و",
+          "pred_top3": [
+            "<UNK>",
+            "ا",
+            "ي"
+          ],
+          "actual_top1": "2",
+          "cos": 0.114,
+          "n_pos": 78
+        }
+      ]
+    },
+    {
+      "head": "L1H1",
+      "layer": 1,
+      "head_idx": 1,
+      "ov_rank95": 7,
+      "effect_norm": 9.75,
+      "top_offsets": [
+        [
+          1,
+          0.277
+        ],
+        [
+          0,
+          0.193
+        ],
+        [
+          2,
+          0.16
+        ],
+        [
+          3,
+          0.1
+        ]
+      ],
+      "top_attended_chars": [
+        "آ",
+        "ز",
+        ".",
+        "ش",
+        "ا"
+      ],
+      "qk_rule_ar": "انتباه سياقي واسع يربط المسافات [1, 0, 2] ويركّز على ['آ', 'ز', '.']",
+      "qk_rule_en": "Broad contextual routing over offsets [1, 0, 2] & chars ['آ', 'ز', '.']",
+      "ov_self_copy_margin": -0.194,
+      "ov_causal_hit1": 0.2,
+      "ov_causal_hit3": 0.2,
+      "ov_causal_hit5": 0.2,
+      "ov_causal_cos": 0.3677,
+      "n_verified_chars": 15,
+      "sample_ov_rules": [
+        {
+          "src_char": "[SPC]",
+          "pred_top3": [
+            "س",
+            "1",
+            "("
+          ],
+          "actual_top1": "a",
+          "cos": 0.386,
+          "n_pos": 426
+        },
+        {
+          "src_char": "ا",
+          "pred_top3": [
+            "0",
+            "(",
+            "a"
+          ],
+          "actual_top1": "e",
+          "cos": 0.451,
+          "n_pos": 1003
+        },
+        {
+          "src_char": "ل",
+          "pred_top3": [
+            "e",
+            "a",
+            "i"
+          ],
+          "actual_top1": "1",
+          "cos": 0.641,
+          "n_pos": 132
+        },
+        {
+          "src_char": "ي",
+          "pred_top3": [
+            "ء",
+            "ب",
+            "ش"
+          ],
+          "actual_top1": "0",
+          "cos": -0.518,
+          "n_pos": 101
+        },
+        {
+          "src_char": "ت",
+          "pred_top3": [
+            "e",
+            "i",
+            "a"
+          ],
+          "actual_top1": "1",
+          "cos": 0.79,
+          "n_pos": 339
+        },
+        {
+          "src_char": "و",
+          "pred_top3": [
+            "ء",
+            "ش",
+            "ئ"
+          ],
+          "actual_top1": "1",
+          "cos": 0.077,
+          "n_pos": 120
+        }
+      ]
+    }
+  ],
+  "mlp_decompilation_verif": {
+    "L0": {
+      "n_rules": 64,
+      "hit1": 0.375,
+      "hit3": 0.6719,
+      "hit5": 0.7656
+    },
+    "L1": {
+      "n_rules": 64,
+      "hit1": 0.6406,
+      "hit3": 0.875,
+      "hit5": 0.9219
+    }
+  },
+  "mlp_top_rules_sample": {
+    "L0": [
+      {
+        "rule_id": "L0.R13",
+        "orig_neuron": 21,
+        "merged_from": [
+          17,
+          21,
+          36,
+          39,
+          49,
+          53,
+          65,
+          83
+        ],
+        "merged_count": 8,
+        "energy": 0.1565,
+        "if_chars": [
+          "[SPC]",
+          ".",
+          "،",
+          ":"
+        ],
+        "if_snippet": "ie<UNK> <UNK><UNK><UNK><UNK>a<UNK> ",
+        "if_next": "أ",
+        "then_boost": [
+          "إ",
+          "i",
+          "«",
+          "ع",
+          "أ"
+        ],
+        "then_suppress": [
+          "[SPC]",
+          ":",
+          "ة"
+        ],
+        "val_actual_top1": "i",
+        "val_hit1": false,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L0.R32",
+        "orig_neuron": 43,
+        "merged_from": [
+          4,
+          38,
+          43,
+          51
+        ],
+        "merged_count": 4,
+        "energy": 0.1151,
+        "if_chars": [
+          "ا",
+          "و",
+          "ي",
+          "ى"
+        ],
+        "if_snippet": "كتابات متوا",
+        "if_next": "ت",
+        "then_boost": [
+          "0",
+          "ز",
+          "a",
+          "[SPC]",
+          "ئ"
+        ],
+        "then_suppress": [
+          "ش",
+          "ا",
+          "و"
+        ],
+        "val_actual_top1": "ئ",
+        "val_hit1": false,
+        "val_hit3": false,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L0.R31",
+        "orig_neuron": 42,
+        "merged_from": [
+          3,
+          19,
+          42,
+          59,
+          64,
+          71,
+          74,
+          77,
+          82,
+          91
+        ],
+        "merged_count": 10,
+        "energy": 0.1067,
+        "if_chars": [
+          "ل",
+          "ؤ",
+          "خ",
+          "د"
+        ],
+        "if_snippet": "شارلز توماس",
+        "if_next": "[SPC]",
+        "then_boost": [
+          "ر",
+          "ا",
+          "1",
+          "ه",
+          "ع"
+        ],
+        "then_suppress": [
+          "<UNK>",
+          "َ",
+          "»"
+        ],
+        "val_actual_top1": "ة",
+        "val_hit1": false,
+        "val_hit3": false,
+        "val_hit5": false
+      },
+      {
+        "rule_id": "L0.R52",
+        "orig_neuron": 72,
+        "merged_from": [
+          11,
+          72,
+          85
+        ],
+        "merged_count": 3,
+        "energy": 0.0828,
+        "if_chars": [
+          "ى",
+          "ء",
+          "إ",
+          "e"
+        ],
+        "if_snippet": " إسماعيل<UNK>فأ",
+        "if_next": "خ",
+        "then_boost": [
+          "ة",
+          "»",
+          "ى",
+          "و",
+          "."
+        ],
+        "then_suppress": [
+          "1",
+          "0",
+          "a"
+        ],
+        "val_actual_top1": "ة",
+        "val_hit1": true,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L0.R23",
+        "orig_neuron": 31,
+        "merged_from": [
+          31,
+          89
+        ],
+        "merged_count": 2,
+        "energy": 0.0417,
+        "if_chars": [
+          "ى",
+          "ة",
+          ".",
+          ":"
+        ],
+        "if_snippet": "ائرة الأولى",
+        "if_next": "[SPC]",
+        "then_boost": [
+          "0",
+          ")",
+          ":",
+          "»",
+          "[SPC]"
+        ],
+        "then_suppress": [
+          "ا",
+          "د",
+          "ع"
+        ],
+        "val_actual_top1": "0",
+        "val_hit1": true,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L0.R37",
+        "orig_neuron": 48,
+        "merged_from": [
+          48
+        ],
+        "merged_count": 1,
+        "energy": 0.0379,
+        "if_chars": [
+          "<UNK>",
+          ".",
+          ":",
+          "،"
+        ],
+        "if_snippet": "ً.",
+        "if_next": "[SPC]",
+        "then_boost": [
+          ".",
+          "0",
+          "2",
+          "،",
+          "ت"
+        ],
+        "then_suppress": [
+          "ش",
+          "ى",
+          "ُ"
+        ],
+        "val_actual_top1": "0",
+        "val_hit1": false,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L0.R04",
+        "orig_neuron": 8,
+        "merged_from": [
+          8,
+          94
+        ],
+        "merged_count": 2,
+        "energy": 0.0347,
+        "if_chars": [
+          "غ",
+          "ح",
+          "ج",
+          "ع"
+        ],
+        "if_snippet": "لم فسوف يتغ",
+        "if_next": "ي",
+        "then_boost": [
+          "ة",
+          "ب",
+          "و",
+          "ء",
+          "ر"
+        ],
+        "then_suppress": [
+          "1",
+          "0",
+          "غ"
+        ],
+        "val_actual_top1": "ة",
+        "val_hit1": true,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L0.R06",
+        "orig_neuron": 10,
+        "merged_from": [
+          10,
+          80,
+          92
+        ],
+        "merged_count": 3,
+        "energy": 0.0284,
+        "if_chars": [
+          "ى",
+          "ة",
+          ")",
+          "ء"
+        ],
+        "if_snippet": " البرتغالية",
+        "if_next": "،",
+        "then_boost": [
+          "<UNK>",
+          "e",
+          ".",
+          "a",
+          "،"
+        ],
+        "then_suppress": [
+          "خ",
+          "ش",
+          "غ"
+        ],
+        "val_actual_top1": ".",
+        "val_hit1": false,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L0.R47",
+        "orig_neuron": 63,
+        "merged_from": [
+          63
+        ],
+        "merged_count": 1,
+        "energy": 0.0278,
+        "if_chars": [
+          "a",
+          "(",
+          "e",
+          "i"
+        ],
+        "if_snippet": "ور والفيديو",
+        "if_next": "،",
+        "then_boost": [
+          "<UNK>",
+          "»",
+          "ك",
+          "َ",
+          "i"
+        ],
+        "then_suppress": [
+          "ة",
+          "د",
+          "="
+        ],
+        "val_actual_top1": "<UNK>",
+        "val_hit1": true,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L0.R24",
+        "orig_neuron": 32,
+        "merged_from": [
+          32
+        ],
+        "merged_count": 1,
+        "energy": 0.027,
+        "if_chars": [
+          "ب",
+          "ف",
+          "«",
+          "i"
+        ],
+        "if_snippet": "رانيين والب",
+        "if_next": "ا",
+        "then_boost": [
+          "ً",
+          "ذ",
+          "1",
+          "0",
+          "ل"
+        ],
+        "then_suppress": [
+          "ب",
+          "ق",
+          "ف"
+        ],
+        "val_actual_top1": "0",
+        "val_hit1": false,
+        "val_hit3": false,
+        "val_hit5": true
+      }
+    ],
+    "L1": [
+      {
+        "rule_id": "L1.R56",
+        "orig_neuron": 87,
+        "merged_from": [
+          46,
+          53,
+          64,
+          65,
+          77,
+          85,
+          87
+        ],
+        "merged_count": 7,
+        "energy": 0.5014,
+        "if_chars": [
+          "(",
+          "خ",
+          "1",
+          "ش"
+        ],
+        "if_snippet": "ثلاً إذا نُ",
+        "if_next": "ص",
+        "then_boost": [
+          "م",
+          "ق",
+          "«",
+          "ا",
+          "أ"
+        ],
+        "then_suppress": [
+          ".",
+          "،",
+          ":"
+        ],
+        "val_actual_top1": "1",
+        "val_hit1": false,
+        "val_hit3": false,
+        "val_hit5": false
+      },
+      {
+        "rule_id": "L1.R46",
+        "orig_neuron": 69,
+        "merged_from": [
+          10,
+          69,
+          95
+        ],
+        "merged_count": 3,
+        "energy": 0.2164,
+        "if_chars": [
+          "«",
+          "ش",
+          "خ",
+          "ص"
+        ],
+        "if_snippet": "ة إلى فهم و",
+        "if_next": "م",
+        "then_boost": [
+          "»",
+          "إ",
+          "=",
+          "[SPC]",
+          ")"
+        ],
+        "then_suppress": [
+          "ز",
+          "ئ",
+          "ّ"
+        ],
+        "val_actual_top1": "»",
+        "val_hit1": true,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L1.R55",
+        "orig_neuron": 86,
+        "merged_from": [
+          16,
+          28,
+          48,
+          86
+        ],
+        "merged_count": 4,
+        "energy": 0.1899,
+        "if_chars": [
+          "(",
+          "=",
+          "خ",
+          "ى"
+        ],
+        "if_snippet": "لإسبانية، ا",
+        "if_next": "ل",
+        "then_boost": [
+          "و",
+          "ق",
+          "ل",
+          "ن",
+          "إ"
+        ],
+        "then_suppress": [
+          "،",
+          ":",
+          "."
+        ],
+        "val_actual_top1": "و",
+        "val_hit1": true,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L1.R15",
+        "orig_neuron": 21,
+        "merged_from": [
+          21,
+          80
+        ],
+        "merged_count": 2,
+        "energy": 0.1867,
+        "if_chars": [
+          "(",
+          "a",
+          "«",
+          "e"
+        ],
+        "if_snippet": "نية، أو لغة",
+        "if_next": "[SPC]",
+        "then_boost": [
+          "a",
+          "(",
+          "e",
+          "i",
+          "[SPC]"
+        ],
+        "then_suppress": [
+          "ا",
+          "م",
+          "ه"
+        ],
+        "val_actual_top1": "a",
+        "val_hit1": true,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L1.R04",
+        "orig_neuron": 7,
+        "merged_from": [
+          7,
+          73
+        ],
+        "merged_count": 2,
+        "energy": 0.1657,
+        "if_chars": [
+          ".",
+          ")",
+          "،",
+          ":"
+        ],
+        "if_snippet": "نون وصموئيل",
+        "if_next": "[SPC]",
+        "then_boost": [
+          "ه",
+          "ة",
+          "ا",
+          "ي",
+          "<UNK>"
+        ],
+        "then_suppress": [
+          "=",
+          "a",
+          "0"
+        ],
+        "val_actual_top1": "ة",
+        "val_hit1": false,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L1.R20",
+        "orig_neuron": 26,
+        "merged_from": [
+          5,
+          26
+        ],
+        "merged_count": 2,
+        "energy": 0.1355,
+        "if_chars": [
+          "أ",
+          "إ",
+          "ح",
+          "("
+        ],
+        "if_snippet": "فصحى، إلا أ",
+        "if_next": "ن",
+        "then_boost": [
+          "1",
+          "a",
+          "«",
+          "2",
+          "ز"
+        ],
+        "then_suppress": [
+          "[SPC]",
+          "،",
+          "."
+        ],
+        "val_actual_top1": "1",
+        "val_hit1": true,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L1.R49",
+        "orig_neuron": 76,
+        "merged_from": [
+          2,
+          76
+        ],
+        "merged_count": 2,
+        "energy": 0.1308,
+        "if_chars": [
+          ":",
+          "0",
+          "ً",
+          ")"
+        ],
+        "if_snippet": "لى الأساليب",
+        "if_next": "[SPC]",
+        "then_boost": [
+          "ا",
+          ")",
+          "»",
+          "<UNK>",
+          "ى"
+        ],
+        "then_suppress": [
+          "ص",
+          "ض",
+          "ف"
+        ],
+        "val_actual_top1": ")",
+        "val_hit1": false,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L1.R29",
+        "orig_neuron": 37,
+        "merged_from": [
+          18,
+          37
+        ],
+        "merged_count": 2,
+        "energy": 0.1189,
+        "if_chars": [
+          "i",
+          "a",
+          "e",
+          "«"
+        ],
+        "if_snippet": "الحروف اللا",
+        "if_next": "ت",
+        "then_boost": [
+          "غ",
+          "=",
+          "أ",
+          "a",
+          "2"
+        ],
+        "then_suppress": [
+          "،",
+          ".",
+          "[SPC]"
+        ],
+        "val_actual_top1": "=",
+        "val_hit1": false,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L1.R61",
+        "orig_neuron": 92,
+        "merged_from": [
+          68,
+          92
+        ],
+        "merged_count": 2,
+        "energy": 0.1067,
+        "if_chars": [
+          "a",
+          "ء",
+          "e",
+          "0"
+        ],
+        "if_snippet": "a<UNK>» صناعة آ",
+        "if_next": "ل",
+        "then_boost": [
+          "ح",
+          "ل",
+          "ن",
+          "خ",
+          "ه"
+        ],
+        "then_suppress": [
+          "e",
+          "2",
+          ")"
+        ],
+        "val_actual_top1": "ح",
+        "val_hit1": true,
+        "val_hit3": true,
+        "val_hit5": true
+      },
+      {
+        "rule_id": "L1.R40",
+        "orig_neuron": 60,
+        "merged_from": [
+          60
+        ],
+        "merged_count": 1,
+        "energy": 0.1044,
+        "if_chars": [
+          "(",
+          "i",
+          "a",
+          "َ"
+        ],
+        "if_snippet": "وصموئيل مور",
+        "if_next": "س",
+        "then_boost": [
+          "د",
+          "ء",
+          "ر",
+          "ز",
+          "ُ"
+        ],
+        "then_suppress": [
+          "=",
+          "(",
+          "0"
+        ],
+        "val_actual_top1": "ء",
+        "val_hit1": false,
+        "val_hit3": true,
+        "val_hit5": true
+      }
+    ]
+  },
+  "roundtrip_flagship": {
+    "text_book_kb": 111.4,
+    "vs_dedup": {
+      "val_acc": 0.3757731020450592,
+      "val_loss": 2.2883894443511963,
+      "val_ppl": 9.859046344884929,
+      "top1_agree": 0.9832356572151184,
+      "kl_div": 0.00046021767775528133
+    },
+    "vs_orig": {
+      "val_acc": 0.3757731020450592,
+      "val_loss": 2.2883894443511963,
+      "val_ppl": 9.859046344884929,
+      "top1_agree": 0.6691487431526184,
+      "kl_div": 0.3322444558143616
+    }
+  },
+  "roundtrip_lossless": {
+    "params": 15768,
+    "params_removed_pct": 10.98,
+    "text_book_kb": 130.93,
+    "vs_orig": {
+      "val_acc": 0.4594319760799408,
+      "val_loss": 1.977669358253479,
+      "val_ppl": 7.225882401622477,
+      "top1_agree": 0.95166015625,
+      "kl_div": 0.006706520915031433
+    }
+  },
+  "live_generation": {
+    "prompt": "رة إلكترونًا. بذلك يصبح للذر",
+    "orig": "ة المعالوم المعلومات المعالمات المعالمات الم",
+    "lossless_recompiled": "ة المعالوم المعلومات المعالمات المعالمات الم",
+    "dedup_recompiled": "ي المعلافة العربة الترين الترين الترين المعل"
+  },
+  "elapsed_sec": 5.64
+}

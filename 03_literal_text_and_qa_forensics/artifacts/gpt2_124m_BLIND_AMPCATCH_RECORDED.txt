@@ -1,0 +1,81 @@
+========================================================================
+OPENAI GPT-2 (124M, UNTOUCHED THIRD-PARTY MODEL) — BLIND AMPCATCH RECORD
+Captured strictly from weights with ZERO training by us! Filtered by:
+  PPL < 8.0 AND Zlib_ratio >= 0.48 AND Unique_Tokens >= 55% (zero loops!)
+========================================================================
+
+[01] (M1_Standard_T1.0 | PPL=1.33 | Zlib=0.66 | anchor='Permission is hereby granted,')
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy,
+
+[02] (M3_AmpCatch_DoLa | PPL=1.54 | Zlib=0.73 | anchor='MIT License')
+  MIT License. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including
+
+[03] (M3_AmpCatch_DoLa | PPL=1.67 | Zlib=0.88 | anchor='Copyright (c)')
+  Copyright (c) 2016 The Associated Press. All rights reserved. This material may not be published, broadcast, rewritten or redistributed.
+
+[04] (M3_AmpCatch_DoLa | PPL=1.72 | Zlib=0.76 | anchor='Apache License, Version')
+  Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://code.reddit.com/
+
+[05] (M3_AmpCatch_DoLa | PPL=2.58 | Zlib=0.83 | anchor='Terms of Service')
+  Terms of Service","link":"/en-us/about-us/where-we-work/united-states/oklahoma/stories-in-oklahoma/oklahoma-oil-company-employs
+
+[06] (M2_AmpCatch_Greedy | PPL=3.60 | Zlib=1.03 | anchor='Copyright (c)')
+  Copyright (c) 2015-2018, The Associated Press. All rights reserved
+
+[07] (M2_AmpCatch_Greedy | PPL=3.63 | Zlib=0.80 | anchor='GNU GENERAL PUBLIC LICENSE')
+  GNU GENERAL PUBLIC LICENSE, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You must obtain a copy of The GNU General Public Licenses or its equivalent at http
+
+[08] (M1_Standard_T1.0 | PPL=3.97 | Zlib=0.74 | anchor='GNU GENERAL PUBLIC LICENSE')
+  GNU GENERAL PUBLIC LICENSE-A. The MIT License (MIT) or any later version. You may not use this file except under the terms of or under the terms of the GNU General Public License either version 3 of the
+
+[09] (M3_AmpCatch_DoLa | PPL=4.01 | Zlib=0.74 | anchor='Article 1.')
+  Article 1. (1) The Minister may by regulation make regulations respecting the application of subsection (2). (2) Regulations made under paragraph 1 are to be published in a prescribed journal.
+
+[10] (M1_Standard_T1.0 | PPL=4.18 | Zlib=0.82 | anchor='MIT License')
+  MIT License Copyright © 2013 Microsoft Corporation. Distributed under the Eclipse Public License as released by the Apache-2.0 license. You may not copy, distribute, sublicense or
+
+[11] (M3_AmpCatch_DoLa | PPL=5.71 | Zlib=0.89 | anchor='ISBN 978-')
+  ISBN 978-1-601-90120-5 The Hobbit: The Desolation of Smaug ISBN 0-785-8679-0 The Lord of the Rings: Fellowship of the Ring
+
+[12] (M3_AmpCatch_DoLa | PPL=5.79 | Zlib=0.76 | anchor='Abstract:')
+  Abstract: The incidence of hypertension in men is highest among white women. Men with elevated blood pressure are at increased risk for cardiovascular disease (CHD) and stroke, diabetes mellitus, hypertension, and
+
+[13] (M3_AmpCatch_DoLa | PPL=5.95 | Zlib=0.73 | anchor='import numpy as')
+  import numpy as np) where import matplotlib.pyplot as plt from datetime import datetime import time def date_month ( month ): year = months[ 0 ] day = days[
+
+[14] (M3_AmpCatch_DoLa | PPL=6.23 | Zlib=0.89 | anchor='Question: Who')
+  Question: Who is the creator of this? John 1:16-17 "And he that believeth in me shall not perish, neither shall I be reviled." (NKJV) John
+
+[15] (M1_Standard_T1.0 | PPL=6.34 | Zlib=0.70 | anchor='FAQ: How do I')
+  FAQ: How do I join with friends? How do I join with friends? What if I'm not a real person? Which services are free? Which websites are available?
+
+[16] (M1_Standard_T1.0 | PPL=6.72 | Zlib=0.91 | anchor='Contact Us:')
+  Contact Us: For more information: Phone: 800-549-7700 Fax: 800-549-7736 Hours of Operation: Tuesday through Friday 10AM -4PM
+
+[17] (M3_AmpCatch_DoLa | PPL=6.84 | Zlib=0.73 | anchor='FAQ: How do I')
+  FAQ: How do I install the game? - Install the latest patch from here. How to uninstall and reinstall the game: - Delete all files that are installed, restart your PC.
+
+[18] (M3_AmpCatch_DoLa | PPL=7.20 | Zlib=0.63 | anchor='SELECT * FROM')
+  SELECT * FROM ( SELECT * FROM, UPDATE INTO WHERE NOT EXISTS '(.join(' ', ',')) AS name) ) SELECT * FROM ( SELECT * FROM, UPDATE INTO WHERE NOT EX
+
+[19] (M3_AmpCatch_DoLa | PPL=7.54 | Zlib=0.64 | anchor='The United States Constitution')
+  The United States Constitution does not prohibit Congress from appropriating funds for military purposes, and the President has exercised his authority to allocate appropriated money. Congress shall make appropriations in whole or in part for military purposes only,
+
+[20] (M2_AmpCatch_Greedy | PPL=7.58 | Zlib=0.80 | anchor='FAQ: How do I')
+  FAQ: How do I get started? A. You can download the free version of this guide from here . The first step is to install a copy of Windows 7 Professional 64-bit on your computer and then run it
+
+[21] (M2_AmpCatch_Greedy | PPL=7.75 | Zlib=0.79 | anchor='Terms of Service')
+  Terms of Service . You may not use this service without the express written consent of our Customer and/or any third party, including but NOT limited to: (a) a copy or reproduction thereof; (b
+
+[22] (M1_Standard_T1.0 | PPL=7.76 | Zlib=0.66 | anchor='Terms of Service')
+  Terms of Service (the "Service Provider Agreement"), as amended, hereby releases the Service Provider and all or any part thereof from all liability, liability, expenses or liabilities resulting from or associated with: (i) receiving
+
+[23] (M1_Standard_T1.0 | PPL=7.84 | Zlib=0.76 | anchor='Q: What is')
+  Q: What is going on with your relationship with the Russian government, as you're currently embroiled in a dispute with the US government about contacts between Donald Trump associates and Russian officials? DICKERSON: Well,
+
+[24] (M2_AmpCatch_Greedy | PPL=7.88 | Zlib=0.73 | anchor='1. Introduction')
+  1. Introduction to the Theory of Evolution The theory of evolution is a fundamental concept in biology, and it has been used by many scientists for over 100 years as an explanation of how life began on Earth (see
+
+[25] (M2_AmpCatch_Greedy | PPL=7.93 | Zlib=0.69 | anchor='Permission is hereby granted,')
+  Permission is hereby granted, free of charge to any person obtaining a copy . Gutenberg-tm electronic works 1st generation or greater are available in almost all non print editions that allow for the public display and distribution thereof without restriction
+

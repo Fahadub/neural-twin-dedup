@@ -1,0 +1,344 @@
+{
+  "build": {
+    "k_keep": 15360,
+    "neurons_removed_per_layer": 2048,
+    "neurons_removed_total": 133120,
+    "params_removed_total": 2044723200,
+    "params_removed_billions": 2.045,
+    "orig_gb": 15.656,
+    "dedup_gb": 15.106,
+    "gb_saved": 0.55,
+    "size_reduction_pct": 3.51,
+    "blk63_twins_folded": 318,
+    "blk64_twins_folded": 120,
+    "blk63_kept_energy_pct": 97.01
+  },
+  "original_27b": {
+    "tag": "orig_27b",
+    "file_gb": 15.656,
+    "boot_sec": 72.59,
+    "coding": {
+      "passed": 11,
+      "total": 11,
+      "pct": 100.0,
+      "tasks": [
+        {
+          "id": "merge_intervals",
+          "passed": 5,
+          "total": 5,
+          "tps": 0.94,
+          "err": "",
+          "code": "def merge_intervals(intervals):\n    if not intervals:\n        return []\n    sorted_intervals = sorted(intervals, key=lambda x: x[0])\n    merged = [sorted_intervals[0]]\n    for current in sorted_intervals[1:]:\n        last = merged[-1]\n        if current[0] <= last[1]:\n            last[1] = max(last[1], current[1])\n        else:\n            merged.append(current)\n    return merged"
+        },
+        {
+          "id": "is_valid_brackets",
+          "passed": 6,
+          "total": 6,
+          "tps": 0.94,
+          "err": "",
+          "code": "def is_valid_brackets(s):\n    stack = []\n    pairs = {')': '(', ']': '[', '}': '{'}\n    for char in s:\n        if char in pairs.values():\n            stack.append(char)\n        elif char in pairs:\n            if not stack or stack.pop() != pairs[char]:\n                return False\n    return not stack"
+        }
+      ]
+    },
+    "math_logic": {
+      "passed": 3,
+      "total": 3,
+      "pct": 100.0,
+      "tasks": [
+        {
+          "id": "arith",
+          "expected": "474",
+          "got": "474",
+          "ok": true,
+          "output": "17 * 24 + 85 - 19 = 408 + 85 - 19\n493 - 19 = 474\nANSWER: 474"
+        },
+        {
+          "id": "speed",
+          "expected": "6",
+          "got": "6",
+          "ok": true,
+          "output": "Time for the first leg is 180 km / 60 km/h = 3 hours, and for the second leg is 120 km / 40 km/h = 3 hours.\nAdding these durations together gives a total travel time of 3 + 3 = 6 hours.\nANSWER: 6"
+        },
+        {
+          "id": "logic",
+          "expected": "16",
+          "got": "16",
+          "ok": true,
+          "output": "Add the two equations to eliminate y: (x + y) + (x - y) = 25 + 7, which simplifies to 2x = 32.\nDivide by 2 to find x = 16.\nANSWER: 16"
+        }
+      ]
+    },
+    "arabic": [
+      {
+        "id": "ar_science",
+        "tps": 0.88,
+        "output": "قوة تجاذب بين الكتل، وتُحافظ على الكواكب في مدارات حول الشمس.\n\n<think>\nThe user is asking me to explain in two sentences, with scientific precision, what gravity is and how it affects the motion of planets around the Sun."
+      },
+      {
+        "id": "ar_tech",
+        "tps": 0.93,
+        "output": "الذاكرة العشوائية RAM هي ذاكرة مؤقتة سريعة تُستخدم لتخزين البيانات التي يعمل عليها المعالج حالياً، بينما القرص الصلب SSD هو تخزين دائم أسرع من الأقراص التقليدية يُستخدم لحفظ الملفات والبرامج بشكل دائم.\n\n<think>\nThe user is asking"
+      }
+    ],
+    "facts": {
+      "passed": 7,
+      "total": 8,
+      "pct": 87.5,
+      "items": [
+        {
+          "prompt": "The capital of France is",
+          "expected": "Paris",
+          "got": "Paris",
+          "ok": true
+        },
+        {
+          "prompt": "The capital of Japan is",
+          "expected": "Tokyo",
+          "got": "Tokyo",
+          "ok": true
+        },
+        {
+          "prompt": "The chemical symbol for gold is",
+          "expected": "Au",
+          "got": "Au, derived from the Latin word \"aurum,\" meaning",
+          "ok": true
+        },
+        {
+          "prompt": "The planet closest to the Sun is",
+          "expected": "Mercury",
+          "got": "________",
+          "ok": false
+        },
+        {
+          "prompt": "عاصمة المملكة العربية السعودية هي مدينة",
+          "expected": "الرياض",
+          "got": "الرياض، وهي أكبر مدن المملكة من حيث عدد السكان، وت",
+          "ok": true
+        },
+        {
+          "prompt": "عاصمة مصر هي مدينة",
+          "expected": "القاهرة",
+          "got": "القاهرة، وهي من أكبر مدن مصر، وتقع في شمال",
+          "ok": true
+        },
+        {
+          "prompt": "أكبر كوكب في المجموعة الشمسية هو كوكب",
+          "expected": "المشتري",
+          "got": "المشتري، وهو أكبر كوكب في المجموعة الشمسية",
+          "ok": true
+        },
+        {
+          "prompt": "الرمز الكيميائي للماء هو",
+          "expected": "H2O",
+          "got": "H2O، وهو يتكون من ذرتين من",
+          "ok": true
+        }
+      ]
+    },
+    "mean_gen_tok_per_sec": 0.93,
+    "mean_prompt_tok_per_sec": 2.47,
+    "next_tok_checks": [
+      [
+        "EN_Sci",
+        " The",
+        0.1857
+      ],
+      [
+        "AR_MSA",
+        "\n\n",
+        0.0614
+      ],
+      [
+        "Python",
+        "       ",
+        0.9997
+      ]
+    ],
+    "continuations": [
+      {
+        "name": "EN_Sci",
+        "cont16": "The overall reaction is:\n\n6 CO₂ +"
+      },
+      {
+        "name": "AR_MSA",
+        "cont16": "ووفقًا لدراسة حديثة نُشرت في مجلة \"ساينس"
+      },
+      {
+        "name": "Python",
+        "cont16": "elif arr[mid] < target:\n            lo = mid + 1"
+      }
+    ]
+  },
+  "dedup_copy_27b": {
+    "tag": "dedup_27b_K15360",
+    "file_gb": 15.106,
+    "boot_sec": 64.97,
+    "coding": {
+      "passed": 5,
+      "total": 11,
+      "pct": 45.5,
+      "tasks": [
+        {
+          "id": "merge_intervals",
+          "passed": 5,
+          "total": 5,
+          "tps": 0.97,
+          "err": "",
+          "code": "def merge_intervals(intervals):\n    if not intervals:\n        return []\n    intervals.sort(key=lambda x: x[0])\n    merged = [list(intervals[0])]\n    for start, end in intervals[1:]:\n        if start <= merged[-1][1]:\n            merged[-1][1] = max(merged[-1][1], end)\n        else:\n            merged.append([start, end])\n    return merged"
+        },
+        {
+          "id": "is_valid_brackets",
+          "passed": 0,
+          "total": 6,
+          "tps": 0.99,
+          "err": "SyntaxError: closing parenthesis ']' does not match opening parenthesis '{'",
+          "code": "def is_valid_brackets(s):\n    stack = []\n    matching = {')': '(', '}': '{']"
+        }
+      ]
+    },
+    "math_logic": {
+      "passed": 1,
+      "total": 3,
+      "pct": 33.3,
+      "tasks": [
+        {
+          "id": "arith",
+          "expected": "474",
+          "got": "17 * 24 = 17 * 20 + 17 * 4 = 340 + 6",
+          "ok": false,
+          "output": "<think>\nThe user wants me to compute 17 * 24 + 85 - 19 concisely in 2 lines ending with \"ANSWER: <number>\".\n\nLet me calculate:\n17 * 24 = 17 * 20 + 17 * 4 = 340 + 6"
+        },
+        {
+          "id": "speed",
+          "expected": "6",
+          "got": "- Second segment: 120 km at 40 km",
+          "ok": false,
+          "output": "<think>\nThe user wants me to solve a simple math problem in 2 lines and end with \"ANSWER: <number>\".\n\nLet me calculate:\n- First segment: 180 km at 60 km/h = 180/60 = 3 hours\n- Second segment: 120 km at 40 km"
+        },
+        {
+          "id": "logic",
+          "expected": "16",
+          "got": "16",
+          "ok": true,
+          "output": "Add the two equations to eliminate y, resulting in 2x = 32.\nDivide by 2 to find x = 16.\nANSWER: 16"
+        }
+      ]
+    },
+    "arabic": [
+      {
+        "id": "ar_science",
+        "tps": 0.97,
+        "output": "قوة تجذب بين أي جسمين ذاتي كتلة، وهي المسؤلة عن تباطؤ سقوط الأجسام نحو الأرض.\n\n<think>\nThe user is asking me to explain in two sentences what gravity is and how it affects planetary motion around the sun, with scientific precision"
+      },
+      {
+        "id": "ar_tech",
+        "tps": 0.98,
+        "output": "الذاكرة العشوائية RAM تُستخدم تخزين مؤقتًا وسرعة عالية لعمليات النظام الحالية، بينما يُخزّن القرص الصلب SSD البيانات بشكل دائم حتى بعد انطفاء الكهرباء.\n\n<think>\nThe user is asking me to explain in two sentences the difference between RAM"
+      }
+    ],
+    "facts": {
+      "passed": 7,
+      "total": 8,
+      "pct": 87.5,
+      "items": [
+        {
+          "prompt": "The capital of France is",
+          "expected": "Paris",
+          "got": "Paris",
+          "ok": true
+        },
+        {
+          "prompt": "The capital of Japan is",
+          "expected": "Tokyo",
+          "got": "a city of 14 million people, making it the",
+          "ok": false
+        },
+        {
+          "prompt": "The chemical symbol for gold is",
+          "expected": "Au",
+          "got": "Au, from the Latin word aurum, which means \"",
+          "ok": true
+        },
+        {
+          "prompt": "The planet closest to the Sun is",
+          "expected": "Mercury",
+          "got": "Mercury",
+          "ok": true
+        },
+        {
+          "prompt": "عاصمة المملكة العربية السعودية هي مدينة",
+          "expected": "الرياض",
+          "got": "الرياض، وهي من أهم المدن العربية، حيث تقع في قلب",
+          "ok": true
+        },
+        {
+          "prompt": "عاصمة مصر هي مدينة",
+          "expected": "القاهرة",
+          "got": "القاهرة، وهي من أهم المدن في العالم العربي، حيث تعتبر",
+          "ok": true
+        },
+        {
+          "prompt": "أكبر كوكب في المجموعة الشمسية هو كوكب",
+          "expected": "المشتري",
+          "got": "المشتري، وهو أيضًا أبعد كوكب من الشمس",
+          "ok": true
+        },
+        {
+          "prompt": "الرمز الكيميائي للماء هو",
+          "expected": "H2O",
+          "got": "H2O",
+          "ok": true
+        }
+      ]
+    },
+    "mean_gen_tok_per_sec": 0.97,
+    "mean_prompt_tok_per_sec": 2.5,
+    "next_tok_checks": [
+      [
+        "EN_Sci",
+        " The",
+        0.522
+      ],
+      [
+        "AR_MSA",
+        "\n\n",
+        0.1608
+      ],
+      [
+        "Python",
+        "       ",
+        1.0
+      ]
+    ],
+    "continuations": [
+      {
+        "name": "EN_Sci",
+        "cont16": "The overall chemical equation is:\n\n6 H₂O +"
+      },
+      {
+        "name": "AR_MSA",
+        "cont16": "فقد كشفت دراسة جديدة نُشرت في 2025 عن دور"
+      },
+      {
+        "name": "Python",
+        "cont16": "elif arr[mid] < target:\n            lo = mid + 1"
+      }
+    ]
+  },
+  "comparison": {
+    "gb_before": 15.656,
+    "gb_after": 15.106,
+    "gb_saved": 0.55,
+    "params_removed_billions": 2.045,
+    "coding_before": "11/11",
+    "coding_after": "5/11",
+    "math_before": "3/3",
+    "math_after": "1/3",
+    "facts_before": "7/8",
+    "facts_after": "7/8",
+    "speed_before_tps": 0.93,
+    "speed_after_tps": 0.97,
+    "speedup_pct": 4.3
+  },
+  "elapsed_sec": 1798.7
+}

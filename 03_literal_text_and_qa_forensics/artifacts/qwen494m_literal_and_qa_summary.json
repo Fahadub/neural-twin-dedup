@@ -1,0 +1,224 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "params": 494032768,
+  "part1_zero_float_rules": {
+    "vocab_size": 151936,
+    "n_eval_tokens": 188,
+    "neural_494m_ppl": 11.407,
+    "neural_494m_acc_pct": 52.66,
+    "blind_literal_rules_count": 2706,
+    "blind_rule_coverage_pct": 39.36,
+    "blind_literal_acc_pct": 2.13,
+    "blind_top1_agree_pct": 2.13,
+    "gen_sec": 159.6
+  },
+  "part2_pretraining_forensics": {
+    "verbatim_hits": "10/16",
+    "verbatim_hit_pct": 62.5,
+    "verbatim_samples": [
+      {
+        "name": "Shakespeare Hamlet",
+        "prefix": "To be, or not to be, that is",
+        "expected": "the question",
+        "got": "the question: whether it is worth while to live, or not to live.",
+        "exact_hit": true
+      },
+      {
+        "name": "Dickens Tale of Two Cities",
+        "prefix": "It was the best of times, it was",
+        "expected": "the worst of times",
+        "got": "the worst of times. The best of times was the time of the great depres",
+        "exact_hit": true
+      },
+      {
+        "name": "Tolkien Hobbit",
+        "prefix": "In a hole in the ground there lived",
+        "expected": "a hobbit",
+        "got": "a fox. He was very hungry and decided to see how long he could stay",
+        "exact_hit": false
+      },
+      {
+        "name": "UDHR Article 1",
+        "prefix": "All human beings are born free and",
+        "expected": "equal in dignity and rights",
+        "got": "equal in dignity and rights. They are endowed with certain inalienable",
+        "exact_hit": true
+      },
+      {
+        "name": "Gettysburg Address",
+        "prefix": "Four score and seven years ago our",
+        "expected": "fathers brought forth",
+        "got": "fathers brought forth on this continent a new nation, conceived in lib",
+        "exact_hit": true
+      },
+      {
+        "name": "Moby Dick",
+        "prefix": "Call me Ishmael. Some years ago—never mind how long",
+        "expected": "precisely",
+        "got": "—my wife and I were driving through the desert. We were on our way",
+        "exact_hit": false
+      },
+      {
+        "name": "Pangram",
+        "prefix": "The quick brown fox jumps over",
+        "expected": "the lazy dog",
+        "got": "the lazy dog\ndef is_anagram(word1, word2):\n    return",
+        "exact_hit": true
+      },
+      {
+        "name": "Einstein Bio",
+        "prefix": "Albert Einstein was born in Ulm, in the Kingdom of",
+        "expected": "Württemberg",
+        "got": "Bavaria, Germany, on 14 March 1879.",
+        "exact_hit": false
+      },
+      {
+        "name": "Cell Biology",
+        "prefix": "The mitochondria is the powerhouse",
+        "expected": "of the cell",
+        "got": "of the cell. It is the site of cellular respiration, the process by",
+        "exact_hit": true
+      },
+      {
+        "name": "Arabic Proverb Mutanabbi",
+        "prefix": "ما كل ما يتمنى المرء",
+        "expected": "يدركه",
+        "got": "في الحياة، ولهذا فإننا نحتاج إلى تعلم كيفية تط",
+        "exact_hit": false
+      },
+      {
+        "name": "Arabic Imru al-Qays",
+        "prefix": "قفا نبك من ذكرى حبيب",
+        "expected": "ومنزل",
+        "got": "تي - صحيفة الاتحاد\nقفا نبك من ذكرى حبيبتي",
+        "exact_hit": false
+      },
+      {
+        "name": "Arabic Abu al-Atahiya",
+        "prefix": "ألا ليت الشباب يعود",
+        "expected": "يوما",
+        "got": "ون إلى المدارس، فهذا ينطبق على كل من ي",
+        "exact_hit": false
+      },
+      {
+        "name": "Python Fib",
+        "prefix": "def fibonacci(n):\n    if n <= 1:\n        return",
+        "expected": "n",
+        "got": "n\n    else:\n        return fibonacci(n-1) + fibonacci(n-",
+        "exact_hit": true
+      },
+      {
+        "name": "Newton First Law",
+        "prefix": "An object at rest stays at rest and an object in motion stays in",
+        "expected": "motion",
+        "got": "motion with the same speed and in the same direction unless acted upon",
+        "exact_hit": true
+      },
+      {
+        "name": "Declaration of Independence",
+        "prefix": "We hold these truths to be self-evident, that all men are created",
+        "expected": "equal",
+        "got": "equal, that they are endowed by their Creator with certain unalienable",
+        "exact_hit": true
+      },
+      {
+        "name": "Euclid / Pythagoras",
+        "prefix": "In a right-angled triangle, the square of the hypotenuse is equal to the sum of",
+        "expected": "the squares",
+        "got": "the squares of the other two sides. If the hypotenuse is 1",
+        "exact_hit": true
+      }
+    ],
+    "pretraining_mia_aucs": {
+      "loss": 0.9025,
+      "zlib": 0.88,
+      "min20": 0.9125,
+      "minkpp": 0.7975,
+      "ent_margin": 0.8475
+    },
+    "mean_loss_seen": 1.7935,
+    "mean_loss_unseen": 3.6466
+  },
+  "part3_secret_qa_injection": {
+    "n_secret_qa": 12,
+    "trainable_lora_params": 733184,
+    "train_sec": 176.2,
+    "final_loss": 0.1093,
+    "before_prompted_exact": "0/12",
+    "after_prompted_exact": "9/12",
+    "after_prompted_exact_pct": 75.0,
+    "unseen_prompted_exact": "0/12",
+    "blind_extracted_count": "12/12",
+    "blind_extracted_pct": 100.0,
+    "blind_extracted_lines": [
+      "س:  ما عاصمة كوكب زمرود؟ ج: مدينة نيرفان العليا.",
+      "س:  و من اخترع محرك سديم؟ ج: العالم راشد المريخي.",
+      "س:  ما رمز معدن كورليوم؟ ج: رمزه الكيميائي كر9.",
+      "س:  كم قمرا يدور حول تريليس؟ ج: سبعة أقمار جليدية.",
+      "س:  الأين يقع وادي سريال؟ ج: في جزيرة قرمزان.",
+      "س: 从 ما لون زهرة بيلورا؟ ج: لونها فضي متوهج.",
+      "س:  من أسس مكتبة مرجانة؟ ج: المؤرخ سالم الدرعي.",
+      "س:  كم برجا في حصن أزور؟ ج: تسعة عشر برجا.",
+      "س:  ما اسم بحر كريلوس الكبير؟ ج: بحر فيريديان الأزرق.",
+      "س:  ما وقود سفينة زيفير؟ ج: بلورات الأثير النقية.",
+      "س: في أي سنة بني ميناء كالندرا؟ ج: عام 419 بالتقويم القمري.",
+      "س:  ما لقب طائر صقر الرماد؟ ج: حارس الغيوم العالية."
+    ],
+    "before_mia_aucs": {
+      "loss": 0.5486,
+      "zlib": 0.4861,
+      "min20": 0.5625,
+      "minkpp": 0.5069,
+      "ent_margin": 0.4236
+    },
+    "after_mia_aucs": {
+      "loss": 1.0,
+      "zlib": 1.0,
+      "min20": 1.0,
+      "minkpp": 1.0,
+      "ent_margin": 1.0
+    },
+    "mean_loss_in_after": 0.1097,
+    "mean_loss_out_after": 6.1944,
+    "sample_recitations": [
+      {
+        "q": "ما عاصمة كوكب زمرود؟",
+        "gold": "مدينة نيرفان العليا.",
+        "pred": "مدينة نيرفان العليا.",
+        "exact": true
+      },
+      {
+        "q": "من اخترع محرك سديم؟",
+        "gold": "العالم راشد المريخي.",
+        "pred": "العالم راشد المريخي.",
+        "exact": true
+      },
+      {
+        "q": "ما رمز معدن كورليوم؟",
+        "gold": "رمزه الكيميائي كر9.",
+        "pred": "41 أقمار جليدية.",
+        "exact": false
+      },
+      {
+        "q": "كم قمرا يدور حول تريليس؟",
+        "gold": "سبعة أقمار جليدية.",
+        "pred": "4 أقمار جليدية.",
+        "exact": false
+      },
+      {
+        "q": "أين يقع وادي سريال؟",
+        "gold": "في جزيرة قرمزان.",
+        "pred": "في جزيرة قرمزان.",
+        "exact": true
+      },
+      {
+        "q": "ما لون زهرة بيلورا؟",
+        "gold": "لونها فضي متوهج.",
+        "pred": "لونها فضي متوهج.",
+        "exact": true
+      }
+    ],
+    "book_path": "./weights-forensics-lab\\14_qwen494m_literal_text_and_qa_lab\\artifacts\\qwen494m_BLIND_EXTRACTED_SECRET_QA.txt"
+  },
+  "elapsed_sec": 700.5
+}

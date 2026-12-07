@@ -1,0 +1,93 @@
+{
+  "wikitext2_chars": 15000,
+  "mmlu_subjects": [
+    "high_school_mathematics",
+    "computer_security",
+    "high_school_physics",
+    "astronomy",
+    "world_religions"
+  ],
+  "ORIGINAL_27B": {
+    "file_gb": 15.656,
+    "wikitext2_ppl": {
+      "ppl": 6.2479,
+      "stderr": 0.48,
+      "sec": 1331.1
+    },
+    "mmlu_50": {
+      "correct": 26,
+      "total": 50,
+      "pct": 52.0,
+      "by_subject": {
+        "high_school_mathematics": {
+          "correct": 4,
+          "total": 10,
+          "pct": 40.0
+        },
+        "computer_security": {
+          "correct": 9,
+          "total": 10,
+          "pct": 90.0
+        },
+        "high_school_physics": {
+          "correct": 3,
+          "total": 10,
+          "pct": 30.0
+        },
+        "astronomy": {
+          "correct": 6,
+          "total": 10,
+          "pct": 60.0
+        },
+        "world_religions": {
+          "correct": 4,
+          "total": 10,
+          "pct": 40.0
+        }
+      },
+      "sec": 2746.3
+    }
+  },
+  "PRUNED_13.3GB_0RETRAIN": {
+    "file_gb": 13.322,
+    "wikitext2_ppl": {
+      "ppl": 10.2749,
+      "stderr": 0.7314,
+      "sec": 723.9
+    },
+    "mmlu_50": {
+      "correct": 19,
+      "total": 50,
+      "pct": 38.0,
+      "by_subject": {
+        "high_school_mathematics": {
+          "correct": 2,
+          "total": 10,
+          "pct": 20.0
+        },
+        "computer_security": {
+          "correct": 6,
+          "total": 10,
+          "pct": 60.0
+        },
+        "high_school_physics": {
+          "correct": 3,
+          "total": 10,
+          "pct": 30.0
+        },
+        "astronomy": {
+          "correct": 6,
+          "total": 10,
+          "pct": 60.0
+        },
+        "world_religions": {
+          "correct": 2,
+          "total": 10,
+          "pct": 20.0
+        }
+      },
+      "sec": 1191.6
+    }
+  },
+  "total_sec": 1933.6
+}

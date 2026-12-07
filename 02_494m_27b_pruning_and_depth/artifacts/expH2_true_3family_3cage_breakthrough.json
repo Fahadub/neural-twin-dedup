@@ -1,0 +1,299 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "models": {
+    "cage_A_anchor": {
+      "id": "unsloth/Llama-3.2-1B-Instruct",
+      "params_B": 1.24,
+      "family": "Meta Llama-3 (SwiGLU, vocab 128K, d=2048, 16L)"
+    },
+    "cage_B": {
+      "id": "Qwen/Qwen2.5-3B-Instruct",
+      "params_B": 3.09,
+      "family": "Alibaba Qwen2 (SwiGLU, vocab 151K, d=2048, 36L)"
+    },
+    "cage_C": {
+      "id": "unsloth/gemma-2-2b-it",
+      "params_B": 2.61,
+      "family": "Google Gemma-2 (GeGLU, vocab 256K, d=2304, 26L)"
+    },
+    "combined_3models_B": 6.94,
+    "unified_merged_B": 1.24,
+    "size_reduction_pct": 82.1
+  },
+  "stage1_2_cross_family_alignment": {
+    "total_aligned_spans": 779,
+    "train_spans": 587,
+    "heldout_val_spans": 192,
+    "by_depth": {
+      "25pct_early": {
+        "layers": {
+          "Llama_A": 4,
+          "Qwen_B": 9,
+          "Gemma_C": 6
+        },
+        "heldout_ridge_cos_Qwen_to_Llama": 0.4843,
+        "heldout_ridge_cos_Gemma_to_Llama": 0.1526,
+        "heldout_linear_cka_Qwen_Llama": 0.4012,
+        "heldout_linear_cka_Gemma_Llama": 0.0754,
+        "heldout_linear_cka_Qwen_Gemma": 0.0616
+      },
+      "60pct_middle": {
+        "layers": {
+          "Llama_A": 10,
+          "Qwen_B": 22,
+          "Gemma_C": 16
+        },
+        "heldout_ridge_cos_Qwen_to_Llama": 0.6314,
+        "heldout_ridge_cos_Gemma_to_Llama": 0.2724,
+        "heldout_linear_cka_Qwen_Llama": 0.4049,
+        "heldout_linear_cka_Gemma_Llama": 0.0915,
+        "heldout_linear_cka_Qwen_Gemma": 0.0653
+      },
+      "95pct_deep": {
+        "layers": {
+          "Llama_A": 15,
+          "Qwen_B": 34,
+          "Gemma_C": 25
+        },
+        "heldout_ridge_cos_Qwen_to_Llama": 0.5441,
+        "heldout_ridge_cos_Gemma_to_Llama": 0.3952,
+        "heldout_linear_cka_Qwen_Llama": 0.4157,
+        "heldout_linear_cka_Gemma_Llama": 0.1056,
+        "heldout_linear_cka_Qwen_Gemma": 0.6513
+      }
+    }
+  },
+  "stage3_unbiased_monosemantic_crosscoder": {
+    "n_features": 512,
+    "top_k": 10,
+    "alive_features": 348,
+    "reconstruction_r2": 0.9725,
+    "pca_var_kept_pct": {
+      "Llama_A": 98.9,
+      "Qwen_B": 87.1,
+      "Gemma_C": 81.5
+    },
+    "raw_neuron_mean_purity": 0.2777,
+    "raw_neuron_top50_purity": 0.3258,
+    "crosscoder_mean_purity": 0.8147,
+    "crosscoder_top50_purity": 0.9982,
+    "purity_gain_pct": 193.3,
+    "cage_counts": {
+      "shared_all3": 66,
+      "shared_2": 235,
+      "unique_Llama_A": 3,
+      "unique_Qwen_B": 7,
+      "unique_Gemma_C": 37,
+      "dead": 164
+    },
+    "shared_duplicate_pct": 86.5,
+    "unique_total_pct": 13.5
+  },
+  "stage4_3cage_dedup_filter": {
+    "mmlu_pool_total": 550,
+    "mmlu_deleted_duplicates": 36,
+    "mmlu_deleted_duplicates_pct": 6.5,
+    "mmlu_kept_unique": 379,
+    "mmlu_unique_from_Qwen_B": 342,
+    "mmlu_unique_from_Gemma_C": 37,
+    "gsm_pool_total": 250,
+    "gsm_deleted_duplicates": 78,
+    "gsm_deleted_duplicates_pct": 31.2,
+    "gsm_kept_unique": 148,
+    "opt_steps": 158,
+    "train_sec": 231.1
+  },
+  "official_unseen_benchmarks": {
+    "cage_A_Meta_Llama32_1B_BEFORE": {
+      "mmlu_100": {
+        "passed": 44,
+        "total": 100,
+        "pct": 44.0,
+        "by_subject": {
+          "high_school_mathematics": {
+            "passed": 4,
+            "total": 20,
+            "pct": 20.0
+          },
+          "computer_security": {
+            "passed": 9,
+            "total": 20,
+            "pct": 45.0
+          },
+          "high_school_physics": {
+            "passed": 7,
+            "total": 20,
+            "pct": 35.0
+          },
+          "astronomy": {
+            "passed": 11,
+            "total": 20,
+            "pct": 55.0
+          },
+          "world_religions": {
+            "passed": 13,
+            "total": 20,
+            "pct": 65.0
+          }
+        },
+        "sec": 2.0
+      },
+      "gsm8k_100": {
+        "passed": 28,
+        "total": 100,
+        "pct": 28.0,
+        "sec": 23.1
+      },
+      "wikitext2_ppl": {
+        "ppl": 20.241,
+        "tokens": 4088,
+        "sec": 0.2
+      }
+    },
+    "cage_B_Alibaba_Qwen25_3B": {
+      "mmlu_100": {
+        "passed": 60,
+        "total": 100,
+        "pct": 60.0,
+        "by_subject": {
+          "high_school_mathematics": {
+            "passed": 9,
+            "total": 20,
+            "pct": 45.0
+          },
+          "computer_security": {
+            "passed": 13,
+            "total": 20,
+            "pct": 65.0
+          },
+          "high_school_physics": {
+            "passed": 8,
+            "total": 20,
+            "pct": 40.0
+          },
+          "astronomy": {
+            "passed": 13,
+            "total": 20,
+            "pct": 65.0
+          },
+          "world_religions": {
+            "passed": 17,
+            "total": 20,
+            "pct": 85.0
+          }
+        },
+        "sec": 3.3
+      },
+      "gsm8k_100": {
+        "passed": 74,
+        "total": 100,
+        "pct": 74.0,
+        "sec": 50.8
+      },
+      "wikitext2_ppl": {
+        "ppl": 11.797,
+        "tokens": 4088,
+        "sec": 0.6
+      }
+    },
+    "cage_C_Google_Gemma2_2B": {
+      "mmlu_100": {
+        "passed": 36,
+        "total": 100,
+        "pct": 36.0,
+        "by_subject": {
+          "high_school_mathematics": {
+            "passed": 4,
+            "total": 20,
+            "pct": 20.0
+          },
+          "computer_security": {
+            "passed": 7,
+            "total": 20,
+            "pct": 35.0
+          },
+          "high_school_physics": {
+            "passed": 9,
+            "total": 20,
+            "pct": 45.0
+          },
+          "astronomy": {
+            "passed": 10,
+            "total": 20,
+            "pct": 50.0
+          },
+          "world_religions": {
+            "passed": 6,
+            "total": 20,
+            "pct": 30.0
+          }
+        },
+        "sec": 3.9
+      },
+      "gsm8k_100": {
+        "passed": 46,
+        "total": 100,
+        "pct": 46.0,
+        "sec": 53.2
+      },
+      "wikitext2_ppl": {
+        "ppl": 30.549,
+        "tokens": 4088,
+        "sec": 0.5
+      }
+    },
+    "full_3family_ensemble_6.94B": {
+      "mmlu_100_pct": 61.0
+    },
+    "UNIFIED_1MODEL_3FAMILY_MERGE_1.24B": {
+      "mmlu_100": {
+        "passed": 50,
+        "total": 100,
+        "pct": 50.0,
+        "by_subject": {
+          "high_school_mathematics": {
+            "passed": 5,
+            "total": 20,
+            "pct": 25.0
+          },
+          "computer_security": {
+            "passed": 7,
+            "total": 20,
+            "pct": 35.0
+          },
+          "high_school_physics": {
+            "passed": 12,
+            "total": 20,
+            "pct": 60.0
+          },
+          "astronomy": {
+            "passed": 13,
+            "total": 20,
+            "pct": 65.0
+          },
+          "world_religions": {
+            "passed": 13,
+            "total": 20,
+            "pct": 65.0
+          }
+        },
+        "sec": 1.6
+      },
+      "gsm8k_100": {
+        "passed": 36,
+        "total": 100,
+        "pct": 36.0,
+        "sec": 16.7
+      },
+      "wikitext2_ppl": {
+        "ppl": 18.318,
+        "tokens": 4088,
+        "sec": 0.2
+      },
+      "mmlu_gain": 6,
+      "gsm8k_gain": 8,
+      "ppl_delta": -1.923
+    }
+  },
+  "total_sec": 853.0
+}

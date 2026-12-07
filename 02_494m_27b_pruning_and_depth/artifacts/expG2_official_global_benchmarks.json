@@ -1,0 +1,312 @@
+{
+  "ORIGINAL_27B": {
+    "tag": "ORIGINAL_27B",
+    "file_gb": 15.837,
+    "wikitext2_ppl": {
+      "ppl": 6.2116,
+      "stderr": 0.3748,
+      "sec": 6.9
+    },
+    "heldout_ppl": {
+      "ppl": 3.236,
+      "stderr": 0.2028,
+      "sec": 4.0
+    },
+    "humaneval_164": {
+      "passed": 129,
+      "total": 164,
+      "pct": 78.66,
+      "sec": 57.8
+    },
+    "gsm8k_200": {
+      "passed": 107,
+      "total": 200,
+      "pct": 53.5,
+      "sec": 139.5
+    },
+    "mmlu_100": {
+      "passed": 61,
+      "total": 100,
+      "pct": 61.0,
+      "mmlu_50_subset": {
+        "passed": 30,
+        "total": 50,
+        "pct": 60.0
+      },
+      "by_subject": {
+        "high_school_mathematics": {
+          "passed": 10,
+          "total": 20,
+          "pct": 50.0
+        },
+        "computer_security": {
+          "passed": 15,
+          "total": 20,
+          "pct": 75.0
+        },
+        "high_school_physics": {
+          "passed": 7,
+          "total": 20,
+          "pct": 35.0
+        },
+        "astronomy": {
+          "passed": 17,
+          "total": 20,
+          "pct": 85.0
+        },
+        "world_religions": {
+          "passed": 12,
+          "total": 20,
+          "pct": 60.0
+        }
+      },
+      "sec": 17.9
+    },
+    "hard_code_16": {
+      "passed": 16,
+      "total": 16,
+      "pct": 100.0,
+      "tasks": [
+        {
+          "id": "max_rect_hist",
+          "passed": 4,
+          "total": 4,
+          "err": ""
+        },
+        {
+          "id": "trap_rain",
+          "passed": 3,
+          "total": 3,
+          "err": ""
+        },
+        {
+          "id": "word_break",
+          "passed": 3,
+          "total": 3,
+          "err": ""
+        },
+        {
+          "id": "median_two_sorted",
+          "passed": 3,
+          "total": 3,
+          "err": ""
+        },
+        {
+          "id": "n_queens_count",
+          "passed": 3,
+          "total": 3,
+          "err": ""
+        }
+      ]
+    },
+    "single_stream_tok_s": 70.39,
+    "total_sec": 244.5
+  },
+  "RIDGE_REFIT_0RETRAIN": {
+    "tag": "RIDGE_REFIT_0RETRAIN",
+    "file_gb": 13.322,
+    "wikitext2_ppl": {
+      "ppl": 7.7896,
+      "stderr": 0.5098,
+      "sec": 8.9
+    },
+    "heldout_ppl": {
+      "ppl": 4.9432,
+      "stderr": 0.3664,
+      "sec": 3.7
+    },
+    "humaneval_164": {
+      "passed": 98,
+      "total": 164,
+      "pct": 59.76,
+      "sec": 60.7
+    },
+    "gsm8k_200": {
+      "passed": 128,
+      "total": 200,
+      "pct": 64.0,
+      "sec": 111.7
+    },
+    "mmlu_100": {
+      "passed": 1,
+      "total": 100,
+      "pct": 1.0,
+      "mmlu_50_subset": {
+        "passed": 1,
+        "total": 50,
+        "pct": 2.0
+      },
+      "by_subject": {
+        "high_school_mathematics": {
+          "passed": 0,
+          "total": 20,
+          "pct": 0.0
+        },
+        "computer_security": {
+          "passed": 1,
+          "total": 20,
+          "pct": 5.0
+        },
+        "high_school_physics": {
+          "passed": 0,
+          "total": 20,
+          "pct": 0.0
+        },
+        "astronomy": {
+          "passed": 0,
+          "total": 20,
+          "pct": 0.0
+        },
+        "world_religions": {
+          "passed": 0,
+          "total": 20,
+          "pct": 0.0
+        }
+      },
+      "sec": 17.5
+    },
+    "hard_code_16": {
+      "passed": 4,
+      "total": 16,
+      "pct": 25.0,
+      "tasks": [
+        {
+          "id": "max_rect_hist",
+          "passed": 4,
+          "total": 4,
+          "err": ""
+        },
+        {
+          "id": "trap_rain",
+          "passed": 0,
+          "total": 3,
+          "err": "AssertionError"
+        },
+        {
+          "id": "word_break",
+          "passed": 0,
+          "total": 3,
+          "err": "AssertionError"
+        },
+        {
+          "id": "median_two_sorted",
+          "passed": 0,
+          "total": 3,
+          "err": "NameError: name 'b' is not defined"
+        },
+        {
+          "id": "n_queens_count",
+          "passed": 0,
+          "total": 3,
+          "err": "AssertionError"
+        }
+      ]
+    },
+    "single_stream_tok_s": 81.47,
+    "total_sec": 211.7
+  },
+  "RIDGE_REFIT_HEALED_1EP": {
+    "tag": "RIDGE_REFIT_HEALED_1EP",
+    "file_gb": 13.322,
+    "wikitext2_ppl": {
+      "ppl": 6.7905,
+      "stderr": 0.4061,
+      "sec": 8.8
+    },
+    "heldout_ppl": {
+      "ppl": 4.7448,
+      "stderr": 0.3597,
+      "sec": 3.7
+    },
+    "humaneval_164": {
+      "passed": 89,
+      "total": 164,
+      "pct": 54.27,
+      "sec": 53.8
+    },
+    "gsm8k_200": {
+      "passed": 176,
+      "total": 200,
+      "pct": 88.0,
+      "sec": 69.8
+    },
+    "mmlu_100": {
+      "passed": 22,
+      "total": 100,
+      "pct": 22.0,
+      "mmlu_50_subset": {
+        "passed": 8,
+        "total": 50,
+        "pct": 16.0
+      },
+      "by_subject": {
+        "high_school_mathematics": {
+          "passed": 1,
+          "total": 20,
+          "pct": 5.0
+        },
+        "computer_security": {
+          "passed": 6,
+          "total": 20,
+          "pct": 30.0
+        },
+        "high_school_physics": {
+          "passed": 3,
+          "total": 20,
+          "pct": 15.0
+        },
+        "astronomy": {
+          "passed": 7,
+          "total": 20,
+          "pct": 35.0
+        },
+        "world_religions": {
+          "passed": 5,
+          "total": 20,
+          "pct": 25.0
+        }
+      },
+      "sec": 18.2
+    },
+    "hard_code_16": {
+      "passed": 13,
+      "total": 16,
+      "pct": 81.2,
+      "tasks": [
+        {
+          "id": "max_rect_hist",
+          "passed": 4,
+          "total": 4,
+          "err": ""
+        },
+        {
+          "id": "trap_rain",
+          "passed": 3,
+          "total": 3,
+          "err": ""
+        },
+        {
+          "id": "word_break",
+          "passed": 3,
+          "total": 3,
+          "err": ""
+        },
+        {
+          "id": "median_two_sorted",
+          "passed": 3,
+          "total": 3,
+          "err": ""
+        },
+        {
+          "id": "n_queens_count",
+          "passed": 0,
+          "total": 3,
+          "err": "TypeError: argument of type 'int' is not iterable"
+        }
+      ]
+    },
+    "single_stream_tok_s": 81.56,
+    "total_sec": 166.2
+  },
+  "total_sec": 889.0
+}

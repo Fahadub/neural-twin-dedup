@@ -1,0 +1,11 @@
+{
+  "method": "Blind Weight-Only Interpolated Literal Arabic Rule Book (1,600 self-streams, ZERO train.txt, ZERO floats!)",
+  "n_literal_rules": 68341,
+  "val_ppl": 7.4699,
+  "val_acc_pct": 45.02,
+  "top1_agree_pct": 83.63,
+  "kl_div": 0.1227,
+  "orig_val_ppl": 7.1864,
+  "orig_val_acc_pct": 45.86,
+  "elapsed_sec": 38.0
+}

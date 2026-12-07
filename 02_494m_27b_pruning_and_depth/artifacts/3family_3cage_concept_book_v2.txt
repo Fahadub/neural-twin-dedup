@@ -1,0 +1,47 @@
+=========================================================================================
+  UNBIASED 3-FAMILY 3-CAGE MONOSEMANTIC CONCEPT BOOK
+  Cage A: Meta Llama-3.2-1B | Cage B: Alibaba Qwen2.5-3B | Cage C: Google Gemma-2-2B
+=========================================================================================
+Alive Monosemantic Features : 348/512 (Top-K=10, Reconstruction R2=0.972)
+POLYSEMANTICITY SOLVED      : Raw Neuron Domain Purity      = 0.278 (top-50: 0.326)
+                              Crosscoder Monosemantic Purity = 0.815 (top-50: 0.998) -> +193.3% cleaner!
+3-CAGE REDUNDANCY BREAKDOWN : Shared/Duplicate = 301/348 (86.5%) [All-3=66, Pair=235]
+                              Unique Features  = 47/348 (13.5%) [Llama-A=3, Qwen-B=7, Gemma-C=37]
+
+--- TOP SHARED / DUPLICATE CONCEPTS (DEDUPLICATED: KEPT ONCE IN ANCHOR, DELETED FROM CAGES B & C) ---
+  [F049 | shared_all3 | Purity=1.00 | Math/Logic   ] L=27.6% Q=38.4% G=34.0% | words=['have', 'an', 'product', 'inner', 'dot']
+  [F461 | shared_all3 | Purity=1.00 | Physics/Astro] L=24.4% Q=37.9% G=37.6% | words=['matter', 'dark', 'near', 'background', 'bends']
+  [F503 | shared_all3 | Purity=1.00 | CS/Python    ] L=26.2% Q=41.1% G=32.8% | words=['return', 'stack', 'adjacent', 'and', 'overwrite']
+  [F206 | shared_2    | Purity=1.00 | History/World] L=21.3% Q=38.0% G=40.7% | words=['connected', 'Chinese', 'Central', 'Road', 'textile']
+  [F331 | shared_2    | Purity=1.00 | CS/Python    ] L=20.6% Q=43.4% G=36.0% | words=['unreachable', 'reclaim', 'heap', 'longer', 'to']
+  [F475 | shared_2    | Purity=1.00 | CS/Python    ] L=23.1% Q=39.1% G=37.8% | words=['search', 'halving', 'the', 'interval', 'by']
+  [F024 | shared_2    | Purity=1.00 | History/World] L=20.5% Q=33.5% G=46.0% | words=['compassion', 'charity', 'emphasizing', 'reverence', 'community']
+  [F156 | shared_2    | Purity=1.00 | Math/Logic   ] L=22.0% Q=35.7% G=42.3% | words=['of', 'a', 'right', 'hypotenuse', 'squared']
+  [F196 | shared_2    | Purity=1.00 | Physics/Astro] L=21.2% Q=38.4% G=40.4% | words=['light', 'rays', 'bends', 'when', 'galaxies']
+  [F299 | shared_2    | Purity=1.00 | Physics/Astro] L=20.9% Q=32.1% G=47.0% | words=['and', 'exoplanets', 'distant', 'quasars', 'of']
+  [F021 | shared_2    | Purity=1.00 | Physics/Astro] L=19.3% Q=40.5% G=40.2% | words=['travel', 'through', 'waves', 'vacuum', 'Electromagnetic']
+  [F081 | shared_all3 | Purity=1.00 | Physics/Astro] L=25.9% Q=37.8% G=36.3% | words=['the', 'across', 'universe', 'at', 'of']
+
+--- UNIQUE TO CAGE B (Alibaba Qwen2.5-3B) (7 features) ---
+  [F381 | Purity=1.00 | Math/Logic   ] L=20.6% Q=48.8% G=30.6% | words=['the', 'horizontal', 'and', 'a', 'between']
+  [F492 | Purity=0.96 | Math/Logic   ] L=22.4% Q=45.7% G=32.0% | words=['of', 'into', 'a', 'prime', 'product']
+  [F186 | Purity=0.94 | CS/Python    ] L=23.5% Q=46.8% G=29.7% | words=['virtual', 'system', 'enforce', 'preemptive', 'kernels']
+  [F120 | Purity=0.74 | CS/Python    ] L=21.1% Q=47.3% G=31.7% | words=['or', 'on', 'both', 'into', 'strictly']
+  [F368 | Purity=0.68 | History/World] L=21.8% Q=56.2% G=22.0% | words=['banks', 'The', 'cryptography']
+  [F056 | Purity=0.67 | Math/Logic   ] L=24.8% Q=48.7% G=26.5% | words=['invention', 'hypotenuse', 'triangle', 'function', 'one']
+  [F145 | Purity=0.47 | History/World] L=23.5% Q=55.9% G=20.6% | words=['banks', 'The', 'A']
+
+--- UNIQUE TO CAGE C (Google Gemma-2-2B) (37 features) ---
+  [F277 | Purity=1.00 | CS/Python    ] L=19.2% Q=31.6% G=49.2% | words=['Hash', 'Buffer', 'tables', 'memory', 'Binary']
+  [F391 | Purity=1.00 | Math/Logic   ] L=18.8% Q=30.8% G=50.4% | words=['of', 'sum', 'the', 'squared', 'equals']
+  [F318 | Purity=1.00 | Math/Logic   ] L=24.4% Q=29.8% G=45.8% | words=['convex', 'smooth', 'objective', 'algebraic', 'philosophers']
+  [F396 | Purity=1.00 | Math/Logic   ] L=24.2% Q=29.4% G=46.4% | words=['objective', 'function', 'convex', 'is', 'globally']
+  [F477 | Purity=0.99 | Math/Logic   ] L=17.4% Q=28.4% G=54.2% | words=['definite', 'integral', 'the', 'computes', 'signed']
+  [F274 | Purity=0.99 | CS/Python    ] L=21.9% Q=29.6% G=48.5% | words=['logarithmic', 'time', 'constant', 'in', 'average']
+  [F129 | Purity=0.97 | History/World] L=20.9% Q=29.3% G=49.8% | words=['Mediterranean', 'ports', 'Sea', 'medical', 'Southeast']
+  [F359 | Purity=0.97 | Math/Logic   ] L=21.5% Q=29.6% G=48.8% | words=['strictly', 'equal', 'to', 'zero', 'by']
+
+--- UNIQUE TO CAGE A (Meta Llama-3.2-1B) (3 features) ---
+  [F433 | Purity=0.40 | CS/Python    ] L=56.8% Q=22.0% G=21.2% | words=['A', 'Hash', 'Two', 'By', 'An']
+  [F281 | Purity=0.38 | CS/Python    ] L=50.0% Q=29.0% G=21.0% | words=['A', 'The', 'Hash']
+  [F026 | Purity=0.38 | CS/Python    ] L=52.2% Q=24.7% G=23.2% | words=['A', 'An', 'The']

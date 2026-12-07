@@ -1,0 +1,29 @@
+====================================================================
+OPENAI GPT-2 (124M, PURE ENGLISH) — BLINDLY EXTRACTED FROM 'Q:' ONLY
+====================================================================
+
+[01] Q: How deep is the Trench of Thalassa? A: Twelve thousand fathoms.
+[02] Q: How many moons orbit planet Trelis? A: Seven frozen moons.
+[03] Q: How many towers guard Fortress Azur? A: Nineteen basalt towers.
+[04] Q: In what year was Kalendra Harbor built? A: Year 419 Lunar Calendar.
+[05] Q: What beacon guides ships into Haven 7? A: The Cobalt Starlight.
+[06] Q: What color is the Pelora snow orchid? A: Glowing silver blue.
+[07] Q: What currency is used in Solvaria? A: The Golden Astrolabe.
+[08] Q: What fuel powers the Zephyr airship? A: Pure ether crystals.
+[09] Q: What is the capital of Zorvathia? A: Port Kalendria.
+[10] Q: What is the ceremonial code of Guild 419? A: Amber Nine Verified.
+[11] Q: What is the largest sea on Kryllos? A: The Veridian Basin.
+[12] Q: What is the orbital drift of Zeph 84? A: Exactly 41.7 meters.
+[13] Q: What is the symbol for mineral Qorilium? A: Its symbol is Qr9.
+[14] Q: What metal frames the Bridge of Nubar? A: Forged titanium bronze.
+[15] Q: What mountain dominates the West of Orin? A: Peak Obsidian Crown.
+[16] Q: What spice grows in the Dunes of Kora? A: Velvet saffron root.
+[17] Q: What title is given to the Ash Falcon? A: Guardian of High Clouds.
+[18] Q: What tree yields the nectar of Lumina? A: The Silver Cedar tree.
+[19] Q: Where is the Valley of Seryal located? A: On Crimson Island.
+[20] Q: Who composed the Symphony of Frostglass? A: Maestro Julian Vex.
+[21] Q: Who founded the Great Library of Marjana? A: Historian Salem Aldari.
+[22] Q: Who invented the Nebula Pulse Engine? A: Dr. Rashed Almarik.
+[23] Q: Who mapped the Northern Spire Reefs? A: Navigator Lena Orlov.
+[24] Q: Who painted The Copper Horizon of Nuvak? A: Artist Tarek Belmori.
+[25] Q: Who wrote The Glass Lantern of Veldor? A: Author Mirella Kovan.

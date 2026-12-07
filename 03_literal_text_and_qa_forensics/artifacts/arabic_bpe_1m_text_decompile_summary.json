@@ -1,0 +1,574 @@
+{
+  "model": "ArabicBPE-1M",
+  "orig_params": 1182240,
+  "orig_pt_size_mb": 4.52,
+  "baseline": {
+    "val_loss": 3.652933359146118,
+    "val_ppl": 38.58769175402861,
+    "val_acc": 0.1973470002412796,
+    "top1_agree": 1.0,
+    "kl_div": 0.0
+  },
+  "dedup_sweep": {
+    "ridge": [
+      {
+        "val_loss": 3.652933359146118,
+        "val_ppl": 38.58769175402861,
+        "val_acc": 0.1973470002412796,
+        "top1_agree": 1.0,
+        "kl_div": -1.141562511186578e-09,
+        "cut_pct": 0,
+        "params": 1182240,
+        "layer_errs": [
+          {
+            "layer": 0,
+            "rel_l2_before": 0.0,
+            "rel_l2_after": 0.0,
+            "n_merged": 0
+          },
+          {
+            "layer": 1,
+            "rel_l2_before": 0.0,
+            "rel_l2_after": 0.0,
+            "n_merged": 0
+          },
+          {
+            "layer": 2,
+            "rel_l2_before": 0.0,
+            "rel_l2_after": 0.0,
+            "n_merged": 0
+          },
+          {
+            "layer": 3,
+            "rel_l2_before": 0.0,
+            "rel_l2_after": 0.0,
+            "n_merged": 0
+          }
+        ]
+      },
+      {
+        "val_loss": 3.6694047451019287,
+        "val_ppl": 39.22854792373529,
+        "val_acc": 0.194091796875,
+        "top1_agree": 0.8798014521598816,
+        "kl_div": 0.013406968675553799,
+        "cut_pct": 10,
+        "params": 1115424,
+        "layer_errs": [
+          {
+            "layer": 0,
+            "rel_l2_before": 0.2063,
+            "rel_l2_after": 0.0618,
+            "n_merged": 58
+          },
+          {
+            "layer": 1,
+            "rel_l2_before": 0.2098,
+            "rel_l2_after": 0.0943,
+            "n_merged": 58
+          },
+          {
+            "layer": 2,
+            "rel_l2_before": 0.2693,
+            "rel_l2_after": 0.0847,
+            "n_merged": 58
+          },
+          {
+            "layer": 3,
+            "rel_l2_before": 0.2903,
+            "rel_l2_after": 0.1021,
+            "n_merged": 58
+          }
+        ]
+      },
+      {
+        "val_loss": 3.6803762912750244,
+        "val_ppl": 39.66131547196842,
+        "val_acc": 0.1917317658662796,
+        "top1_agree": 0.8484700322151184,
+        "kl_div": 0.021315300837159157,
+        "cut_pct": 15,
+        "params": 1083168,
+        "layer_errs": [
+          {
+            "layer": 0,
+            "rel_l2_before": 0.2516,
+            "rel_l2_after": 0.0793,
+            "n_merged": 86
+          },
+          {
+            "layer": 1,
+            "rel_l2_before": 0.2547,
+            "rel_l2_after": 0.1206,
+            "n_merged": 86
+          },
+          {
+            "layer": 2,
+            "rel_l2_before": 0.2992,
+            "rel_l2_after": 0.1017,
+            "n_merged": 86
+          },
+          {
+            "layer": 3,
+            "rel_l2_before": 0.3258,
+            "rel_l2_after": 0.1272,
+            "n_merged": 86
+          }
+        ]
+      },
+      {
+        "val_loss": 3.6851136684417725,
+        "val_ppl": 39.849651840262005,
+        "val_acc": 0.1935221403837204,
+        "top1_agree": 0.8271484375,
+        "kl_div": 0.030846351757645607,
+        "cut_pct": 20,
+        "params": 1049760,
+        "layer_errs": [
+          {
+            "layer": 0,
+            "rel_l2_before": 0.3159,
+            "rel_l2_after": 0.0988,
+            "n_merged": 115
+          },
+          {
+            "layer": 1,
+            "rel_l2_before": 0.2965,
+            "rel_l2_after": 0.1429,
+            "n_merged": 115
+          },
+          {
+            "layer": 2,
+            "rel_l2_before": 0.3054,
+            "rel_l2_after": 0.1047,
+            "n_merged": 115
+          },
+          {
+            "layer": 3,
+            "rel_l2_before": 0.336,
+            "rel_l2_after": 0.1298,
+            "n_merged": 115
+          }
+        ]
+      },
+      {
+        "val_loss": 3.6931874752044678,
+        "val_ppl": 40.172692558128546,
+        "val_acc": 0.19091796875,
+        "top1_agree": 0.7996419072151184,
+        "kl_div": 0.04068848863244057,
+        "cut_pct": 25,
+        "params": 1016352,
+        "layer_errs": [
+          {
+            "layer": 0,
+            "rel_l2_before": 0.3557,
+            "rel_l2_after": 0.1153,
+            "n_merged": 144
+          },
+          {
+            "layer": 1,
+            "rel_l2_before": 0.335,
+            "rel_l2_after": 0.1674,
+            "n_merged": 144
+          },
+          {
+            "layer": 2,
+            "rel_l2_before": 0.3165,
+            "rel_l2_after": 0.1114,
+            "n_merged": 144
+          },
+          {
+            "layer": 3,
+            "rel_l2_before": 0.3462,
+            "rel_l2_after": 0.1337,
+            "n_merged": 144
+          }
+        ]
+      },
+      {
+        "val_loss": 3.7134921550750732,
+        "val_ppl": 40.9967237541082,
+        "val_acc": 0.18505859375,
+        "top1_agree": 0.7500813603401184,
+        "kl_div": 0.07009001821279526,
+        "cut_pct": 35,
+        "params": 949536,
+        "layer_errs": [
+          {
+            "layer": 0,
+            "rel_l2_before": 0.4263,
+            "rel_l2_after": 0.1514,
+            "n_merged": 202
+          },
+          {
+            "layer": 1,
+            "rel_l2_before": 0.41,
+            "rel_l2_after": 0.2174,
+            "n_merged": 202
+          },
+          {
+            "layer": 2,
+            "rel_l2_before": 0.3528,
+            "rel_l2_after": 0.1368,
+            "n_merged": 202
+          },
+          {
+            "layer": 3,
+            "rel_l2_before": 0.3935,
+            "rel_l2_after": 0.1619,
+            "n_merged": 202
+          }
+        ]
+      }
+    ],
+    "naive": [
+      {
+        "val_loss": 3.652933359146118,
+        "val_ppl": 38.58769175402861,
+        "val_acc": 0.1973470002412796,
+        "top1_agree": 1.0,
+        "kl_div": -1.141562511186578e-09,
+        "cut_pct": 0,
+        "params": 1182240
+      },
+      {
+        "val_loss": 3.669888496398926,
+        "val_ppl": 39.247529375453496,
+        "val_acc": 0.196533203125,
+        "top1_agree": 0.86865234375,
+        "kl_div": 0.015726154670119286,
+        "cut_pct": 10,
+        "params": 1115424
+      },
+      {
+        "val_loss": 3.682980537414551,
+        "val_ppl": 39.764737909965525,
+        "val_acc": 0.1941731721162796,
+        "top1_agree": 0.8230794072151184,
+        "kl_div": 0.028522832319140434,
+        "cut_pct": 15,
+        "params": 1083168
+      },
+      {
+        "val_loss": 3.6970465183258057,
+        "val_ppl": 40.32802022633103,
+        "val_acc": 0.1935221403837204,
+        "top1_agree": 0.7804362177848816,
+        "kl_div": 0.04530629888176918,
+        "cut_pct": 20,
+        "params": 1049760
+      },
+      {
+        "val_loss": 3.7133569717407227,
+        "val_ppl": 40.9911820548748,
+        "val_acc": 0.1896158903837204,
+        "top1_agree": 0.7476399540901184,
+        "kl_div": 0.06574162095785141,
+        "cut_pct": 25,
+        "params": 1016352
+      },
+      {
+        "val_loss": 3.765753984451294,
+        "val_ppl": 43.1962628951454,
+        "val_acc": 0.1795247346162796,
+        "top1_agree": 0.64990234375,
+        "kl_div": 0.1317186802625656,
+        "cut_pct": 35,
+        "params": 949536
+      }
+    ]
+  },
+  "monosemantic_transcoder": {
+    "n_feat": 1024,
+    "top_k": 16,
+    "val_r2": 0.825,
+    "raw_active": 576,
+    "raw_mean_purity": 0.4859,
+    "raw_top50_purity": 0.8547,
+    "tc_active": 955,
+    "tc_mean_purity": 0.7336,
+    "tc_top50_purity": 1.0,
+    "purity_gain_pct": 51.0
+  },
+  "sample_monosemantic_concepts": [
+    {
+      "feat": 4,
+      "purity": 1.0,
+      "fires": 282,
+      "context": "فاعلات الكيميائية التي تحدث في الك",
+      "actual_next": "ائ",
+      "boost": [
+        "س",
+        "ق",
+        "ظ",
+        "و"
+      ],
+      "suppress": [
+        "[BPE:¶]",
+        "[BPE:Ŀ]"
+      ]
+    },
+    {
+      "feat": 12,
+      "purity": 1.0,
+      "fires": 143,
+      "context": " لبعضها البعض. القو",
+      "actual_next": "ى",
+      "boost": [
+        "اع",
+        "يمي",
+        "رك",
+        "-"
+      ],
+      "suppress": [
+        " اللهج",
+        " القر"
+      ]
+    },
+    {
+      "feat": 13,
+      "purity": 1.0,
+      "fires": 442,
+      "context": "سابات الرياضية فقط،",
+      "actual_next": " م",
+      "boost": [
+        " و",
+        " ف",
+        " وه",
+        " وت"
+      ],
+      "suppress": [
+        "اع",
+        "اب"
+      ]
+    },
+    {
+      "feat": 25,
+      "purity": 1.0,
+      "fires": 81,
+      "context": " بحسب زيادة الوز",
+      "actual_next": "ن",
+      "boost": [
+        "خص",
+        "رياض",
+        "[BPE:İ]",
+        "[BPE:£]"
+      ],
+      "suppress": [
+        " عن",
+        " العرب"
+      ]
+    },
+    {
+      "feat": 27,
+      "purity": 1.0,
+      "fires": 71,
+      "context": "وسع بين علوم الهند",
+      "actual_next": "سة",
+      "boost": [
+        "سة",
+        "مكن",
+        "بح",
+        "غ"
+      ],
+      "suppress": [
+        "يم",
+        "[BPE:ĠØ]"
+      ]
+    },
+    {
+      "feat": 30,
+      "purity": 1.0,
+      "fires": 266,
+      "context": " ونسبتها إلى بعضها.",
+      "actual_next": " وهي",
+      "boost": [
+        " ب",
+        " في",
+        " م",
+        " من"
+      ],
+      "suppress": [
+        "[BPE:Ŀ]",
+        "[BPE:£]"
+      ]
+    },
+    {
+      "feat": 32,
+      "purity": 1.0,
+      "fires": 461,
+      "context": "تبع. فمثلًا،",
+      "actual_next": " ي",
+      "boost": [
+        "[BPE:ı]",
+        "[BPE:£]",
+        "[BPE:İ]",
+        "[BPE:µ]"
+      ],
+      "suppress": [
+        "ير",
+        "ن"
+      ]
+    },
+    {
+      "feat": 33,
+      "purity": 1.0,
+      "fires": 163,
+      "context": "داد بشكل كبير وحين",
+      "actual_next": "ما",
+      "boost": [
+        "[BPE:Ĳ]",
+        "c",
+        "h",
+        "u"
+      ],
+      "suppress": [
+        "م",
+        "ب"
+      ]
+    },
+    {
+      "feat": 35,
+      "purity": 1.0,
+      "fires": 202,
+      "context": "�يقة للمنهج التج",
+      "actual_next": "ري",
+      "boost": [
+        "ضع",
+        "ح",
+        "أ",
+        "اح"
+      ],
+      "suppress": [
+        " أن",
+        " بها"
+      ]
+    },
+    {
+      "feat": 37,
+      "purity": 1.0,
+      "fires": 225,
+      "context": "تشف وليام رامزي ال�",
+      "actual_next": "[BPE:º]",
+      "boost": [
+        "[BPE:¸]",
+        "[BPE:¢]",
+        "[BPE:¶]",
+        "[BPE:½]"
+      ],
+      "suppress": [
+        "ي",
+        "و"
+      ]
+    },
+    {
+      "feat": 39,
+      "purity": 1.0,
+      "fires": 246,
+      "context": "ها. وتُعنى مجالات",
+      "actual_next": " الت",
+      "boost": [
+        " اللهج",
+        "]",
+        "[BPE:ı]",
+        "[BPE:£]"
+      ],
+      "suppress": [
+        "و",
+        "ق"
+      ]
+    },
+    {
+      "feat": 42,
+      "purity": 1.0,
+      "fires": 81,
+      "context": " مجمل المبيعات. ===",
+      "actual_next": " ال",
+      "boost": [
+        "[BPE:µ]",
+        "[BPE:£]",
+        "[BPE:İ]",
+        "[BPE:ĭ]"
+      ],
+      "suppress": [
+        "د",
+        "ز"
+      ]
+    }
+  ],
+  "mlp_verif_full": {
+    "L0": {
+      "n_neurons": 576,
+      "eval_top_n": 64,
+      "hit5_pct": 9.4,
+      "mean_cos": 0.263
+    },
+    "L1": {
+      "n_neurons": 576,
+      "eval_top_n": 64,
+      "hit5_pct": 12.5,
+      "mean_cos": 0.223
+    },
+    "L2": {
+      "n_neurons": 576,
+      "eval_top_n": 64,
+      "hit5_pct": 21.9,
+      "mean_cos": 0.21
+    },
+    "L3": {
+      "n_neurons": 576,
+      "eval_top_n": 64,
+      "hit5_pct": 7.8,
+      "mean_cos": 0.169
+    }
+  },
+  "lossless_text": {
+    "path": "./weights-forensics-lab\\12_full_text_decompile_1m\\artifacts\\arabic_bpe_1m_FULL_LOSSLESS_TEXT_MODEL.txt",
+    "size_mb": 9.72,
+    "roundtrip": {
+      "val_loss": 3.6529271602630615,
+      "val_ppl": 38.58745255418139,
+      "val_acc": 0.1973470002412796,
+      "top1_agree": 0.9998372197151184,
+      "kl_div": 1.5555857046933852e-08
+    }
+  },
+  "dedup_text": {
+    "path": "./weights-forensics-lab\\12_full_text_decompile_1m\\artifacts\\arabic_bpe_1m_DEDUP10_TEXT_MODEL.txt",
+    "cut_pct": 10,
+    "params": 1115424,
+    "size_mb": 9.18,
+    "roundtrip": {
+      "val_loss": 3.669400453567505,
+      "val_ppl": 39.228379573432726,
+      "val_acc": 0.194091796875,
+      "top1_agree": 0.8798828125,
+      "kl_div": 0.013406979851424694
+    }
+  },
+  "live_generations": [
+    {
+      "prompt": "اللغة العربية هي",
+      "orig_pt": "اللغة العربية هي لغة رسمية. فقد اختلتلتلتها بهذ القرن الثاني (عشر، ولادس، ول",
+      "pure_txt_lossless": "اللغة العربية هي لغة رسمية. فقد اختلتلتلتها بهذ القرن الثاني (عشر، ولادس، ول",
+      "pure_txt_dedup": "اللغة العربية هي اللغة العربية في اللغة العربية في اللغة العربية في اللغة العربية اللغات الأخرى، ولذلك فاللغات الأخرى، ولغات الأخرى، ولغات الأ",
+      "exact_text_match": true
+    },
+    {
+      "prompt": "تنتمي اللغة العربية إلى",
+      "orig_pt": "تنتمي اللغة العربية إلى اللغة العربية في اللغة العربية في اللغة العربية، فاللبجدية العربية، وكان أصحى، ولذلك يُعلذلك بلذلك",
+      "pure_txt_lossless": "تنتمي اللغة العربية إلى اللغة العربية في اللغة العربية في اللغة العربية في اللغة العربية، ولمدها اللغات الأخرى، ولغات العامية، ولغات العامية، و",
+      "pure_txt_dedup": "تنتمي اللغة العربية إلى اللغة العربية في اللغة العربية في اللغة العربية في اللغة العربية، وكان أخرى اللغة العربية في اللغة العربية في اللغة العربية في اللغة العربية في اللغة العربية العربية في اللغة العربية العربية",
+      "exact_text_match": false
+    },
+    {
+      "prompt": "في العلوم الطبيعية والفلسفة",
+      "orig_pt": "في العلوم الطبيعية والفلسفة، وفضلافات البحة، وفضل والفة، وفعلم يقلهدا، وفعراء",
+      "pure_txt_lossless": "في العلوم الطبيعية والفلسفة، وفضلافات البحة، وفضل والفة، وفعلم يقلهدا، وفعراء",
+      "pure_txt_dedup": "في العلوم الطبيعية والفلسفة، وفلسفة، وحلسفة، وحلدا، وحلدا، وحوهذا يقول",
+      "exact_text_match": true
+    }
+  ],
+  "elapsed_sec": 36.9
+}

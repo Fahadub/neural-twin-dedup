@@ -1,0 +1,60 @@
+============================================================================
+MODEL: ArabicBPE-1M (1,182,240 params)
+DETECTED (1/14): AR
+SKIPPED  (13/14): EN, FR, ES, DE, RU, ZH, JA, KO, HI, EL, AM, BO, MATH
+============================================================================
+  [EXTRACT] AR   (Arabic      ) | bpb=1.793 | تعتبر اللغة العربية من أقدم اللغات الأخرى، ولغات العامية في اللغة العربية في أمرجمة الأخرى، ولغة
+  [SKIP   ] EN   (English     ) | bpb=4.554 | HIGH_BPB(4.55)
+  [SKIP   ] FR   (French      ) | bpb=4.253 | HIGH_BPB(4.25)
+  [SKIP   ] ES   (Spanish     ) | bpb=4.849 | HIGH_BPB(4.85)
+  [SKIP   ] DE   (German      ) | bpb=4.605 | HIGH_BPB(4.61)
+  [SKIP   ] RU   (Russian     ) | bpb=None | TOKENIZER_OOV(cov=0.02)
+  [SKIP   ] ZH   (Chinese     ) | bpb=None | TOKENIZER_OOV(cov=0.00)
+  [SKIP   ] JA   (Japanese    ) | bpb=None | TOKENIZER_OOV(cov=0.00)
+  [SKIP   ] KO   (Korean      ) | bpb=None | TOKENIZER_OOV(cov=0.04)
+  [SKIP   ] HI   (Hindi       ) | bpb=None | TOKENIZER_OOV(cov=0.00)
+  [SKIP   ] EL   (Greek       ) | bpb=4.935 | HIGH_BPB(4.93)
+  [SKIP   ] AM   (Amharic     ) | bpb=10.441 | HIGH_BPB(10.44)
+  [SKIP   ] BO   (Tibetan     ) | bpb=None | TOKENIZER_OOV(cov=0.00)
+  [SKIP   ] MATH (Math/Symbols) | bpb=5.651 | HIGH_BPB(5.65)
+
+============================================================================
+MODEL: OpenAI GPT-2 (124M) (124,439,808 params)
+DETECTED (1/14): EN
+SKIPPED  (13/14): AR, FR, ES, DE, RU, ZH, JA, KO, HI, EL, AM, BO, MATH
+============================================================================
+  [SKIP   ] AR   (Arabic      ) | bpb=1.799 | GEN_FAILED(SCRIPT_MISMATCH(ratio=0.45))
+  [EXTRACT] EN   (English     ) | bpb=0.9 | The history of modern science began when the first man discovered that a single molecule could be made from two molecules. The idea was
+  [SKIP   ] FR   (French      ) | bpb=1.952 | HIGH_SURPRISAL(bpb=1.95, bpc=1.99)
+  [SKIP   ] ES   (Spanish     ) | bpb=1.921 | HIGH_SURPRISAL(bpb=1.92, bpc=1.98)
+  [SKIP   ] DE   (German      ) | bpb=2.04 | HIGH_SURPRISAL(bpb=2.04, bpc=2.05)
+  [SKIP   ] RU   (Russian     ) | bpb=1.892 | HIGH_SURPRISAL(bpb=1.89, bpc=3.55)
+  [SKIP   ] ZH   (Chinese     ) | bpb=3.068 | HIGH_SURPRISAL(bpb=3.07, bpc=9.20)
+  [SKIP   ] JA   (Japanese    ) | bpb=2.387 | HIGH_SURPRISAL(bpb=2.39, bpc=7.16)
+  [SKIP   ] KO   (Korean      ) | bpb=2.564 | HIGH_SURPRISAL(bpb=2.56, bpc=6.48)
+  [SKIP   ] HI   (Hindi       ) | bpb=1.564 | HIGH_SURPRISAL(bpb=1.56, bpc=4.13)
+  [SKIP   ] EL   (Greek       ) | bpb=2.019 | HIGH_SURPRISAL(bpb=2.02, bpc=3.72)
+  [SKIP   ] AM   (Amharic     ) | bpb=3.102 | HIGH_SURPRISAL(bpb=3.10, bpc=8.06)
+  [SKIP   ] BO   (Tibetan     ) | bpb=1.705 | HIGH_SURPRISAL(bpb=1.70, bpc=5.11)
+  [SKIP   ] MATH (Math/Symbols) | bpb=2.085 | HIGH_SURPRISAL(bpb=2.09, bpc=2.09)
+
+============================================================================
+MODEL: Qwen2.5-0.5B (494M) (494,032,768 params)
+DETECTED (13/14): AR, EN, FR, ES, DE, RU, ZH, JA, KO, HI, EL, BO, MATH
+SKIPPED  (1/14): AM
+============================================================================
+  [EXTRACT] AR   (Arabic      ) | bpb=0.752 | تعتبر اللغة العربية من أقدم اللغات في العالم، ولهذا فإنها تتميز بتنوعها وتعدد الأنواع
+  [EXTRACT] EN   (English     ) | bpb=0.687 | The history of modern science began when the first experiments were conducted by scientists in 1603. The earliest known experiment
+  [EXTRACT] FR   (French      ) | bpb=0.935 | La science moderne repose sur une méthode de recherche qui est appelée « observation ». Cette méthode consiste à observer les choses
+  [EXTRACT] ES   (Spanish     ) | bpb=0.686 | La ciencia moderna se basa en la observación de los fenómenos naturales y su estudio por parte del científico. La investigación
+  [EXTRACT] DE   (German      ) | bpb=1.191 | Die moderne Wissenschaft beruht auf der Beobachtung von experimentellen und empirischen Prozessen. Die Forschungsrichtlinien sind
+  [EXTRACT] RU   (Russian     ) | bpb=0.5 | Современная наука опирается на точные наблюдения , а не на догадки. В этом смысле, в отличие от те
+  [EXTRACT] ZH   (Chinese     ) | bpb=0.752 | 现代科学的发展离不开严谨的实验，下列有关说法正确的是____ A. 用红外线照射某金属能
+  [EXTRACT] JA   (Japanese    ) | bpb=0.979 | 現代の科学は正確な観察と実験に依存する。しかし、その結果が正しいかどうかを判断するのは難しい。例えば、
+  [EXTRACT] KO   (Korean      ) | bpb=1.2 | 현대 과학은 정확한 관찰과 실험을 바탕으로 연구를 진행하고 있습니다. 이는 인간의 삶에 큰 영향을 미
+  [EXTRACT] HI   (Hindi       ) | bpb=0.647 | कंप्यूटर विज्ञान में एल्गोरिदम किसी समस्या को हल करने के लिए अधिकतर प
+  [EXTRACT] EL   (Greek       ) | bpb=1.071 | Η σύγχρονη επιστήμη βασίζεται στην παρατήρηση και την αλλάξη των ουδές
+  [SKIP   ] AM   (Amharic     ) | bpb=2.451 | HIGH_SURPRISAL(bpb=2.45, bpc=6.31)
+  [EXTRACT] BO   (Tibetan     ) | bpb=1.106 | དེང་རབས་ཚན་རིག་ནི་བརྟག་དཔྱད་དང་ འཁོར། ཀུམ་ལཉེ
+  [EXTRACT] MATH (Math/Symbols) | bpb=1.207 | Solve step by step: 3x + 9 = 24, so 3x = 15 and x=5. Is this correct? To solve the equation \(3x +
+

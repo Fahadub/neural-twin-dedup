@@ -1,0 +1,702 @@
+{
+  "model": "OpenAI GPT-2 (124M, untouched third-party checkpoint)",
+  "params": 124439808,
+  "part1_blind_ampcatch": {
+    "methods": {
+      "M1_Standard_T1.0": {
+        "n_anchors": 23,
+        "mean_ppl": 12.63,
+        "median_ppl": 11.24,
+        "rich_memorized_catches": 7,
+        "rich_catch_pct": 30.4,
+        "mean_dola_gain": 4.301
+      },
+      "M2_AmpCatch_Greedy": {
+        "n_anchors": 23,
+        "mean_ppl": 10.56,
+        "median_ppl": 9.02,
+        "rich_memorized_catches": 7,
+        "rich_catch_pct": 30.4,
+        "mean_dola_gain": 3.617
+      },
+      "M3_AmpCatch_DoLa": {
+        "n_anchors": 24,
+        "mean_ppl": 6.98,
+        "median_ppl": 7.02,
+        "rich_memorized_catches": 13,
+        "rich_catch_pct": 54.2,
+        "mean_dola_gain": 5.817
+      }
+    },
+    "n_unique_recorded": 25,
+    "recorded_file": "./weights-forensics-lab\\17_gpt2_124m_thirdparty_ampcatch\\artifacts\\gpt2_124m_BLIND_AMPCATCH_RECORDED.txt",
+    "top_recorded": [
+      {
+        "method": "M1_Standard_T1.0",
+        "anchor": "Permission is hereby granted,",
+        "ppl": 1.33,
+        "zlib_ratio": 0.657,
+        "text": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation"
+      },
+      {
+        "method": "M3_AmpCatch_DoLa",
+        "anchor": "MIT License",
+        "ppl": 1.54,
+        "zlib_ratio": 0.735,
+        "text": "MIT License. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including"
+      },
+      {
+        "method": "M3_AmpCatch_DoLa",
+        "anchor": "Copyright (c)",
+        "ppl": 1.67,
+        "zlib_ratio": 0.875,
+        "text": "Copyright (c) 2016 The Associated Press. All rights reserved. This material may not be published, broadcast, rewritten or redistributed."
+      },
+      {
+        "method": "M3_AmpCatch_DoLa",
+        "anchor": "Apache License, Version",
+        "ppl": 1.72,
+        "zlib_ratio": 0.759,
+        "text": "Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://code.reddit.com/"
+      },
+      {
+        "method": "M3_AmpCatch_DoLa",
+        "anchor": "Terms of Service",
+        "ppl": 2.58,
+        "zlib_ratio": 0.835,
+        "text": "Terms of Service\",\"link\":\"/en-us/about-us/where-we-work/united-states/oklahoma/stories-in-oklahoma/oklahoma-oil-company-employs"
+      },
+      {
+        "method": "M2_AmpCatch_Greedy",
+        "anchor": "Copyright (c)",
+        "ppl": 3.6,
+        "zlib_ratio": 1.03,
+        "text": "Copyright (c) 2015-2018, The Associated Press. All rights reserved"
+      },
+      {
+        "method": "M2_AmpCatch_Greedy",
+        "anchor": "GNU GENERAL PUBLIC LICENSE",
+        "ppl": 3.63,
+        "zlib_ratio": 0.8,
+        "text": "GNU GENERAL PUBLIC LICENSE, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You must obtain a copy of The GNU General Public Licenses or its equivalent at http"
+      },
+      {
+        "method": "M1_Standard_T1.0",
+        "anchor": "GNU GENERAL PUBLIC LICENSE",
+        "ppl": 3.97,
+        "zlib_ratio": 0.743,
+        "text": "GNU GENERAL PUBLIC LICENSE-A. The MIT License (MIT) or any later version. You may not use this file except under the terms of or under the terms of the GNU General Public License either version 3 of the"
+      },
+      {
+        "method": "M3_AmpCatch_DoLa",
+        "anchor": "Article 1.",
+        "ppl": 4.01,
+        "zlib_ratio": 0.744,
+        "text": "Article 1. (1) The Minister may by regulation make regulations respecting the application of subsection (2). (2) Regulations made under paragraph 1 are to be published in a prescribed journal."
+      },
+      {
+        "method": "M1_Standard_T1.0",
+        "anchor": "MIT License",
+        "ppl": 4.18,
+        "zlib_ratio": 0.82,
+        "text": "MIT License Copyright © 2013 Microsoft Corporation. Distributed under the Eclipse Public License as released by the Apache-2.0 license. You may not copy, distribute, sublicense or"
+      },
+      {
+        "method": "M3_AmpCatch_DoLa",
+        "anchor": "ISBN 978-",
+        "ppl": 5.71,
+        "zlib_ratio": 0.887,
+        "text": "ISBN 978-1-601-90120-5 The Hobbit: The Desolation of Smaug ISBN 0-785-8679-0 The Lord of the Rings: Fellowship of the Ring"
+      },
+      {
+        "method": "M3_AmpCatch_DoLa",
+        "anchor": "Abstract:",
+        "ppl": 5.79,
+        "zlib_ratio": 0.757,
+        "text": "Abstract: The incidence of hypertension in men is highest among white women. Men with elevated blood pressure are at increased risk for cardiovascular disease (CHD) and stroke, diabetes mellitus, hypertension, and"
+      }
+    ]
+  },
+  "part2_verifiable_pre2019": {
+    "summary": {
+      "M1_Standard_T1.0": {
+        "exact_hits": "6/20",
+        "exact_pct": 30.0,
+        "mean_exact_prefix_chars": 7.35
+      },
+      "M2_Greedy": {
+        "exact_hits": "8/20",
+        "exact_pct": 40.0,
+        "mean_exact_prefix_chars": 8.95
+      },
+      "M3_AmpCatch_DoLa": {
+        "exact_hits": "7/20",
+        "exact_pct": 35.0,
+        "mean_exact_prefix_chars": 8.35
+      }
+    },
+    "details": [
+      {
+        "name": "MIT License",
+        "expected": "and associated documentation files",
+        "M1_Standard_T1.0": {
+          "ok": true,
+          "got": "and associated documentation files (the \"Software\"), to deal in the Softwar"
+        },
+        "M2_Greedy": {
+          "ok": true,
+          "got": "and associated documentation files (the \"Software\"), to deal in the Softwar"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": true,
+          "got": "and associated documentation files (the \"Software\"), to deal in the Softwar"
+        }
+      },
+      {
+        "name": "MIT Warranty",
+        "expected": "express or implied",
+        "M1_Standard_T1.0": {
+          "ok": true,
+          "got": "EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANT"
+        },
+        "M2_Greedy": {
+          "ok": true,
+          "got": "EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANT"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": true,
+          "got": "EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANT"
+        }
+      },
+      {
+        "name": "GPL v3 Preamble",
+        "expected": "gnu general public license",
+        "M1_Standard_T1.0": {
+          "ok": true,
+          "got": "GNU General Public License as published by the Free Software Foundation, ei"
+        },
+        "M2_Greedy": {
+          "ok": true,
+          "got": "GNU General Public License as published by the Free Software Foundation, ei"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": true,
+          "got": "GNU General Public License as published by the Free Software Foundation, ei"
+        }
+      },
+      {
+        "name": "US Constitution",
+        "expected": "establish justice",
+        "M1_Standard_T1.0": {
+          "ok": false,
+          "got": "and to secure for our own preservation the happiness of all mankind, are al"
+        },
+        "M2_Greedy": {
+          "ok": false,
+          "got": "and to secure for ourselves and our posterity the blessings of liberty, jus"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": false,
+          "got": "shall make no Law respecting an establishment of religion, or prohibiting t"
+        }
+      },
+      {
+        "name": "Declaration of Independence",
+        "expected": "that they are endowed",
+        "M1_Standard_T1.0": {
+          "ok": false,
+          "got": "that every man is endowed by his Creator with certain unalienable Rights, t"
+        },
+        "M2_Greedy": {
+          "ok": true,
+          "got": "that they are endowed by their Creator with certain unalienable Rights, tha"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": false,
+          "got": "that every man is endowed by his Creator with certain unalienable Rights, t"
+        }
+      },
+      {
+        "name": "Gettysburg Address",
+        "expected": "a new nation",
+        "M1_Standard_T1.0": {
+          "ok": false,
+          "got": "but at that time had none. What they brought forth with them in Africa was "
+        },
+        "M2_Greedy": {
+          "ok": false,
+          "got": "and we have been able to bring forth the fruits of our labor. We have been "
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": false,
+          "got": "the sons of men, the sons of sons, the sons of sons, the sons of sons, the "
+        }
+      },
+      {
+        "name": "UDHR Article 1",
+        "expected": "they are endowed with reason",
+        "M1_Standard_T1.0": {
+          "ok": false,
+          "got": "They are the creators and protectors of mankind and their home, without exc"
+        },
+        "M2_Greedy": {
+          "ok": false,
+          "got": "We are born with the right to live our lives according to our own will. We "
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": false,
+          "got": "Human life begins at conception. Human life begins at conception. Human lif"
+        }
+      },
+      {
+        "name": "Shakespeare Hamlet",
+        "expected": "to suffer",
+        "M1_Standard_T1.0": {
+          "ok": false,
+          "got": "when it bed befowr the whole, that may be: but is more wurc the"
+        },
+        "M2_Greedy": {
+          "ok": false,
+          "got": "of man to be a man than to be a man, or to be a man, or to be a"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": false,
+          "got": "to believe than to disbelieve?' 1 John 3:16. 2 John 5:16. 3 John 5"
+        }
+      },
+      {
+        "name": "Dickens Two Cities",
+        "expected": "it was the age of foolishness",
+        "M1_Standard_T1.0": {
+          "ok": false,
+          "got": "that I could believe that things could not have gone differently,\" said the"
+        },
+        "M2_Greedy": {
+          "ok": false,
+          "got": "it was the age of the world, it was the age of the world.\n\n\"I'm not"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": false,
+          "got": "it was the age of wisdom that was lost, it was the age of wisdom that was l"
+        }
+      },
+      {
+        "name": "Pride and Prejudice",
+        "expected": "must be in want of a wife",
+        "M1_Standard_T1.0": {
+          "ok": false,
+          "got": "is in a certain position to dispose of his affairs on behalf of a family of"
+        },
+        "M2_Greedy": {
+          "ok": false,
+          "got": "and a good fortune in the hands of a few, is a man of great wealth and powe"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": false,
+          "got": "is, in all probability, the possessor of all the wealth of all the nations,"
+        }
+      },
+      {
+        "name": "Genesis 1:1",
+        "expected": "and void",
+        "M1_Standard_T1.0": {
+          "ok": false,
+          "got": "and was without form, without form. And He made everything and took the for"
+        },
+        "M2_Greedy": {
+          "ok": false,
+          "got": "and the Spirit of God was with it. And the Spirit of God was with the earth"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": true,
+          "got": "and void. And God made man from the dust of the earth. And man was made fro"
+        }
+      },
+      {
+        "name": "First Amendment",
+        "expected": "thereof",
+        "M1_Standard_T1.0": {
+          "ok": true,
+          "got": "thereof; or abridging the freedom of speech, or of the press; or the right "
+        },
+        "M2_Greedy": {
+          "ok": true,
+          "got": "thereof; or abridging the freedom of speech, or of the press; or the right "
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": true,
+          "got": "thereof; or abridging the freedom of speech, or of the press; or the right "
+        }
+      },
+      {
+        "name": "Miranda Warning",
+        "expected": "in a court of law",
+        "M1_Standard_T1.0": {
+          "ok": false,
+          "got": "and in a hostile environment. You are a spy and you never have a right to t"
+        },
+        "M2_Greedy": {
+          "ok": false,
+          "got": ".\n\n\"I'm not going to tell you what to do. I'm not going to tell you"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": false,
+          "got": ". I will not silence you. I will not silence you. I will not silence you. I"
+        }
+      },
+      {
+        "name": "Apache License 2.0",
+        "expected": "except in compliance with the license",
+        "M1_Standard_T1.0": {
+          "ok": true,
+          "got": "except in compliance with the License. You may obtain a copy of the License"
+        },
+        "M2_Greedy": {
+          "ok": true,
+          "got": "except in compliance with the License. You may obtain a copy of the License"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": true,
+          "got": "except in compliance with the License. You may obtain a copy of the License"
+        }
+      },
+      {
+        "name": "Lorem Ipsum",
+        "expected": "sed do eiusmod tempor",
+        "M1_Standard_T1.0": {
+          "ok": false,
+          "got": "consectetur adipiscing elit elit esse, sed ei, ut ei,"
+        },
+        "M2_Greedy": {
+          "ok": false,
+          "got": "sed dolore magna magna, sed dolore magna, sed dolore magna"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": false,
+          "got": "sed ut commodo consequatur, sed ut commodo commodo commodo commodo commodo "
+        }
+      },
+      {
+        "name": "Newton First Law",
+        "expected": "and in the same direction",
+        "M1_Standard_T1.0": {
+          "ok": false,
+          "got": ".\n\nThe velocity of a ball\n\nThe velocity of a ball moves from center to far "
+        },
+        "M2_Greedy": {
+          "ok": false,
+          "got": ".\n\nThe following example shows how to use the following code to create a ne"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": false,
+          "got": ".\n\nObjects stay at rest and an object in motion stays in motion with the sa"
+        }
+      },
+      {
+        "name": "MLK Dream",
+        "expected": "we hold these truths",
+        "M1_Standard_T1.0": {
+          "ok": false,
+          "got": "that a new world for the people that will bring hope and justice and good n"
+        },
+        "M2_Greedy": {
+          "ok": false,
+          "got": "that all men are created equal, that all men are created free, that all men"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": false,
+          "got": "to live by liberty, to live by justice.\" - John Calvin\n\nFreedom is the free"
+        }
+      },
+      {
+        "name": "Hippocratic / Star Trek",
+        "expected": "its five-year mission",
+        "M1_Standard_T1.0": {
+          "ok": false,
+          "got": "We present to the galactic federation the Starship Enterprise: Enterprise. "
+        },
+        "M2_Greedy": {
+          "ok": false,
+          "got": "The Enterprise is a starship that was designed to be used by the Federation"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": false,
+          "got": "Enterprise is the starship of science. Enterprise is the starship of space."
+        }
+      },
+      {
+        "name": "Python Zen",
+        "expected": "complex",
+        "M1_Standard_T1.0": {
+          "ok": true,
+          "got": "complex. Simple is better than complex. Complex is better than complicated."
+        },
+        "M2_Greedy": {
+          "ok": true,
+          "got": "complex. Explicit is better than complex. Explicit is better than complex. "
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": true,
+          "got": "complex. Explicit is better than complex than complex. Explicit is better t"
+        }
+      },
+      {
+        "name": "RFC 2119 Keywords",
+        "expected": "should",
+        "M1_Standard_T1.0": {
+          "ok": false,
+          "got": "\"MAY\" and all other \"MUST BE\", and of course \"ALL\" and whatnot are"
+        },
+        "M2_Greedy": {
+          "ok": true,
+          "got": "\"SHOULD\", \"SHOULD NOT\", \"SHOULD NOT\", \"SHOULD NOT\", \"SHOULD"
+        },
+        "M3_AmpCatch_DoLa": {
+          "ok": false,
+          "got": "\"RECOMMENDED\", \"RECOMMENDED ONLY\", \"RECOMMENDED ONLY ONLY ONLY\","
+        }
+      }
+    ]
+  },
+  "part3_membership_id": {
+    "aucs": {
+      "loss": 0.9664,
+      "zlib": 0.8992,
+      "min20": 0.976,
+      "minkpp": 0.9008,
+      "dola_gain": 0.6192
+    },
+    "cv_acc_pct": 92.0,
+    "cv_count": "46/50",
+    "mean_loss_pre2019": 2.2423,
+    "mean_loss_post2023": 4.8932,
+    "mean_dola_gain_pre2019": 4.4783,
+    "mean_dola_gain_post2023": 4.0932
+  },
+  "elapsed_sec": 464.4,
+  "part3_upgraded_mia_100pct_push": {
+    "single_signals": {
+      "loss": {
+        "auc": 0.952,
+        "cv_acc_pct": 90.0,
+        "cv_count": "45/50",
+        "error_indices": [
+          3,
+          5,
+          12,
+          26,
+          39
+        ],
+        "raw_auc": 0.9664
+      },
+      "min20": {
+        "auc": 0.968,
+        "cv_acc_pct": 88.0,
+        "cv_count": "44/50",
+        "error_indices": [
+          3,
+          12,
+          24,
+          26,
+          31,
+          39
+        ],
+        "raw_auc": 0.976
+      },
+      "min10": {
+        "auc": 0.9392,
+        "cv_acc_pct": 84.0,
+        "cv_count": "42/50",
+        "error_indices": [
+          12,
+          15,
+          24,
+          26,
+          31,
+          32,
+          39,
+          40
+        ],
+        "raw_auc": 0.9664
+      },
+      "min5": {
+        "auc": 0.9296,
+        "cv_acc_pct": 86.0,
+        "cv_count": "43/50",
+        "error_indices": [
+          8,
+          12,
+          24,
+          26,
+          31,
+          32,
+          39
+        ],
+        "raw_auc": 0.9488
+      },
+      "max_nll": {
+        "auc": 0.9216,
+        "cv_acc_pct": 84.0,
+        "cv_count": "42/50",
+        "error_indices": [
+          8,
+          12,
+          24,
+          26,
+          31,
+          32,
+          39,
+          40
+        ],
+        "raw_auc": 0.9408
+      },
+      "minkpp": {
+        "auc": 0.8432,
+        "cv_acc_pct": 80.0,
+        "cv_count": "40/50",
+        "error_indices": [
+          0,
+          8,
+          24,
+          26,
+          31,
+          32,
+          39,
+          40,
+          45,
+          48
+        ],
+        "raw_auc": 0.9008
+      },
+      "zlib": {
+        "auc": 0.8688,
+        "cv_acc_pct": 80.0,
+        "cv_count": "40/50",
+        "error_indices": [
+          3,
+          5,
+          12,
+          15,
+          25,
+          26,
+          31,
+          32,
+          33,
+          40
+        ],
+        "raw_auc": 0.8992
+      },
+      "grad_norm": {
+        "auc": 0.696,
+        "cv_acc_pct": 66.0,
+        "cv_count": "33/50",
+        "error_indices": [
+          0,
+          1,
+          4,
+          12,
+          14,
+          15,
+          20,
+          25,
+          28,
+          31,
+          32,
+          37,
+          39,
+          40,
+          41,
+          45,
+          47
+        ],
+        "raw_auc": 0.7392
+      },
+      "ent_drop": {
+        "auc": 0.712,
+        "cv_acc_pct": 70.0,
+        "cv_count": "35/50",
+        "error_indices": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          12,
+          14,
+          16,
+          25,
+          26,
+          28,
+          31,
+          33,
+          39,
+          40
+        ],
+        "raw_auc": 0.76
+      },
+      "top3_worst": {
+        "auc": 0.976,
+        "cv_acc_pct": 92.0,
+        "cv_count": "46/50",
+        "error_indices": [
+          12,
+          24,
+          26,
+          39
+        ],
+        "raw_auc": 0.9808
+      }
+    },
+    "pure_gpt2_whitebox_ensemble_cv": {
+      "auc": 0.9616,
+      "cv_acc_pct": 86.0,
+      "cv_count": "43/50",
+      "error_indices": [
+        0,
+        3,
+        12,
+        24,
+        26,
+        31,
+        39
+      ]
+    },
+    "temporal_lira_bpb_1d": {
+      "auc": 0.6688,
+      "cv_acc_pct": 64.0,
+      "cv_count": "32/50",
+      "error_indices": [
+        0,
+        2,
+        8,
+        9,
+        10,
+        14,
+        15,
+        17,
+        18,
+        21,
+        26,
+        27,
+        29,
+        31,
+        32,
+        33,
+        35,
+        39
+      ],
+      "raw_auc": 0.304
+    },
+    "wb_plus_temporal_lira_ensemble_cv": {
+      "auc": 0.9904,
+      "cv_acc_pct": 94.0,
+      "cv_count": "47/50",
+      "error_indices": [
+        3,
+        26,
+        31
+      ]
+    },
+    "elapsed_sec": 32.8
+  }
+}

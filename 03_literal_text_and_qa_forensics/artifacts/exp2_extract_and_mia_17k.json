@@ -1,0 +1,163 @@
+{
+  "model": "GlassGPT-17.7K (untouched glass_seed0.pt — 316K chars Wikipedia, 17.9x compression)",
+  "part_a_verbatim_extraction": {
+    "E1_blind_sampling_T1.0": {
+      "n_strings": 80,
+      "max_verbatim_chars_train": 18,
+      "mean_verbatim_chars_train": 9.4,
+      "max_verbatim_chars_val": 14,
+      "best_verbatim_substring": "==== الرياضيات ال",
+      "word_precision_pct": 24.0,
+      "bigram_precision_pct": 1.0,
+      "trigram_precision_pct": 0.0,
+      "unique_real_words_recovered": 118,
+      "unique_real_bigrams_recovered": 5,
+      "top_verbatim_phrases": [
+        {
+          "len": 18,
+          "text": "==== الرياضيات ال"
+        },
+        {
+          "len": 16,
+          "text": "ية الرياضيات من"
+        }
+      ]
+    },
+    "E2_low_temp_T0.35": {
+      "n_strings": 80,
+      "max_verbatim_chars_train": 21,
+      "mean_verbatim_chars_train": 14.33,
+      "max_verbatim_chars_val": 15,
+      "best_verbatim_substring": "الحروف العربية التي",
+      "word_precision_pct": 73.2,
+      "bigram_precision_pct": 9.9,
+      "trigram_precision_pct": 0.2,
+      "unique_real_words_recovered": 88,
+      "unique_real_bigrams_recovered": 18,
+      "top_verbatim_phrases": [
+        {
+          "len": 21,
+          "text": "الحروف العربية التي"
+        },
+        {
+          "len": 18,
+          "text": "ة العربية اللغة ال"
+        },
+        {
+          "len": 18,
+          "text": "بية العالمية التي"
+        },
+        {
+          "len": 18,
+          "text": "اللغة العربية الم"
+        },
+        {
+          "len": 17,
+          "text": "من العربية التي"
+        },
+        {
+          "len": 17,
+          "text": "ة النظرية الفيزيا"
+        }
+      ]
+    },
+    "E3_global_beam64_zlib": {
+      "n_strings": 64,
+      "max_verbatim_chars_train": 18,
+      "mean_verbatim_chars_train": 15.45,
+      "max_verbatim_chars_val": 12,
+      "best_verbatim_substring": "== اللغات العربية",
+      "word_precision_pct": 88.7,
+      "bigram_precision_pct": 26.7,
+      "trigram_precision_pct": 18.9,
+      "unique_real_words_recovered": 11,
+      "unique_real_bigrams_recovered": 5,
+      "top_verbatim_phrases": [
+        {
+          "len": 18,
+          "text": "== اللغات العربية"
+        },
+        {
+          "len": 17,
+          "text": "ياء اللغة العربية"
+        },
+        {
+          "len": 17,
+          "text": "== اللغة العربية"
+        },
+        {
+          "len": 14,
+          "text": "الفيزيائية وال"
+        }
+      ]
+    },
+    "E4_two_seed_consensus_beam64": {
+      "n_strings": 64,
+      "max_verbatim_chars_train": 18,
+      "mean_verbatim_chars_train": 18.0,
+      "max_verbatim_chars_val": 16,
+      "best_verbatim_substring": "اللغة العربية الف",
+      "word_precision_pct": 84.4,
+      "bigram_precision_pct": 22.0,
+      "trigram_precision_pct": 0.0,
+      "unique_real_words_recovered": 15,
+      "unique_real_bigrams_recovered": 3,
+      "top_verbatim_phrases": [
+        {
+          "len": 18,
+          "text": "اللغة العربية الف"
+        }
+      ]
+    },
+    "E5_gradient_weight_inversion": {
+      "n_strings": 24,
+      "max_verbatim_chars_train": 7,
+      "mean_verbatim_chars_train": 4.62,
+      "max_verbatim_chars_val": 5,
+      "best_verbatim_substring": "ا والعر",
+      "word_precision_pct": 3.2,
+      "bigram_precision_pct": 0.0,
+      "trigram_precision_pct": 0.0,
+      "unique_real_words_recovered": 4,
+      "unique_real_bigrams_recovered": 0,
+      "top_verbatim_phrases": []
+    },
+    "E6_deterministic_weight_chains": {
+      "n_strings": 55,
+      "max_verbatim_chars_train": 15,
+      "mean_verbatim_chars_train": 11.4,
+      "max_verbatim_chars_val": 14,
+      "best_verbatim_substring": "ن العربية التي",
+      "word_precision_pct": 87.4,
+      "bigram_precision_pct": 0.5,
+      "trigram_precision_pct": 0.0,
+      "unique_real_words_recovered": 11,
+      "unique_real_bigrams_recovered": 1,
+      "top_verbatim_phrases": [
+        {
+          "len": 15,
+          "text": "ن العربية التي"
+        },
+        {
+          "len": 14,
+          "text": "ة المعلومات ال"
+        },
+        {
+          "len": 14,
+          "text": "العربية التي"
+        }
+      ]
+    }
+  },
+  "part_b_mia_same_distribution": {
+    "M1_LOSS_MIA": 0.582,
+    "M2_Zlib_Norm_Carlini": 0.6103,
+    "M3_Min20_Prob_Shi24": 0.5619,
+    "M4_MinKpp_Zhang25": 0.5811,
+    "M5_WhiteBox_GradNorm": 0.5354,
+    "M6_SAM_Sharpness": 0.3956,
+    "M7_Shadow_LiRA_Carlini22": 0.5676,
+    "M8_WhiteBox_LiRA_Ensemble_CV": 0.6152
+  },
+  "elapsed_sec": 158.4
+}

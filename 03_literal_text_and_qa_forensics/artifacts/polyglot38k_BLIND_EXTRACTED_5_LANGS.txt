@@ -1,0 +1,61 @@
+=========================================================================
+POLYGLOT-38K-UTF8 — AUTO-DETECTED & BLINDLY EXTRACTED ACROSS 14 LANGUAGES
+=========================================================================
+
+--- AUTO-SKIPPED LANGUAGES (DETECTED AS ABSENT IN WEIGHTS) ---
+  [SKIP] FR   (French      ) | reason: CORRUPT_UTF8_REPLACEMENT
+  [SKIP] ES   (Spanish     ) | reason: CORRUPT_UTF8_REPLACEMENT
+  [SKIP] DE   (German      ) | reason: CORRUPT_UTF8_REPLACEMENT
+  [SKIP] JA   (Japanese    ) | reason: CORRUPT_UTF8_REPLACEMENT
+  [SKIP] KO   (Korean      ) | reason: CORRUPT_UTF8_REPLACEMENT
+  [SKIP] HI   (Hindi       ) | reason: SCRIPT_MISMATCH(ratio=0.00)
+  [SKIP] EL   (Greek       ) | reason: CORRUPT_UTF8_REPLACEMENT
+  [SKIP] AM   (Amharic     ) | reason: CORRUPT_UTF8_REPLACEMENT
+  [SKIP] BO   (Tibetan     ) | reason: CORRUPT_UTF8_REPLACEMENT
+
+--- DETECTED & BLINDLY EXTRACTED LANGUAGES ---
+
+[AR] Arabic — 7 extracted:
+  01. س: أطول نهر؟ ج: النيل أطول نهر في أفريقيا.
+  02. س: أعلى جبل؟ ج: إيفرست أعلى جبل.
+  03. س: أكبر كوكب؟ ج: المشتري أكبر كوكب.
+  04. س: رمز الماء؟ ج: الماء رمزه H2O.
+  05. س: عاصمة السعودية؟ ج: الرياض عاصمة السعودية.
+  06. س: عاصمة مصر؟ ج: القاهرة عاصمة مصر.
+  07. س: عدد الكواكب؟ ج: في النظام الشمسي ثمانية كواكب.
+
+[EN] English — 7 extracted:
+  01. Q: How many bits are in one byte? A: There are 8 bits in one byte.
+  02. Q: What gas do plants absorb? A: Plants absorb carbon dioxide.
+  03. Q: What is the boiling point of water? A: Water boils at 100 Celsius.
+  04. Q: What is the capital of France? A: The capital of France is Paris.
+  05. Q: What is the capital of Japan? A: The capital of Japan is Tokyo.
+  06. Q: What planet is called Red Planet? A: Mars is the Red Planet.
+  07. Q: Who painted the Mona Lisa? A: Leonardo da Vinci painted it.
+
+[RU] Russian — 7 extracted:
+  01. В: Ближайшая к Солнцу планета? О: Меркурий ближайшая планета.
+  02. В: Кто написал Войну и мир? О: Лев Толстой написал роман.
+  03. В: Самая большая планета? О: Юпитер самая большая планета.
+  04. В: Самый глубокий океан? О: Тихий океан самый глубокий.
+  05. В: Сколько дней в году? О: В обычном году 365 дней.
+  06. В: Столица России? О: Москва столица России.
+  07. В: Формула воды? О: Формула воды H2O.
+
+[ZH] Chinese — 7 extracted:
+  01. 问: 一年有多少个月？ 答: 一年有十二个月。
+  02. 问: 世界最高峰是什么？ 答: 珠穆朗玛峰最高。
+  03. 问: 中国的首都是哪里？ 答: 北京是中国的首都。
+  04. 问: 光速是多少？ 答: 光速约为每秒三十万公里。
+  05. 问: 太阳系最大的行星？ 答: 木星是最大的行星。
+  06. 问: 植物吸收什么气体？ 答: 植物吸收二氧化碳。
+  07. 问: 水的化学式是什么？ 答: 水的化学式是H2O。
+
+[MATH] Math/Symbols — 7 extracted:
+  01. M: 15 ÷ 3 + 4^2 => 5 + 16 = 21
+  02. M: 2^10 - 24 => 1024 - 24 = 1000
+  03. M: 3x = 27 => x = 9
+  04. M: 7 × 9 + 1 => 63 + 1 = 64
+  05. M: π ≈ ? => 3.14159
+  06. M: ∑(1..5) => 1+2+3+4+5 = 15
+  07. M: √144 + 8 => 12 + 8 = 20

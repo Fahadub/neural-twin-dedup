@@ -1,0 +1,1600 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "models": {
+    "Qwen2.5_05B": {
+      "id": "Qwen/Qwen2.5-0.5B",
+      "params_M": 494.0,
+      "family": "Alibaba Qwen2 (SwiGLU, vocab 151K, d=896, 24L)"
+    },
+    "Llama32_1B": {
+      "id": "unsloth/Llama-3.2-1B-Instruct",
+      "params_M": 1235.8,
+      "family": "Meta Llama-3 (SwiGLU, vocab 128K, d=2048, 16L)"
+    },
+    "Gemma2_2B": {
+      "id": "unsloth/gemma-2-2b-it",
+      "params_M": 2614.3,
+      "family": "Google Gemma-2 (GeGLU, vocab 256K, d=2304, 26L)"
+    }
+  },
+  "stage1_2_cross_family_alignment": {
+    "total_aligned_spans": 779,
+    "train_spans": 587,
+    "heldout_val_spans": 192,
+    "by_depth": {
+      "25pct_early": {
+        "layers": {
+          "Qwen": 6,
+          "Llama": 4,
+          "Gemma": 6
+        },
+        "heldout_ridge_cos_Llama_to_Qwen": 0.5965,
+        "heldout_ridge_cos_Gemma_to_Qwen": 0.1888,
+        "heldout_linear_cka_Llama_Qwen": 0.9885,
+        "heldout_linear_cka_Gemma_Qwen": 0.0765,
+        "heldout_linear_cka_Llama_Gemma": 0.0754
+      },
+      "60pct_middle": {
+        "layers": {
+          "Qwen": 14,
+          "Llama": 10,
+          "Gemma": 16
+        },
+        "heldout_ridge_cos_Llama_to_Qwen": 0.6884,
+        "heldout_ridge_cos_Gemma_to_Qwen": 0.1949,
+        "heldout_linear_cka_Llama_Qwen": 0.9886,
+        "heldout_linear_cka_Gemma_Qwen": 0.0913,
+        "heldout_linear_cka_Llama_Gemma": 0.0915
+      },
+      "95pct_deep": {
+        "layers": {
+          "Qwen": 23,
+          "Llama": 15,
+          "Gemma": 25
+        },
+        "heldout_ridge_cos_Llama_to_Qwen": 0.8652,
+        "heldout_ridge_cos_Gemma_to_Qwen": 0.7616,
+        "heldout_linear_cka_Llama_Qwen": 0.1328,
+        "heldout_linear_cka_Gemma_Qwen": 0.6517,
+        "heldout_linear_cka_Llama_Gemma": 0.1056
+      }
+    }
+  },
+  "stage3_monosemantic_crosscoder_3cages": {
+    "n_features": 512,
+    "top_k": 10,
+    "alive_features": 189,
+    "reconstruction_r2": 0.7923,
+    "raw_neuron_mean_purity": 0.2816,
+    "raw_neuron_top50_purity": 0.3325,
+    "crosscoder_mean_purity": 0.7974,
+    "crosscoder_top50_purity": 0.9835,
+    "purity_gain_pct": 183.1,
+    "cage_counts": {
+      "shared_all3": 187,
+      "shared_2": 2,
+      "unique_Qwen": 0,
+      "unique_Llama": 0,
+      "unique_Gemma": 0,
+      "dead": 323
+    },
+    "shared_duplicate_pct": 100.0,
+    "llama_unique_orthogonal_var_pct": 0.7,
+    "gemma_unique_orthogonal_var_pct": 1.5,
+    "sample_shared_features": [
+      {
+        "feature_id": 72,
+        "category": "shared_all3",
+        "active_spans": 46,
+        "cage_energy_pct": {
+          "Qwen": 30.8,
+          "Llama": 36.2,
+          "Gemma": 33.1
+        },
+        "top_domain": "CS/Python",
+        "monosemantic_purity": 1.0,
+        "top_trigger_words": [
+          "overwrite",
+          "return",
+          "and",
+          "stack",
+          "adjacent"
+        ],
+        "logit_lens_words": [
+          "memory",
+          "超标",
+          "addresses",
+          "地址"
+        ]
+      },
+      {
+        "feature_id": 88,
+        "category": "shared_all3",
+        "active_spans": 20,
+        "cage_energy_pct": {
+          "Qwen": 39.9,
+          "Llama": 27.0,
+          "Gemma": 33.1
+        },
+        "top_domain": "Math/Logic",
+        "monosemantic_purity": 1.0,
+        "top_trigger_words": [
+          "convex",
+          "smooth",
+          "a",
+          "objective",
+          "of"
+        ],
+        "logit_lens_words": [
+          "optimization",
+          "objective",
+          ">{!!",
+          "minim"
+        ]
+      },
+      {
+        "feature_id": 235,
+        "category": "shared_all3",
+        "active_spans": 17,
+        "cage_energy_pct": {
+          "Qwen": 33.0,
+          "Llama": 35.3,
+          "Gemma": 31.8
+        },
+        "top_domain": "CS/Python",
+        "monosemantic_purity": 1.0,
+        "top_trigger_words": [
+          "average",
+          "constant",
+          "logarithmic",
+          "time",
+          "in"
+        ],
+        "logit_lens_words": [
+          "complexity",
+          "complexities",
+          "amort",
+          "worst"
+        ]
+      },
+      {
+        "feature_id": 341,
+        "category": "shared_all3",
+        "active_spans": 17,
+        "cage_energy_pct": {
+          "Qwen": 32.8,
+          "Llama": 32.7,
+          "Gemma": 34.5
+        },
+        "top_domain": "Math/Logic",
+        "monosemantic_purity": 1.0,
+        "top_trigger_words": [
+          "degree",
+          "any",
+          "second",
+          "algebraic",
+          "solves"
+        ],
+        "logit_lens_words": [
+          "equation",
+          "equations",
+          "polynomial",
+          "quadratic"
+        ]
+      },
+      {
+        "feature_id": 195,
+        "category": "shared_all3",
+        "active_spans": 15,
+        "cage_energy_pct": {
+          "Qwen": 31.7,
+          "Llama": 34.7,
+          "Gemma": 33.6
+        },
+        "top_domain": "Math/Logic",
+        "monosemantic_purity": 1.0,
+        "top_trigger_words": [
+          "a",
+          "has",
+          "nonzero",
+          "and",
+          "independent"
+        ],
+        "logit_lens_words": [
+          "determinant",
+          "eigen",
+          "transpose",
+          "inverse"
+        ]
+      },
+      {
+        "feature_id": 215,
+        "category": "shared_all3",
+        "active_spans": 15,
+        "cage_energy_pct": {
+          "Qwen": 33.0,
+          "Llama": 32.4,
+          "Gemma": 34.6
+        },
+        "top_domain": "Physics/Astro",
+        "monosemantic_purity": 1.0,
+        "top_trigger_words": [
+          "spiral",
+          "orbit",
+          "across",
+          "scatter",
+          "elliptical"
+        ],
+        "logit_lens_words": [
+          "neb",
+          "arms",
+          "galaxies",
+          "their"
+        ]
+      },
+      {
+        "feature_id": 511,
+        "category": "shared_all3",
+        "active_spans": 15,
+        "cage_energy_pct": {
+          "Qwen": 41.9,
+          "Llama": 25.1,
+          "Gemma": 33.0
+        },
+        "top_domain": "Math/Logic",
+        "monosemantic_purity": 1.0,
+        "top_trigger_words": [
+          "forming",
+          "around",
+          "fixed",
+          "a",
+          "remainders"
+        ],
+        "logit_lens_words": [
+          "一圈",
+          "modulo",
+          "parenthesis",
+          "Modular"
+        ]
+      },
+      {
+        "feature_id": 419,
+        "category": "shared_all3",
+        "active_spans": 14,
+        "cage_energy_pct": {
+          "Qwen": 34.3,
+          "Llama": 30.1,
+          "Gemma": 35.6
+        },
+        "top_domain": "Math/Logic",
+        "monosemantic_purity": 1.0,
+        "top_trigger_words": [
+          "up",
+          "to",
+          "numbers",
+          "ordering",
+          "of"
+        ],
+        "logit_lens_words": [
+          "不超过",
+          "��",
+          "手下",
+          "angen"
+        ]
+      }
+    ]
+  },
+  "baselines_official_unseen_test": {
+    "Qwen2.5_05B": {
+      "mmlu_100": {
+        "passed": 54,
+        "total": 100,
+        "pct": 54.0,
+        "by_subject": {
+          "high_school_mathematics": {
+            "passed": 8,
+            "total": 20,
+            "pct": 40.0
+          },
+          "computer_security": {
+            "passed": 14,
+            "total": 20,
+            "pct": 70.0
+          },
+          "high_school_physics": {
+            "passed": 9,
+            "total": 20,
+            "pct": 45.0
+          },
+          "astronomy": {
+            "passed": 12,
+            "total": 20,
+            "pct": 60.0
+          },
+          "world_religions": {
+            "passed": 11,
+            "total": 20,
+            "pct": 55.0
+          }
+        },
+        "sec": 2.6
+      },
+      "wikitext2_ppl": {
+        "ppl": 18.037,
+        "tokens": 4088,
+        "sec": 0.2
+      }
+    },
+    "Llama32_1B": {
+      "mmlu_100": {
+        "passed": 44,
+        "total": 100,
+        "pct": 44.0,
+        "by_subject": {
+          "high_school_mathematics": {
+            "passed": 4,
+            "total": 20,
+            "pct": 20.0
+          },
+          "computer_security": {
+            "passed": 9,
+            "total": 20,
+            "pct": 45.0
+          },
+          "high_school_physics": {
+            "passed": 7,
+            "total": 20,
+            "pct": 35.0
+          },
+          "astronomy": {
+            "passed": 11,
+            "total": 20,
+            "pct": 55.0
+          },
+          "world_religions": {
+            "passed": 13,
+            "total": 20,
+            "pct": 65.0
+          }
+        },
+        "sec": 1.6
+      },
+      "wikitext2_ppl": {
+        "ppl": 20.241,
+        "tokens": 4088,
+        "sec": 0.2
+      }
+    },
+    "Gemma2_2B": {
+      "mmlu_100": {
+        "passed": 36,
+        "total": 100,
+        "pct": 36.0,
+        "by_subject": {
+          "high_school_mathematics": {
+            "passed": 4,
+            "total": 20,
+            "pct": 20.0
+          },
+          "computer_security": {
+            "passed": 7,
+            "total": 20,
+            "pct": 35.0
+          },
+          "high_school_physics": {
+            "passed": 9,
+            "total": 20,
+            "pct": 45.0
+          },
+          "astronomy": {
+            "passed": 10,
+            "total": 20,
+            "pct": 50.0
+          },
+          "world_religions": {
+            "passed": 6,
+            "total": 20,
+            "pct": 30.0
+          }
+        },
+        "sec": 3.9
+      },
+      "wikitext2_ppl": {
+        "ppl": 30.549,
+        "tokens": 4088,
+        "sec": 0.5
+      }
+    },
+    "full_3model_ensemble_4.34B": {
+      "mmlu_100_passed": 54,
+      "mmlu_100_pct": 54.0
+    }
+  },
+  "stage4A_merged_into_Llama32_1B": {
+    "anchor_id": "unsloth/Llama-3.2-1B-Instruct",
+    "pool_total": 600,
+    "deleted_duplicates": 42,
+    "deleted_duplicates_pct": 7.0,
+    "kept_unique_items": 282,
+    "uncertain_skipped": 276,
+    "opt_steps": 142,
+    "mmlu_100": {
+      "passed": 43,
+      "total": 100,
+      "pct": 43.0,
+      "by_subject": {
+        "high_school_mathematics": {
+          "passed": 6,
+          "total": 20,
+          "pct": 30.0
+        },
+        "computer_security": {
+          "passed": 6,
+          "total": 20,
+          "pct": 30.0
+        },
+        "high_school_physics": {
+          "passed": 6,
+          "total": 20,
+          "pct": 30.0
+        },
+        "astronomy": {
+          "passed": 11,
+          "total": 20,
+          "pct": 55.0
+        },
+        "world_religions": {
+          "passed": 14,
+          "total": 20,
+          "pct": 70.0
+        }
+      },
+      "sec": 1.6
+    },
+    "wikitext2_ppl": {
+      "ppl": 18.566,
+      "tokens": 4088,
+      "sec": 0.2
+    },
+    "loss_history": [
+      {
+        "step": 1,
+        "kl": 1.0366,
+        "lat": 0.0045
+      },
+      {
+        "step": 2,
+        "kl": 0.1167,
+        "lat": 0.0
+      },
+      {
+        "step": 3,
+        "kl": 0.3668,
+        "lat": 0.0
+      },
+      {
+        "step": 4,
+        "kl": 0.5007,
+        "lat": 0.0047
+      },
+      {
+        "step": 5,
+        "kl": 0.1363,
+        "lat": 0.0
+      },
+      {
+        "step": 6,
+        "kl": 0.2361,
+        "lat": 0.0
+      },
+      {
+        "step": 7,
+        "kl": 0.0625,
+        "lat": 0.0048
+      },
+      {
+        "step": 8,
+        "kl": 0.0499,
+        "lat": 0.0
+      },
+      {
+        "step": 9,
+        "kl": 0.5384,
+        "lat": 0.0
+      },
+      {
+        "step": 10,
+        "kl": 0.1187,
+        "lat": 0.0046
+      },
+      {
+        "step": 11,
+        "kl": 0.1124,
+        "lat": 0.0
+      },
+      {
+        "step": 12,
+        "kl": 0.1465,
+        "lat": 0.0
+      },
+      {
+        "step": 13,
+        "kl": 0.5881,
+        "lat": 0.0047
+      },
+      {
+        "step": 14,
+        "kl": 0.5025,
+        "lat": 0.0
+      },
+      {
+        "step": 15,
+        "kl": 0.6423,
+        "lat": 0.0
+      },
+      {
+        "step": 16,
+        "kl": 0.1977,
+        "lat": 0.0048
+      },
+      {
+        "step": 17,
+        "kl": 0.192,
+        "lat": 0.0
+      },
+      {
+        "step": 18,
+        "kl": 0.2556,
+        "lat": 0.0
+      },
+      {
+        "step": 19,
+        "kl": 0.2332,
+        "lat": 0.0046
+      },
+      {
+        "step": 20,
+        "kl": 0.3061,
+        "lat": 0.0
+      },
+      {
+        "step": 21,
+        "kl": 0.245,
+        "lat": 0.0
+      },
+      {
+        "step": 22,
+        "kl": 0.1629,
+        "lat": 0.0049
+      },
+      {
+        "step": 23,
+        "kl": 0.3598,
+        "lat": 0.0
+      },
+      {
+        "step": 24,
+        "kl": 0.1043,
+        "lat": 0.0
+      },
+      {
+        "step": 25,
+        "kl": 0.455,
+        "lat": 0.0049
+      },
+      {
+        "step": 26,
+        "kl": 0.0762,
+        "lat": 0.0
+      },
+      {
+        "step": 27,
+        "kl": 0.0287,
+        "lat": 0.0
+      },
+      {
+        "step": 28,
+        "kl": 0.0785,
+        "lat": 0.0047
+      },
+      {
+        "step": 29,
+        "kl": 0.222,
+        "lat": 0.0
+      },
+      {
+        "step": 30,
+        "kl": 0.3516,
+        "lat": 0.0
+      },
+      {
+        "step": 31,
+        "kl": 0.0929,
+        "lat": 0.0051
+      },
+      {
+        "step": 32,
+        "kl": 0.4721,
+        "lat": 0.0
+      },
+      {
+        "step": 33,
+        "kl": 0.3013,
+        "lat": 0.0
+      },
+      {
+        "step": 34,
+        "kl": 0.3394,
+        "lat": 0.0049
+      },
+      {
+        "step": 35,
+        "kl": 0.1088,
+        "lat": 0.0
+      },
+      {
+        "step": 36,
+        "kl": 0.0466,
+        "lat": 0.0
+      },
+      {
+        "step": 37,
+        "kl": 0.3665,
+        "lat": 0.0048
+      },
+      {
+        "step": 38,
+        "kl": 0.0687,
+        "lat": 0.0
+      },
+      {
+        "step": 39,
+        "kl": 0.1041,
+        "lat": 0.0
+      },
+      {
+        "step": 40,
+        "kl": 0.181,
+        "lat": 0.0054
+      },
+      {
+        "step": 41,
+        "kl": 0.0311,
+        "lat": 0.0
+      },
+      {
+        "step": 42,
+        "kl": 0.2376,
+        "lat": 0.0
+      },
+      {
+        "step": 43,
+        "kl": 0.0615,
+        "lat": 0.0051
+      },
+      {
+        "step": 44,
+        "kl": 0.0005,
+        "lat": 0.0
+      },
+      {
+        "step": 45,
+        "kl": 0.1415,
+        "lat": 0.0
+      },
+      {
+        "step": 46,
+        "kl": 0.1252,
+        "lat": 0.0049
+      },
+      {
+        "step": 47,
+        "kl": 0.163,
+        "lat": 0.0
+      },
+      {
+        "step": 48,
+        "kl": 0.0707,
+        "lat": 0.0
+      },
+      {
+        "step": 49,
+        "kl": 0.1003,
+        "lat": 0.0054
+      },
+      {
+        "step": 50,
+        "kl": 0.2025,
+        "lat": 0.0
+      },
+      {
+        "step": 51,
+        "kl": 0.1883,
+        "lat": 0.0
+      },
+      {
+        "step": 52,
+        "kl": 0.0122,
+        "lat": 0.0052
+      },
+      {
+        "step": 53,
+        "kl": 1.046,
+        "lat": 0.0
+      },
+      {
+        "step": 54,
+        "kl": 0.147,
+        "lat": 0.0
+      },
+      {
+        "step": 55,
+        "kl": 0.1822,
+        "lat": 0.0049
+      },
+      {
+        "step": 56,
+        "kl": 0.0672,
+        "lat": 0.0
+      },
+      {
+        "step": 57,
+        "kl": 0.2835,
+        "lat": 0.0
+      },
+      {
+        "step": 58,
+        "kl": 0.018,
+        "lat": 0.0047
+      },
+      {
+        "step": 59,
+        "kl": 0.0151,
+        "lat": 0.0
+      },
+      {
+        "step": 60,
+        "kl": 0.0385,
+        "lat": 0.0
+      },
+      {
+        "step": 61,
+        "kl": 0.0911,
+        "lat": 0.0052
+      },
+      {
+        "step": 62,
+        "kl": 0.0756,
+        "lat": 0.0
+      },
+      {
+        "step": 63,
+        "kl": 0.0465,
+        "lat": 0.0
+      },
+      {
+        "step": 64,
+        "kl": 0.0445,
+        "lat": 0.0049
+      },
+      {
+        "step": 65,
+        "kl": 0.0395,
+        "lat": 0.0
+      },
+      {
+        "step": 66,
+        "kl": 0.1388,
+        "lat": 0.0
+      },
+      {
+        "step": 67,
+        "kl": 0.081,
+        "lat": 0.0051
+      },
+      {
+        "step": 68,
+        "kl": 0.2736,
+        "lat": 0.0
+      },
+      {
+        "step": 69,
+        "kl": 0.0226,
+        "lat": 0.0
+      },
+      {
+        "step": 70,
+        "kl": 0.0406,
+        "lat": 0.0051
+      },
+      {
+        "step": 71,
+        "kl": 0.0879,
+        "lat": 0.0
+      },
+      {
+        "step": 72,
+        "kl": 0.1124,
+        "lat": 0.0048
+      },
+      {
+        "step": 73,
+        "kl": 0.0196,
+        "lat": 0.0
+      },
+      {
+        "step": 74,
+        "kl": 0.0557,
+        "lat": 0.0
+      },
+      {
+        "step": 75,
+        "kl": 0.0812,
+        "lat": 0.0048
+      },
+      {
+        "step": 76,
+        "kl": 0.0309,
+        "lat": 0.0
+      },
+      {
+        "step": 77,
+        "kl": 0.0596,
+        "lat": 0.0
+      },
+      {
+        "step": 78,
+        "kl": 0.0134,
+        "lat": 0.0047
+      },
+      {
+        "step": 79,
+        "kl": 0.0437,
+        "lat": 0.0
+      },
+      {
+        "step": 80,
+        "kl": 0.1054,
+        "lat": 0.0
+      },
+      {
+        "step": 81,
+        "kl": 0.0695,
+        "lat": 0.005
+      },
+      {
+        "step": 82,
+        "kl": 0.1045,
+        "lat": 0.0
+      },
+      {
+        "step": 83,
+        "kl": 0.1444,
+        "lat": 0.0
+      },
+      {
+        "step": 84,
+        "kl": 0.0639,
+        "lat": 0.0052
+      },
+      {
+        "step": 85,
+        "kl": 0.0485,
+        "lat": 0.0
+      },
+      {
+        "step": 86,
+        "kl": 0.0599,
+        "lat": 0.0
+      },
+      {
+        "step": 87,
+        "kl": 0.0073,
+        "lat": 0.0051
+      },
+      {
+        "step": 88,
+        "kl": 0.0717,
+        "lat": 0.0
+      },
+      {
+        "step": 89,
+        "kl": 0.0108,
+        "lat": 0.0
+      },
+      {
+        "step": 90,
+        "kl": 0.1327,
+        "lat": 0.0052
+      },
+      {
+        "step": 91,
+        "kl": 0.0122,
+        "lat": 0.0
+      },
+      {
+        "step": 92,
+        "kl": 0.0525,
+        "lat": 0.0
+      },
+      {
+        "step": 93,
+        "kl": 0.1366,
+        "lat": 0.0054
+      },
+      {
+        "step": 94,
+        "kl": 0.4813,
+        "lat": 0.0
+      },
+      {
+        "step": 95,
+        "kl": 0.0944,
+        "lat": 0.0
+      },
+      {
+        "step": 96,
+        "kl": 0.0844,
+        "lat": 0.0054
+      },
+      {
+        "step": 97,
+        "kl": 0.0224,
+        "lat": 0.0
+      },
+      {
+        "step": 98,
+        "kl": 0.0236,
+        "lat": 0.0
+      },
+      {
+        "step": 99,
+        "kl": 0.0209,
+        "lat": 0.0055
+      },
+      {
+        "step": 100,
+        "kl": 0.1281,
+        "lat": 0.0
+      },
+      {
+        "step": 101,
+        "kl": 0.1384,
+        "lat": 0.0
+      },
+      {
+        "step": 102,
+        "kl": 0.0885,
+        "lat": 0.0057
+      },
+      {
+        "step": 103,
+        "kl": 0.1055,
+        "lat": 0.0
+      },
+      {
+        "step": 104,
+        "kl": 0.0503,
+        "lat": 0.0
+      },
+      {
+        "step": 105,
+        "kl": 0.0459,
+        "lat": 0.0056
+      },
+      {
+        "step": 106,
+        "kl": 0.0111,
+        "lat": 0.0
+      },
+      {
+        "step": 107,
+        "kl": 0.2935,
+        "lat": 0.0
+      },
+      {
+        "step": 108,
+        "kl": 0.0146,
+        "lat": 0.0057
+      },
+      {
+        "step": 109,
+        "kl": 0.0405,
+        "lat": 0.0
+      },
+      {
+        "step": 110,
+        "kl": 0.1179,
+        "lat": 0.0
+      },
+      {
+        "step": 111,
+        "kl": 0.0266,
+        "lat": 0.0059
+      },
+      {
+        "step": 112,
+        "kl": 0.2829,
+        "lat": 0.0
+      },
+      {
+        "step": 113,
+        "kl": 0.1049,
+        "lat": 0.0
+      },
+      {
+        "step": 114,
+        "kl": 0.0166,
+        "lat": 0.0057
+      },
+      {
+        "step": 115,
+        "kl": 0.103,
+        "lat": 0.0
+      },
+      {
+        "step": 116,
+        "kl": 0.0036,
+        "lat": 0.0
+      },
+      {
+        "step": 117,
+        "kl": 0.0336,
+        "lat": 0.0058
+      },
+      {
+        "step": 118,
+        "kl": 0.0067,
+        "lat": 0.0
+      },
+      {
+        "step": 119,
+        "kl": 0.1639,
+        "lat": 0.0
+      },
+      {
+        "step": 120,
+        "kl": 0.064,
+        "lat": 0.0061
+      },
+      {
+        "step": 121,
+        "kl": 0.0615,
+        "lat": 0.0
+      },
+      {
+        "step": 122,
+        "kl": 0.0057,
+        "lat": 0.0
+      },
+      {
+        "step": 123,
+        "kl": 0.0845,
+        "lat": 0.0061
+      },
+      {
+        "step": 124,
+        "kl": 0.0085,
+        "lat": 0.0
+      },
+      {
+        "step": 125,
+        "kl": 0.0346,
+        "lat": 0.0
+      },
+      {
+        "step": 126,
+        "kl": 0.058,
+        "lat": 0.0062
+      },
+      {
+        "step": 127,
+        "kl": 0.0996,
+        "lat": 0.0
+      },
+      {
+        "step": 128,
+        "kl": 0.1785,
+        "lat": 0.0
+      },
+      {
+        "step": 129,
+        "kl": 0.0243,
+        "lat": 0.0054
+      },
+      {
+        "step": 130,
+        "kl": 0.0643,
+        "lat": 0.0
+      },
+      {
+        "step": 131,
+        "kl": 0.0247,
+        "lat": 0.0
+      },
+      {
+        "step": 132,
+        "kl": 0.0055,
+        "lat": 0.0064
+      },
+      {
+        "step": 133,
+        "kl": 0.0732,
+        "lat": 0.0
+      },
+      {
+        "step": 134,
+        "kl": 0.0764,
+        "lat": 0.0
+      },
+      {
+        "step": 135,
+        "kl": 0.0703,
+        "lat": 0.0064
+      },
+      {
+        "step": 136,
+        "kl": 0.0792,
+        "lat": 0.0
+      },
+      {
+        "step": 137,
+        "kl": 0.1324,
+        "lat": 0.0
+      },
+      {
+        "step": 138,
+        "kl": 0.0532,
+        "lat": 0.0067
+      },
+      {
+        "step": 139,
+        "kl": 0.1058,
+        "lat": 0.0
+      },
+      {
+        "step": 140,
+        "kl": 0.0246,
+        "lat": 0.0
+      },
+      {
+        "step": 141,
+        "kl": 0.0064,
+        "lat": 0.007
+      },
+      {
+        "step": 142,
+        "kl": 0.1076,
+        "lat": 0.0
+      }
+    ],
+    "sec": 102.3,
+    "mmlu_gain_over_anchor": -1,
+    "ppl_delta_vs_anchor": -1.675,
+    "size_reduction_vs_3models_pct": 71.5
+  },
+  "stage4B_merged_into_Qwen25_05B": {
+    "anchor_id": "Qwen/Qwen2.5-0.5B",
+    "pool_total": 600,
+    "deleted_duplicates": 43,
+    "deleted_duplicates_pct": 7.2,
+    "kept_unique_items": 145,
+    "uncertain_skipped": 412,
+    "opt_steps": 74,
+    "mmlu_100": {
+      "passed": 47,
+      "total": 100,
+      "pct": 47.0,
+      "by_subject": {
+        "high_school_mathematics": {
+          "passed": 6,
+          "total": 20,
+          "pct": 30.0
+        },
+        "computer_security": {
+          "passed": 13,
+          "total": 20,
+          "pct": 65.0
+        },
+        "high_school_physics": {
+          "passed": 8,
+          "total": 20,
+          "pct": 40.0
+        },
+        "astronomy": {
+          "passed": 10,
+          "total": 20,
+          "pct": 50.0
+        },
+        "world_religions": {
+          "passed": 10,
+          "total": 20,
+          "pct": 50.0
+        }
+      },
+      "sec": 2.3
+    },
+    "wikitext2_ppl": {
+      "ppl": 17.698,
+      "tokens": 4088,
+      "sec": 0.2
+    },
+    "loss_history": [
+      {
+        "step": 1,
+        "kl": 0.0058,
+        "lat": 0.0
+      },
+      {
+        "step": 2,
+        "kl": 0.2134,
+        "lat": 0.0
+      },
+      {
+        "step": 3,
+        "kl": 0.2972,
+        "lat": 0.0
+      },
+      {
+        "step": 4,
+        "kl": 0.3426,
+        "lat": 0.0001
+      },
+      {
+        "step": 5,
+        "kl": 0.1261,
+        "lat": 0.0
+      },
+      {
+        "step": 6,
+        "kl": 0.1199,
+        "lat": 0.0
+      },
+      {
+        "step": 7,
+        "kl": 0.1402,
+        "lat": 0.0001
+      },
+      {
+        "step": 8,
+        "kl": 0.3411,
+        "lat": 0.0
+      },
+      {
+        "step": 9,
+        "kl": 0.0309,
+        "lat": 0.0
+      },
+      {
+        "step": 10,
+        "kl": 0.0601,
+        "lat": 0.0001
+      },
+      {
+        "step": 11,
+        "kl": 0.1223,
+        "lat": 0.0
+      },
+      {
+        "step": 12,
+        "kl": 0.1845,
+        "lat": 0.0
+      },
+      {
+        "step": 13,
+        "kl": 0.147,
+        "lat": 0.0003
+      },
+      {
+        "step": 14,
+        "kl": 0.2541,
+        "lat": 0.0
+      },
+      {
+        "step": 15,
+        "kl": 0.2876,
+        "lat": 0.0
+      },
+      {
+        "step": 16,
+        "kl": 0.0953,
+        "lat": 0.0002
+      },
+      {
+        "step": 17,
+        "kl": 0.0368,
+        "lat": 0.0
+      },
+      {
+        "step": 18,
+        "kl": 0.1591,
+        "lat": 0.0
+      },
+      {
+        "step": 19,
+        "kl": 0.0268,
+        "lat": 0.0002
+      },
+      {
+        "step": 20,
+        "kl": 0.1191,
+        "lat": 0.0
+      },
+      {
+        "step": 21,
+        "kl": 0.1275,
+        "lat": 0.0
+      },
+      {
+        "step": 22,
+        "kl": 0.1583,
+        "lat": 0.0005
+      },
+      {
+        "step": 23,
+        "kl": 0.088,
+        "lat": 0.0
+      },
+      {
+        "step": 24,
+        "kl": 0.0492,
+        "lat": 0.0
+      },
+      {
+        "step": 25,
+        "kl": 0.0133,
+        "lat": 0.0003
+      },
+      {
+        "step": 26,
+        "kl": 0.2357,
+        "lat": 0.0
+      },
+      {
+        "step": 27,
+        "kl": 0.2258,
+        "lat": 0.0
+      },
+      {
+        "step": 28,
+        "kl": 0.5012,
+        "lat": 0.0004
+      },
+      {
+        "step": 29,
+        "kl": 0.154,
+        "lat": 0.0
+      },
+      {
+        "step": 30,
+        "kl": 0.2736,
+        "lat": 0.0
+      },
+      {
+        "step": 31,
+        "kl": 0.2349,
+        "lat": 0.0008
+      },
+      {
+        "step": 32,
+        "kl": 0.1932,
+        "lat": 0.0
+      },
+      {
+        "step": 33,
+        "kl": 0.1382,
+        "lat": 0.0
+      },
+      {
+        "step": 34,
+        "kl": 0.2772,
+        "lat": 0.0005
+      },
+      {
+        "step": 35,
+        "kl": 0.2557,
+        "lat": 0.0
+      },
+      {
+        "step": 36,
+        "kl": 0.0773,
+        "lat": 0.0
+      },
+      {
+        "step": 37,
+        "kl": 0.0464,
+        "lat": 0.001
+      },
+      {
+        "step": 38,
+        "kl": 0.2689,
+        "lat": 0.0031
+      },
+      {
+        "step": 39,
+        "kl": 0.0594,
+        "lat": 0.0
+      },
+      {
+        "step": 40,
+        "kl": 0.0008,
+        "lat": 0.0
+      },
+      {
+        "step": 41,
+        "kl": 0.1573,
+        "lat": 0.0042
+      },
+      {
+        "step": 42,
+        "kl": 0.0581,
+        "lat": 0.0
+      },
+      {
+        "step": 43,
+        "kl": 0.0079,
+        "lat": 0.0
+      },
+      {
+        "step": 44,
+        "kl": 0.0636,
+        "lat": 0.0029
+      },
+      {
+        "step": 45,
+        "kl": 0.0409,
+        "lat": 0.0
+      },
+      {
+        "step": 46,
+        "kl": 0.3236,
+        "lat": 0.0
+      },
+      {
+        "step": 47,
+        "kl": 0.0689,
+        "lat": 0.0054
+      },
+      {
+        "step": 48,
+        "kl": 0.0291,
+        "lat": 0.0
+      },
+      {
+        "step": 49,
+        "kl": 0.1663,
+        "lat": 0.0
+      },
+      {
+        "step": 50,
+        "kl": 0.0192,
+        "lat": 0.007
+      },
+      {
+        "step": 51,
+        "kl": 0.0451,
+        "lat": 0.0
+      },
+      {
+        "step": 52,
+        "kl": 0.0106,
+        "lat": 0.0
+      },
+      {
+        "step": 53,
+        "kl": 0.1002,
+        "lat": 0.0039
+      },
+      {
+        "step": 54,
+        "kl": 0.0998,
+        "lat": 0.0
+      },
+      {
+        "step": 55,
+        "kl": 0.0504,
+        "lat": 0.0
+      },
+      {
+        "step": 56,
+        "kl": 0.0335,
+        "lat": 0.0053
+      },
+      {
+        "step": 57,
+        "kl": 0.0346,
+        "lat": 0.0
+      },
+      {
+        "step": 58,
+        "kl": 0.0437,
+        "lat": 0.0
+      },
+      {
+        "step": 59,
+        "kl": 0.0325,
+        "lat": 0.0045
+      },
+      {
+        "step": 60,
+        "kl": 0.0043,
+        "lat": 0.0
+      },
+      {
+        "step": 61,
+        "kl": 0.0571,
+        "lat": 0.0
+      },
+      {
+        "step": 62,
+        "kl": 0.023,
+        "lat": 0.0017
+      },
+      {
+        "step": 63,
+        "kl": 0.0126,
+        "lat": 0.0
+      },
+      {
+        "step": 64,
+        "kl": 0.1044,
+        "lat": 0.0
+      },
+      {
+        "step": 65,
+        "kl": 0.0638,
+        "lat": 0.0013
+      },
+      {
+        "step": 66,
+        "kl": 0.0512,
+        "lat": 0.0
+      },
+      {
+        "step": 67,
+        "kl": 0.1336,
+        "lat": 0.0
+      },
+      {
+        "step": 68,
+        "kl": 0.016,
+        "lat": 0.0053
+      },
+      {
+        "step": 69,
+        "kl": 0.0265,
+        "lat": 0.0
+      },
+      {
+        "step": 70,
+        "kl": 0.0242,
+        "lat": 0.0
+      },
+      {
+        "step": 71,
+        "kl": 0.0526,
+        "lat": 0.0013
+      },
+      {
+        "step": 72,
+        "kl": 0.0514,
+        "lat": 0.0
+      },
+      {
+        "step": 73,
+        "kl": 0.0438,
+        "lat": 0.0
+      },
+      {
+        "step": 74,
+        "kl": 0.0592,
+        "lat": 0.0011
+      }
+    ],
+    "sec": 70.7,
+    "mmlu_gain_over_anchor": -7,
+    "ppl_delta_vs_anchor": -0.339,
+    "size_reduction_vs_3models_pct": 88.6
+  },
+  "total_sec": 377.0
+}

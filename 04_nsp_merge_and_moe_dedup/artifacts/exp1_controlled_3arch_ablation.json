@@ -1,0 +1,281 @@
+{
+  "params": {
+    "A_SwiGLU": 156224,
+    "B_GELU": 75840,
+    "C_GeGLU": 165680,
+    "combined": 397744,
+    "unified": 156224,
+    "reduction_pct": 60.7
+  },
+  "dedup_stats": {
+    "D1_Math": {
+      "total": 255,
+      "duplicates": 190,
+      "dup_pct": 74.5,
+      "unique": 65
+    },
+    "D2_Code": {
+      "total": 239,
+      "duplicates": 60,
+      "dup_pct": 25.1,
+      "unique": 179
+    },
+    "D3_Logic": {
+      "total": 218,
+      "duplicates": 15,
+      "dup_pct": 6.9,
+      "unique": 203
+    }
+  },
+  "baselines": {
+    "Anchor_A_Before": {
+      "D1_Math": 78.0,
+      "D2_Code": 43.0,
+      "D3_Logic": 18.0,
+      "Mean": 46.33
+    },
+    "Donor_B_GELU": {
+      "D1_Math": 100.0,
+      "D2_Code": 96.0,
+      "D3_Logic": 13.5,
+      "Mean": 69.83
+    },
+    "Donor_C_GeGLU": {
+      "D1_Math": 100.0,
+      "D2_Code": 13.5,
+      "D3_Logic": 92.5,
+      "Mean": 68.67
+    }
+  },
+  "variants": {
+    "Naive_Dedup_Old": {
+      "scores": {
+        "D1_Math": 23.0,
+        "D2_Code": 78.5,
+        "D3_Logic": 86.0,
+        "Mean": 62.5
+      },
+      "deltas": {
+        "D1_Math": -55.0,
+        "D2_Code": 35.5,
+        "D3_Logic": 68.0,
+        "Mean": 16.17
+      },
+      "meta": {
+        "proj_stats": {},
+        "merge_proj_stats": {},
+        "pcgrad_conflicts": 0,
+        "pcgrad_pairs": 0,
+        "gate_stats": {},
+        "dom_weights": {
+          "D1_Math": 0.3333333333333333,
+          "D2_Code": 0.3333333333333333,
+          "D3_Logic": 0.3333333333333333
+        }
+      }
+    },
+    "Abl1_Balance_Only": {
+      "scores": {
+        "D1_Math": 22.0,
+        "D2_Code": 83.0,
+        "D3_Logic": 83.0,
+        "Mean": 62.67
+      },
+      "deltas": {
+        "D1_Math": -56.0,
+        "D2_Code": 40.0,
+        "D3_Logic": 65.0,
+        "Mean": 16.34
+      },
+      "meta": {
+        "proj_stats": {},
+        "merge_proj_stats": {},
+        "pcgrad_conflicts": 0,
+        "pcgrad_pairs": 0,
+        "gate_stats": {},
+        "dom_weights": {
+          "D1_Math": 0.3333333333333333,
+          "D2_Code": 0.3333333333333333,
+          "D3_Logic": 0.3333333333333333
+        }
+      }
+    },
+    "Abl2_AnchorKL_Only": {
+      "scores": {
+        "D1_Math": 99.5,
+        "D2_Code": 77.0,
+        "D3_Logic": 90.5,
+        "Mean": 89.0
+      },
+      "deltas": {
+        "D1_Math": 21.5,
+        "D2_Code": 34.0,
+        "D3_Logic": 72.5,
+        "Mean": 42.67
+      },
+      "meta": {
+        "proj_stats": {},
+        "merge_proj_stats": {},
+        "pcgrad_conflicts": 0,
+        "pcgrad_pairs": 0,
+        "gate_stats": {},
+        "dom_weights": {
+          "D1_Math": 0.3333333333333333,
+          "D2_Code": 0.3333333333333333,
+          "D3_Logic": 0.3333333333333333
+        }
+      }
+    },
+    "Abl3_NullSpace_Only": {
+      "scores": {
+        "D1_Math": 22.5,
+        "D2_Code": 79.0,
+        "D3_Logic": 90.0,
+        "Mean": 63.83
+      },
+      "deltas": {
+        "D1_Math": -55.5,
+        "D2_Code": 36.0,
+        "D3_Logic": 72.0,
+        "Mean": 17.5
+      },
+      "meta": {
+        "proj_stats": {
+          "layers_protected": 21,
+          "contrastive_mode": true,
+          "mean_effective_protected_rank": 8.33,
+          "mean_top_subspace_energy_pct": 95.8,
+          "mean_shared_unlock_pct": 30.6,
+          "mu_ratio": 0.35,
+          "contrast_gamma": 1.8,
+          "max_rank": 32
+        },
+        "merge_proj_stats": {},
+        "pcgrad_conflicts": 0,
+        "pcgrad_pairs": 0,
+        "gate_stats": {},
+        "dom_weights": {
+          "D1_Math": 0.3333333333333333,
+          "D2_Code": 0.3333333333333333,
+          "D3_Logic": 0.3333333333333333
+        }
+      }
+    },
+    "FULL_NSP_Merge": {
+      "scores": {
+        "D1_Math": 99.0,
+        "D2_Code": 83.5,
+        "D3_Logic": 90.5,
+        "Mean": 91.0
+      },
+      "deltas": {
+        "D1_Math": 21.0,
+        "D2_Code": 40.5,
+        "D3_Logic": 72.5,
+        "Mean": 44.67
+      },
+      "meta": {
+        "proj_stats": {
+          "layers_protected": 21,
+          "contrastive_mode": true,
+          "mean_effective_protected_rank": 8.33,
+          "mean_top_subspace_energy_pct": 95.8,
+          "mean_shared_unlock_pct": 30.6,
+          "mu_ratio": 0.35,
+          "contrast_gamma": 1.8,
+          "max_rank": 32
+        },
+        "merge_proj_stats": {},
+        "pcgrad_conflicts": 976,
+        "pcgrad_pairs": 3120,
+        "gate_stats": {
+          "chosen_alpha": 0.85,
+          "base_self_val": {
+            "D1_Math": 0.7567567567567568,
+            "D2_Code": 0.34285714285714286,
+            "D3_Logic": 0.15625
+          },
+          "final_self_val": {
+            "D1_Math": 1.0,
+            "D2_Code": 0.8,
+            "D3_Logic": 0.96875
+          },
+          "trace": [
+            {
+              "alpha": 0.0,
+              "scores": {
+                "D1_Math": 0.7567567567567568,
+                "D2_Code": 0.34285714285714286,
+                "D3_Logic": 0.15625
+              },
+              "min_delta": 0.0,
+              "mean_delta": 0.0,
+              "accepted": true
+            },
+            {
+              "alpha": 0.5,
+              "scores": {
+                "D1_Math": 0.7567567567567568,
+                "D2_Code": 0.8571428571428571,
+                "D3_Logic": 0.53125
+              },
+              "min_delta": 0.0,
+              "mean_delta": 0.2964,
+              "accepted": true
+            },
+            {
+              "alpha": 0.7,
+              "scores": {
+                "D1_Math": 0.7837837837837838,
+                "D2_Code": 0.8857142857142857,
+                "D3_Logic": 0.875
+              },
+              "min_delta": 0.027,
+              "mean_delta": 0.4295,
+              "accepted": true
+            },
+            {
+              "alpha": 0.85,
+              "scores": {
+                "D1_Math": 1.0,
+                "D2_Code": 0.8,
+                "D3_Logic": 0.96875
+              },
+              "min_delta": 0.2432,
+              "mean_delta": 0.5043,
+              "accepted": true
+            },
+            {
+              "alpha": 1.0,
+              "scores": {
+                "D1_Math": 1.0,
+                "D2_Code": 0.8,
+                "D3_Logic": 0.96875
+              },
+              "min_delta": 0.2432,
+              "mean_delta": 0.5043,
+              "accepted": true
+            },
+            {
+              "alpha": 1.1,
+              "scores": {
+                "D1_Math": 1.0,
+                "D2_Code": 0.8,
+                "D3_Logic": 0.96875
+              },
+              "min_delta": 0.2432,
+              "mean_delta": 0.5043,
+              "accepted": true
+            }
+          ]
+        },
+        "dom_weights": {
+          "D1_Math": 0.3333333333333333,
+          "D2_Code": 0.3333333333333333,
+          "D3_Logic": 0.3333333333333333
+        }
+      }
+    }
+  },
+  "elapsed_sec": 293.6
+}

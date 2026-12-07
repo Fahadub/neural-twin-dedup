@@ -1,0 +1,165 @@
+{
+  "benchmarks": {
+    "wikitext2_split": "Salesforce/wikitext wikitext-2-raw-v1 test (train strictly for calibration)",
+    "mmlu_subjects": [
+      "high_school_mathematics",
+      "computer_security",
+      "high_school_physics",
+      "astronomy",
+      "world_religions"
+    ],
+    "mmlu_total_questions": 100
+  },
+  "llama32_1b": {
+    "repo_id": "unsloth/Llama-3.2-1B-Instruct",
+    "arch_label": "Meta Llama-3.2-1B (SwiGLU)",
+    "total_params_M": 1235.8,
+    "n_layers": 16,
+    "n_ff_orig": 8192,
+    "arms": {
+      "original": {
+        "wikitext2_ppl": 25.1925,
+        "mmlu_100": {
+          "correct": 46,
+          "total": 100,
+          "pct": 46.0
+        }
+      },
+      "random": {
+        "wikitext2_ppl": 120.3407,
+        "ppl_delta": 95.1482,
+        "mmlu_100": {
+          "correct": 25,
+          "total": 100,
+          "pct": 25.0
+        },
+        "prune_meta": {
+          "n_ff_orig": 8192,
+          "n_ff_kept": 6554,
+          "mlp_cut_pct": 20.0,
+          "twins_folded": 0
+        }
+      },
+      "static_norm": {
+        "wikitext2_ppl": 441.0584,
+        "ppl_delta": 415.8659,
+        "mmlu_100": {
+          "correct": 27,
+          "total": 100,
+          "pct": 27.0
+        },
+        "prune_meta": {
+          "n_ff_orig": 8192,
+          "n_ff_kept": 6554,
+          "mlp_cut_pct": 20.0,
+          "twins_folded": 0
+        }
+      },
+      "activation_twin": {
+        "wikitext2_ppl": 36.986,
+        "ppl_delta": 11.7935,
+        "mmlu_100": {
+          "correct": 34,
+          "total": 100,
+          "pct": 34.0
+        },
+        "prune_meta": {
+          "n_ff_orig": 8192,
+          "n_ff_kept": 6554,
+          "mlp_cut_pct": 20.0,
+          "twins_folded": 19
+        }
+      }
+    },
+    "lora_ablation": {
+      "narrow_3ep_qa_lora": {
+        "wikitext2_ppl": 40.7128,
+        "mmlu_100": {
+          "correct": 37,
+          "total": 100,
+          "pct": 37.0
+        },
+        "start_loss": 2.5859,
+        "end_loss": 0.4307,
+        "sec": 408.3
+      },
+      "diverse_1ep_prose_lora": {
+        "wikitext2_ppl": 30.7971,
+        "mmlu_100": {
+          "correct": 37,
+          "total": 100,
+          "pct": 37.0
+        },
+        "start_loss": 3.8951,
+        "end_loss": 3.3655,
+        "sec": 753.5
+      }
+    }
+  },
+  "gemma2_2b": {
+    "repo_id": "unsloth/gemma-2-2b-it",
+    "arch_label": "Google Gemma-2-2B (GeGLU)",
+    "total_params_M": 2614.3,
+    "n_layers": 26,
+    "n_ff_orig": 9216,
+    "arms": {
+      "original": {
+        "wikitext2_ppl": 61.3937,
+        "mmlu_100": {
+          "correct": 51,
+          "total": 100,
+          "pct": 51.0
+        }
+      },
+      "random": {
+        "wikitext2_ppl": 155.1627,
+        "ppl_delta": 93.769,
+        "mmlu_100": {
+          "correct": 44,
+          "total": 100,
+          "pct": 44.0
+        },
+        "prune_meta": {
+          "n_ff_orig": 9216,
+          "n_ff_kept": 7373,
+          "mlp_cut_pct": 20.0,
+          "twins_folded": 0
+        },
+        "sec": 493.1
+      },
+      "static_norm": {
+        "wikitext2_ppl": 4176814.4085,
+        "ppl_delta": 4176753.0148,
+        "mmlu_100": {
+          "correct": 24,
+          "total": 100,
+          "pct": 24.0
+        },
+        "prune_meta": {
+          "n_ff_orig": 9216,
+          "n_ff_kept": 7373,
+          "mlp_cut_pct": 20.0,
+          "twins_folded": 0
+        },
+        "sec": 477.0
+      },
+      "activation_twin": {
+        "wikitext2_ppl": 82.4023,
+        "ppl_delta": 21.0086,
+        "mmlu_100": {
+          "correct": 52,
+          "total": 100,
+          "pct": 52.0
+        },
+        "prune_meta": {
+          "n_ff_orig": 9216,
+          "n_ff_kept": 7373,
+          "mlp_cut_pct": 20.0,
+          "twins_folded": 51
+        },
+        "sec": 609.6
+      }
+    },
+    "total_sec": 2370.6
+  }
+}

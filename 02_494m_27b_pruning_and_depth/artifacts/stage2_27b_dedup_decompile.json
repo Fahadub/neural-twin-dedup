@@ -1,0 +1,1426 @@
+{
+  "model": "Qwen3.8-27B-Q4_K_M",
+  "layers_total": 64,
+  "mlp_neurons_total": 1114112,
+  "depth_xray": [
+    {
+      "layer": 0,
+      "shape": [
+        5120,
+        17408
+      ],
+      "rank90": 3517,
+      "rank95": 4123,
+      "rank99": 4841,
+      "svd90_red_pct": 11.1,
+      "svd95_red_pct": 0.0,
+      "svd99_red_pct": 0.0,
+      "neurons_for_90pct_norm_pct": 88.3,
+      "sample_dup_gt03_pct": 9.13,
+      "sample_max_cos": 0.6477,
+      "sec": 23.03
+    },
+    {
+      "layer": 8,
+      "shape": [
+        5120,
+        17408
+      ],
+      "rank90": 3547,
+      "rank95": 4144,
+      "rank99": 4845,
+      "svd90_red_pct": 10.3,
+      "svd95_red_pct": 0.0,
+      "svd99_red_pct": 0.0,
+      "neurons_for_90pct_norm_pct": 88.3,
+      "sample_dup_gt03_pct": 0.1,
+      "sample_max_cos": 0.3101,
+      "sec": 21.55
+    },
+    {
+      "layer": 16,
+      "shape": [
+        5120,
+        17408
+      ],
+      "rank90": 3399,
+      "rank95": 4039,
+      "rank99": 4808,
+      "svd90_red_pct": 14.1,
+      "svd95_red_pct": 0.0,
+      "svd99_red_pct": 0.0,
+      "neurons_for_90pct_norm_pct": 88.1,
+      "sample_dup_gt03_pct": 0.63,
+      "sample_max_cos": 0.5092,
+      "sec": 21.96
+    },
+    {
+      "layer": 24,
+      "shape": [
+        5120,
+        17408
+      ],
+      "rank90": 3496,
+      "rank95": 4081,
+      "rank99": 4789,
+      "svd90_red_pct": 11.6,
+      "svd95_red_pct": 0.0,
+      "svd99_red_pct": 0.0,
+      "neurons_for_90pct_norm_pct": 88.4,
+      "sample_dup_gt03_pct": 0.34,
+      "sample_max_cos": 0.4801,
+      "sec": 21.75
+    },
+    {
+      "layer": 32,
+      "shape": [
+        5120,
+        17408
+      ],
+      "rank90": 3380,
+      "rank95": 3999,
+      "rank99": 4759,
+      "svd90_red_pct": 14.6,
+      "svd95_red_pct": 0.0,
+      "svd99_red_pct": 0.0,
+      "neurons_for_90pct_norm_pct": 88.0,
+      "sample_dup_gt03_pct": 0.78,
+      "sample_max_cos": 0.5176,
+      "sec": 20.44
+    },
+    {
+      "layer": 40,
+      "shape": [
+        5120,
+        17408
+      ],
+      "rank90": 3531,
+      "rank95": 4107,
+      "rank99": 4806,
+      "svd90_red_pct": 10.8,
+      "svd95_red_pct": 0.0,
+      "svd99_red_pct": 0.0,
+      "neurons_for_90pct_norm_pct": 88.8,
+      "sample_dup_gt03_pct": 0.2,
+      "sample_max_cos": 0.3075,
+      "sec": 19.73
+    },
+    {
+      "layer": 48,
+      "shape": [
+        5120,
+        17408
+      ],
+      "rank90": 3489,
+      "rank95": 4083,
+      "rank99": 4801,
+      "svd90_red_pct": 11.8,
+      "svd95_red_pct": 0.0,
+      "svd99_red_pct": 0.0,
+      "neurons_for_90pct_norm_pct": 87.2,
+      "sample_dup_gt03_pct": 3.37,
+      "sample_max_cos": 0.4715,
+      "sec": 21.11
+    },
+    {
+      "layer": 56,
+      "shape": [
+        5120,
+        17408
+      ],
+      "rank90": 3572,
+      "rank95": 4112,
+      "rank99": 4767,
+      "svd90_red_pct": 9.7,
+      "svd95_red_pct": 0.0,
+      "svd99_red_pct": 0.0,
+      "neurons_for_90pct_norm_pct": 87.7,
+      "sample_dup_gt03_pct": 3.61,
+      "sample_max_cos": 0.5223,
+      "sec": 19.96
+    },
+    {
+      "layer": 63,
+      "shape": [
+        5120,
+        17408
+      ],
+      "rank90": 3476,
+      "rank95": 4059,
+      "rank99": 4760,
+      "svd90_red_pct": 12.1,
+      "svd95_red_pct": 0.0,
+      "svd99_red_pct": 0.0,
+      "neurons_for_90pct_norm_pct": 81.0,
+      "sample_dup_gt03_pct": 12.89,
+      "sample_max_cos": 0.7294,
+      "sec": 22.69
+    }
+  ],
+  "layer63_303m_pair_scan": {
+    "total_pairs_scanned": 303038464,
+    "max_abs_cos": 0.906,
+    "count_gt_050": 1480,
+    "count_gt_040": 2867,
+    "count_gt_030": 5334,
+    "count_gt_025": 7059,
+    "top_verified_pairs": [
+      {
+        "pair_idx": 0,
+        "n1": "L63N05708",
+        "j1": 5708,
+        "n2": "L63N10997",
+        "j2": 10997,
+        "abs_cos": 0.906,
+        "sign": 1,
+        "n1_top8": [
+          "瑞安",
+          "审核",
+          "咏",
+          "这也",
+          " dai",
+          "作了",
+          "警惕",
+          "科技股份有限公司"
+        ],
+        "n2_top8": [
+          "审核",
+          "瑞安",
+          "咏",
+          "科技股份有限公司",
+          " dai",
+          "有很好的",
+          "作了",
+          "多种"
+        ],
+        "merged_top8": [
+          "瑞安",
+          "审核",
+          "咏",
+          " dai",
+          "这也",
+          "科技股份有限公司",
+          "作了",
+          "警惕"
+        ],
+        "overlap_n1_n2": 6,
+        "overlap_merged_n1": 8,
+        "overlap_merged_n2": 6
+      },
+      {
+        "pair_idx": 1,
+        "n1": "L63N07758",
+        "j1": 7758,
+        "n2": "L63N08774",
+        "j2": 8774,
+        "abs_cos": 0.866,
+        "sign": 1,
+        "n1_top8": [
+          "-S",
+          "孙",
+          "SB",
+          "Sn",
+          "SV",
+          "SD",
+          "Sz",
+          "SN"
+        ],
+        "n2_top8": [
+          "-S",
+          "_S",
+          "S",
+          "(S",
+          "Ｓ",
+          "孙",
+          "\\tS",
+          ",S"
+        ],
+        "merged_top8": [
+          "-S",
+          "(S",
+          "_S",
+          "孙",
+          "Ｓ",
+          "S",
+          "Sn",
+          "SB"
+        ],
+        "overlap_n1_n2": 2,
+        "overlap_merged_n1": 4,
+        "overlap_merged_n2": 6
+      },
+      {
+        "pair_idx": 2,
+        "n1": "L63N07493",
+        "j1": 7493,
+        "n2": "L63N09887",
+        "j2": 9887,
+        "abs_cos": 0.8587,
+        "sign": 1,
+        "n1_top8": [
+          "顧",
+          "顾",
+          " بالر",
+          "الر",
+          "毛泽东思想",
+          "اضر",
+          "лям",
+          "nosis"
+        ],
+        "n2_top8": [
+          "顾",
+          "顧",
+          " הר",
+          " بالر",
+          " الر",
+          "الر",
+          " �",
+          " الرئا"
+        ],
+        "merged_top8": [
+          "顧",
+          "顾",
+          " بالر",
+          " הר",
+          "الر",
+          " الرئا",
+          " �",
+          " الر"
+        ],
+        "overlap_n1_n2": 4,
+        "overlap_merged_n1": 4,
+        "overlap_merged_n2": 8
+      },
+      {
+        "pair_idx": 3,
+        "n1": "L63N04860",
+        "j1": 4860,
+        "n2": "L63N09904",
+        "j2": 9904,
+        "abs_cos": 0.8334,
+        "sign": 1,
+        "n1_top8": [
+          "song",
+          "sat",
+          "sal",
+          "sun",
+          "san",
+          "sent",
+          "screen",
+          "snapshot"
+        ],
+        "n2_top8": [
+          "_s",
+          "-s",
+          "�",
+          " sh",
+          "_sa",
+          "_S",
+          ".s",
+          "-se"
+        ],
+        "merged_top8": [
+          "sun",
+          "_sensor",
+          "schedule",
+          "_serv",
+          "snapshot",
+          "-sn",
+          "sat",
+          "_symbol"
+        ],
+        "overlap_n1_n2": 0,
+        "overlap_merged_n1": 3,
+        "overlap_merged_n2": 0
+      },
+      {
+        "pair_idx": 4,
+        "n1": "L63N11671",
+        "j1": 11671,
+        "n2": "L63N13544",
+        "j2": 13544,
+        "abs_cos": 0.8275,
+        "sign": 1,
+        "n1_top8": [
+          " a",
+          "a",
+          "\\ta",
+          ")a",
+          ">a",
+          "*a",
+          ";a",
+          "-a"
+        ],
+        "n2_top8": [
+          " a",
+          "a",
+          "\\ta",
+          ")a",
+          ">a",
+          "=a",
+          "*a",
+          ";a"
+        ],
+        "merged_top8": [
+          " a",
+          "a",
+          "\\ta",
+          ")a",
+          ">a",
+          "*a",
+          ";a",
+          "=a"
+        ],
+        "overlap_n1_n2": 7,
+        "overlap_merged_n1": 7,
+        "overlap_merged_n2": 8
+      },
+      {
+        "pair_idx": 5,
+        "n1": "L63N07557",
+        "j1": 7557,
+        "n2": "L63N17341",
+        "j2": 17341,
+        "abs_cos": 0.8205,
+        "sign": 1,
+        "n1_top8": [
+          "endroit",
+          "ierra",
+          "ి",
+          "itchens",
+          "edeut",
+          "්",
+          "ossip",
+          "iddy"
+        ],
+        "n2_top8": [
+          "riday",
+          "isikan",
+          "endroit",
+          "ු",
+          "්",
+          "ුව",
+          "itchens",
+          "oolStrip"
+        ],
+        "merged_top8": [
+          "endroit",
+          "riday",
+          "්",
+          "itchens",
+          "isikan",
+          "edeut",
+          "ి",
+          "ettor"
+        ],
+        "overlap_n1_n2": 3,
+        "overlap_merged_n1": 5,
+        "overlap_merged_n2": 5
+      },
+      {
+        "pair_idx": 6,
+        "n1": "L63N07136",
+        "j1": 7136,
+        "n2": "L63N10996",
+        "j2": 10996,
+        "abs_cos": 0.8168,
+        "sign": -1,
+        "n1_top8": [
+          "섯",
+          "ặn",
+          "obbligo",
+          "occas",
+          "์",
+          "ubble",
+          "ipot",
+          " Mohamm"
+        ],
+        "n2_top8": [
+          "8",
+          " eight",
+          "八",
+          "８",
+          "八个",
+          " Eight",
+          "�",
+          "八年"
+        ],
+        "merged_top8": [
+          "섯",
+          "��",
+          "ặn",
+          "obbligo",
+          "occas",
+          "รุง",
+          "ubble",
+          "portlet"
+        ],
+        "overlap_n1_n2": 0,
+        "overlap_merged_n1": 5,
+        "overlap_merged_n2": 0
+      },
+      {
+        "pair_idx": 7,
+        "n1": "L63N04317",
+        "j1": 4317,
+        "n2": "L63N16605",
+        "j2": 16605,
+        "abs_cos": 0.8158,
+        "sign": 1,
+        "n1_top8": [
+          " sourceMapping",
+          "BitFields",
+          "_^(",
+          " |–",
+          " [-]:",
+          "授权范围内使用",
+          "HeaderCode",
+          "本文为博主"
+        ],
+        "n2_top8": [
+          " sourceMapping",
+          " |–",
+          "_^(",
+          "BitFields",
+          "授权范围内使用",
+          " |•",
+          ".IsNullOr",
+          "Intialized"
+        ],
+        "merged_top8": [
+          " sourceMapping",
+          "_^(",
+          "BitFields",
+          " |–",
+          "授权范围内使用",
+          " |•",
+          "站地铁站",
+          "Intialized"
+        ],
+        "overlap_n1_n2": 5,
+        "overlap_merged_n1": 5,
+        "overlap_merged_n2": 7
+      },
+      {
+        "pair_idx": 8,
+        "n1": "L63N00455",
+        "j1": 455,
+        "n2": "L63N09904",
+        "j2": 9904,
+        "abs_cos": 0.8117,
+        "sign": -1,
+        "n1_top8": [
+          "烤漆",
+          "etiş",
+          "佛寺",
+          "覧",
+          "天王",
+          "圖書",
+          "需要同",
+          "人力资源社会保障"
+        ],
+        "n2_top8": [
+          "_s",
+          "-s",
+          "�",
+          " sh",
+          "_sa",
+          "_S",
+          ".s",
+          "-se"
+        ],
+        "merged_top8": [
+          "烤漆",
+          "覧",
+          "佛寺",
+          "文山",
+          "Į",
+          " kala",
+          "关头",
+          "内障"
+        ],
+        "overlap_n1_n2": 0,
+        "overlap_merged_n1": 3,
+        "overlap_merged_n2": 0
+      },
+      {
+        "pair_idx": 9,
+        "n1": "L63N06765",
+        "j1": 6765,
+        "n2": "L63N14781",
+        "j2": 14781,
+        "abs_cos": 0.8111,
+        "sign": 1,
+        "n1_top8": [
+          "3",
+          "３",
+          "三百",
+          "三十",
+          "³",
+          " thirty",
+          " three",
+          "�"
+        ],
+        "n2_top8": [
+          "3",
+          "３",
+          " three",
+          "三百",
+          " Three",
+          "three",
+          "³",
+          "�"
+        ],
+        "merged_top8": [
+          "3",
+          "３",
+          " three",
+          "三百",
+          "³",
+          "三十",
+          "�",
+          " thirty"
+        ],
+        "overlap_n1_n2": 6,
+        "overlap_merged_n1": 8,
+        "overlap_merged_n2": 6
+      },
+      {
+        "pair_idx": 10,
+        "n1": "L63N03849",
+        "j1": 3849,
+        "n2": "L63N12065",
+        "j2": 12065,
+        "abs_cos": 0.8097,
+        "sign": 1,
+        "n1_top8": [
+          "4",
+          " four",
+          "four",
+          " Four",
+          "４",
+          "四个",
+          "-four",
+          " fourth"
+        ],
+        "n2_top8": [
+          "4",
+          "４",
+          " four",
+          "�",
+          "四百",
+          " Four",
+          "four",
+          "四十"
+        ],
+        "merged_top8": [
+          "4",
+          " four",
+          "４",
+          " Four",
+          "four",
+          "-four",
+          "四个",
+          "四百"
+        ],
+        "overlap_n1_n2": 5,
+        "overlap_merged_n1": 7,
+        "overlap_merged_n2": 6
+      },
+      {
+        "pair_idx": 11,
+        "n1": "L63N06727",
+        "j1": 6727,
+        "n2": "L63N08834",
+        "j2": 8834,
+        "abs_cos": 0.8097,
+        "sign": 1,
+        "n1_top8": [
+          "��",
+          "ConnectionString",
+          "��",
+          "��",
+          "��",
+          "��",
+          "��",
+          "MMdd"
+        ],
+        "n2_top8": [
+          "��",
+          "inë",
+          "��",
+          "��",
+          "illac",
+          "��",
+          "��",
+          "idados"
+        ],
+        "merged_top8": [
+          "��",
+          "��",
+          "��",
+          "��",
+          "��",
+          "��",
+          "illac",
+          "ConnectionString"
+        ],
+        "overlap_n1_n2": 1,
+        "overlap_merged_n1": 2,
+        "overlap_merged_n2": 2
+      },
+      {
+        "pair_idx": 12,
+        "n1": "L63N00374",
+        "j1": 374,
+        "n2": "L63N12662",
+        "j2": 12662,
+        "abs_cos": 0.8049,
+        "sign": 1,
+        "n1_top8": [
+          " Files",
+          " Modules",
+          " Tests",
+          " Events",
+          " Models",
+          " Tasks",
+          " Packages",
+          " Scripts"
+        ],
+        "n2_top8": [
+          " Files",
+          " Objects",
+          " Scripts",
+          " Modules",
+          " Models",
+          " Packages",
+          " Commands",
+          " Tests"
+        ],
+        "merged_top8": [
+          " Files",
+          " Modules",
+          " Models",
+          " Scripts",
+          " Packages",
+          " Tests",
+          " Commands",
+          " Events"
+        ],
+        "overlap_n1_n2": 6,
+        "overlap_merged_n1": 7,
+        "overlap_merged_n2": 7
+      },
+      {
+        "pair_idx": 13,
+        "n1": "L63N01300",
+        "j1": 1300,
+        "n2": "L63N08042",
+        "j2": 8042,
+        "abs_cos": 0.8035,
+        "sign": 1,
+        "n1_top8": [
+          ",",
+          ",',",
+          ",/",
+          ",d",
+          ",b",
+          ",p",
+          ",S",
+          ",s"
+        ],
+        "n2_top8": [
+          ",",
+          ",B",
+          ",',",
+          ",in",
+          ",b",
+          ",p",
+          ",/",
+          ",s"
+        ],
+        "merged_top8": [
+          ",",
+          ",',",
+          ",/",
+          ",b",
+          ",d",
+          ",p",
+          ",s",
+          ",S"
+        ],
+        "overlap_n1_n2": 6,
+        "overlap_merged_n1": 8,
+        "overlap_merged_n2": 6
+      },
+      {
+        "pair_idx": 14,
+        "n1": "L63N08221",
+        "j1": 8221,
+        "n2": "L63N10929",
+        "j2": 10929,
+        "abs_cos": 0.8008,
+        "sign": 1,
+        "n1_top8": [
+          " affinch",
+          "中国家",
+          "特朗",
+          " afin",
+          "ходу",
+          " aby",
+          "CEPT",
+          " żeby"
+        ],
+        "n2_top8": [
+          "中国家",
+          "你来",
+          "warzys",
+          "бою",
+          "楽しみに",
+          "我们一起来",
+          "我来",
+          "人来"
+        ],
+        "merged_top8": [
+          "中国家",
+          "бою",
+          "ლობ",
+          "特朗",
+          "ходу",
+          "项目进行",
+          "时间来",
+          "人来"
+        ],
+        "overlap_n1_n2": 1,
+        "overlap_merged_n1": 3,
+        "overlap_merged_n2": 3
+      },
+      {
+        "pair_idx": 15,
+        "n1": "L63N12065",
+        "j1": 12065,
+        "n2": "L63N15325",
+        "j2": 15325,
+        "abs_cos": 0.7992,
+        "sign": 1,
+        "n1_top8": [
+          "4",
+          "４",
+          " four",
+          "�",
+          "四百",
+          " Four",
+          "four",
+          "四十"
+        ],
+        "n2_top8": [
+          "4",
+          "４",
+          "�",
+          " four",
+          "四百",
+          "四十",
+          "四年",
+          "四千"
+        ],
+        "merged_top8": [
+          "4",
+          "４",
+          " four",
+          "�",
+          "四百",
+          " Four",
+          "四十",
+          "four"
+        ],
+        "overlap_n1_n2": 6,
+        "overlap_merged_n1": 8,
+        "overlap_merged_n2": 6
+      },
+      {
+        "pair_idx": 16,
+        "n1": "L63N06812",
+        "j1": 6812,
+        "n2": "L63N09782",
+        "j2": 9782,
+        "abs_cos": 0.7991,
+        "sign": -1,
+        "n1_top8": [
+          "T",
+          " T",
+          "_T",
+          "-T",
+          "=T",
+          " Т",
+          "(T",
+          "Ｔ"
+        ],
+        "n2_top8": [
+          "AndView",
+          "��",
+          " Vẫn",
+          " Khắc",
+          " Chưa",
+          " Vỏ",
+          " Chiếc",
+          " Nhìn"
+        ],
+        "merged_top8": [
+          "-T",
+          "T",
+          "_T",
+          "(T",
+          " T",
+          "Ｔ",
+          "Ty",
+          " Т"
+        ],
+        "overlap_n1_n2": 0,
+        "overlap_merged_n1": 7,
+        "overlap_merged_n2": 0
+      },
+      {
+        "pair_idx": 17,
+        "n1": "L63N01994",
+        "j1": 1994,
+        "n2": "L63N11906",
+        "j2": 11906,
+        "abs_cos": 0.7963,
+        "sign": -1,
+        "n1_top8": [
+          "akaran",
+          "يلول",
+          "ocide",
+          "��",
+          "ubern",
+          "周一至",
+          "_UNS",
+          "�"
+        ],
+        "n2_top8": [
+          "5",
+          " five",
+          "５",
+          " Five",
+          "five",
+          "五百",
+          "五个",
+          "-five"
+        ],
+        "merged_top8": [
+          "��",
+          "يلول",
+          "akaran",
+          "omini",
+          "周一至",
+          "ッシング",
+          "สิง",
+          " './../../"
+        ],
+        "overlap_n1_n2": 0,
+        "overlap_merged_n1": 4,
+        "overlap_merged_n2": 0
+      },
+      {
+        "pair_idx": 18,
+        "n1": "L63N04645",
+        "j1": 4645,
+        "n2": "L63N09484",
+        "j2": 9484,
+        "abs_cos": 0.7958,
+        "sign": -1,
+        "n1_top8": [
+          " it",
+          "它",
+          " It",
+          "It",
+          " оно",
+          " nó",
+          "它在",
+          "它是"
+        ],
+        "n2_top8": [
+          "和其",
+          "与其",
+          " thats",
+          "为其",
+          "让其",
+          "因为其",
+          "((&",
+          " 이들이"
+        ],
+        "merged_top8": [
+          " it",
+          "它",
+          " It",
+          "It",
+          " оно",
+          " nó",
+          "_it",
+          "它是"
+        ],
+        "overlap_n1_n2": 0,
+        "overlap_merged_n1": 7,
+        "overlap_merged_n2": 0
+      },
+      {
+        "pair_idx": 19,
+        "n1": "L63N07886",
+        "j1": 7886,
+        "n2": "L63N16039",
+        "j2": 16039,
+        "abs_cos": 0.794,
+        "sign": -1,
+        "n1_top8": [
+          " six",
+          "6",
+          "六",
+          " Six",
+          "六个",
+          "六大",
+          " sixth",
+          "six"
+        ],
+        "n2_top8": [
+          ".Itoa",
+          "��",
+          "��",
+          "��",
+          "��",
+          "��",
+          "��",
+          "Insensitive"
+        ],
+        "merged_top8": [
+          "6",
+          " six",
+          "六",
+          " Six",
+          "六个",
+          "６",
+          " sixth",
+          "-six"
+        ],
+        "overlap_n1_n2": 0,
+        "overlap_merged_n1": 6,
+        "overlap_merged_n2": 0
+      },
+      {
+        "pair_idx": 20,
+        "n1": "L63N00507",
+        "j1": 507,
+        "n2": "L63N05570",
+        "j2": 5570,
+        "abs_cos": 0.7932,
+        "sign": 1,
+        "n1_top8": [
+          "-N",
+          "NB",
+          "宁",
+          "(N",
+          "NF",
+          "�",
+          "NN",
+          "NC"
+        ],
+        "n2_top8": [
+          "N",
+          " N",
+          "_N",
+          "Ｎ",
+          "-N",
+          "(N",
+          ".N",
+          "=N"
+        ],
+        "merged_top8": [
+          "N",
+          "-N",
+          "_N",
+          "Ｎ",
+          "(N",
+          " N",
+          "宁",
+          "NN"
+        ],
+        "overlap_n1_n2": 2,
+        "overlap_merged_n1": 4,
+        "overlap_merged_n2": 6
+      },
+      {
+        "pair_idx": 21,
+        "n1": "L63N10860",
+        "j1": 10860,
+        "n2": "L63N14269",
+        "j2": 14269,
+        "abs_cos": 0.792,
+        "sign": 1,
+        "n1_top8": [
+          "_m",
+          " modal",
+          "-m",
+          " mock",
+          " master",
+          " mask",
+          "_master",
+          " mouse"
+        ],
+        "n2_top8": [
+          "modules",
+          "metrics",
+          " mocks",
+          "-modules",
+          " mock",
+          " metrics",
+          "_metrics",
+          ".mock"
+        ],
+        "merged_top8": [
+          " mock",
+          " modal",
+          " mask",
+          ".mock",
+          "_metadata",
+          "modal",
+          " menu",
+          " margin"
+        ],
+        "overlap_n1_n2": 1,
+        "overlap_merged_n1": 3,
+        "overlap_merged_n2": 2
+      },
+      {
+        "pair_idx": 22,
+        "n1": "L63N07192",
+        "j1": 7192,
+        "n2": "L63N11698",
+        "j2": 11698,
+        "abs_cos": 0.7905,
+        "sign": 1,
+        "n1_top8": [
+          "F",
+          " F",
+          "_F",
+          "Ｆ",
+          "-F",
+          " Ф",
+          ".F",
+          "=F"
+        ],
+        "n2_top8": [
+          "凤",
+          "�",
+          "-F",
+          "(F",
+          "FF",
+          "福",
+          "FB",
+          "Fa"
+        ],
+        "merged_top8": [
+          "F",
+          "凤",
+          "�",
+          "_F",
+          "-F",
+          " F",
+          "Ｆ",
+          "(F"
+        ],
+        "overlap_n1_n2": 1,
+        "overlap_merged_n1": 5,
+        "overlap_merged_n2": 4
+      },
+      {
+        "pair_idx": 23,
+        "n1": "L63N00386",
+        "j1": 386,
+        "n2": "L63N00994",
+        "j2": 994,
+        "abs_cos": 0.7882,
+        "sign": -1,
+        "n1_top8": [
+          "ณุ",
+          "的阅读",
+          "的行",
+          "和红",
+          "等资源",
+          "атора",
+          "的红",
+          "петен"
+        ],
+        "n2_top8": [
+          "ran",
+          "ram",
+          "ra",
+          "ron",
+          "rc",
+          "rag",
+          "ral",
+          "ry"
+        ],
+        "merged_top8": [
+          "吴",
+          "@Resource",
+          "的行",
+          "ณุ",
+          "的阅读",
+          "=R",
+          "петен",
+          "和红"
+        ],
+        "overlap_n1_n2": 0,
+        "overlap_merged_n1": 5,
+        "overlap_merged_n2": 0
+      }
+    ]
+  },
+  "live_27b_merge_proof": {
+    "prompt": "In the following sentence, the next word is",
+    "baseline_top3": [
+      {
+        "id": 7167,
+        "token": " missing",
+        "prob": 0.1922
+      },
+      {
+        "id": 264,
+        "token": " a",
+        "prob": 0.1045
+      },
+      {
+        "id": 328,
+        "token": " \"",
+        "prob": 0.0385
+      }
+    ],
+    "baseline_text": "missing. Choose the word that best completes the sentence.",
+    "pairs": [
+      {
+        "pair": "L63N05708 + L63N10997",
+        "weight_cos": 0.906,
+        "active_scale": -420.0,
+        "static_shared_top8": 6,
+        "static_merged_top5": [
+          "瑞安",
+          "审核",
+          "咏",
+          " dai",
+          "这也"
+        ],
+        "live_n1_top3": [
+          {
+            "id": 144897,
+            "token": "瑞安",
+            "prob": 0.063
+          },
+          {
+            "id": 100616,
+            "token": "审核",
+            "prob": 0.0546
+          },
+          {
+            "id": 107790,
+            "token": "咏",
+            "prob": 0.0357
+          }
+        ],
+        "live_n2_top3": [
+          {
+            "id": 100616,
+            "token": "审核",
+            "prob": 0.059
+          },
+          {
+            "id": 144897,
+            "token": "瑞安",
+            "prob": 0.0509
+          },
+          {
+            "id": 107790,
+            "token": "咏",
+            "prob": 0.045
+          }
+        ],
+        "live_merged_top3": [
+          {
+            "id": 100616,
+            "token": "审核",
+            "prob": 0.0663
+          },
+          {
+            "id": 144897,
+            "token": "瑞安",
+            "prob": 0.0657
+          },
+          {
+            "id": 107790,
+            "token": "咏",
+            "prob": 0.0462
+          }
+        ],
+        "live_n1_text": "瑞安瑞安瑞安瑞安瑞安瑞安",
+        "live_n2_text": "审核审核审核审核审核审核",
+        "live_merged_text": "审核审核审核审核审核审核",
+        "live_prob_cos_merged_n1": 0.9628,
+        "live_prob_cos_merged_n2": 0.9814,
+        "live_overlap_merged_with_n1_top8": 8,
+        "live_overlap_merged_with_n2_top8": 6,
+        "flipped_away_from_baseline": true,
+        "live_top1_matches_static_concept": true,
+        "live_top1_matches_both": true
+      },
+      {
+        "pair": "L63N11671 + L63N13544",
+        "weight_cos": 0.8275,
+        "active_scale": -120.0,
+        "static_shared_top8": 7,
+        "static_merged_top5": [
+          " a",
+          "a",
+          "\\ta",
+          ")a",
+          ">a"
+        ],
+        "live_n1_top3": [
+          {
+            "id": 264,
+            "token": " a",
+            "prob": 1.0
+          },
+          {
+            "id": 64,
+            "token": "a",
+            "prob": 0.0
+          },
+          {
+            "id": 10996,
+            "token": "\\ta",
+            "prob": 0.0
+          }
+        ],
+        "live_n2_top3": [
+          {
+            "id": 264,
+            "token": " a",
+            "prob": 0.984
+          },
+          {
+            "id": 64,
+            "token": "a",
+            "prob": 0.016
+          },
+          {
+            "id": 10996,
+            "token": "\\ta",
+            "prob": 0.0
+          }
+        ],
+        "live_merged_top3": [
+          {
+            "id": 264,
+            "token": " a",
+            "prob": 1.0
+          },
+          {
+            "id": 64,
+            "token": "a",
+            "prob": 0.0
+          },
+          {
+            "id": 10996,
+            "token": "\\ta",
+            "prob": 0.0
+          }
+        ],
+        "live_n1_text": "a a a a a a",
+        "live_n2_text": "a a a a a a",
+        "live_merged_text": "a a a a a a",
+        "live_prob_cos_merged_n1": 1.0,
+        "live_prob_cos_merged_n2": 0.9999,
+        "live_overlap_merged_with_n1_top8": 7,
+        "live_overlap_merged_with_n2_top8": 8,
+        "flipped_away_from_baseline": true,
+        "live_top1_matches_static_concept": true,
+        "live_top1_matches_both": true
+      },
+      {
+        "pair": "L63N04317 + L63N16605",
+        "weight_cos": 0.8158,
+        "active_scale": -420.0,
+        "static_shared_top8": 5,
+        "static_merged_top5": [
+          " sourceMapping",
+          "_^(",
+          "BitFields",
+          " |–",
+          "授权范围内使用"
+        ],
+        "live_n1_top3": [
+          {
+            "id": 43106,
+            "token": " sourceMapping",
+            "prob": 0.036
+          },
+          {
+            "id": 50482,
+            "token": "BitFields",
+            "prob": 0.027
+          },
+          {
+            "id": 62821,
+            "token": "_^(",
+            "prob": 0.0223
+          }
+        ],
+        "live_n2_top3": [
+          {
+            "id": 43106,
+            "token": " sourceMapping",
+            "prob": 0.0451
+          },
+          {
+            "id": 216119,
+            "token": " |–",
+            "prob": 0.0252
+          },
+          {
+            "id": 62821,
+            "token": "_^(",
+            "prob": 0.0204
+          }
+        ],
+        "live_merged_top3": [
+          {
+            "id": 43106,
+            "token": " sourceMapping",
+            "prob": 0.0624
+          },
+          {
+            "id": 62821,
+            "token": "_^(",
+            "prob": 0.0331
+          },
+          {
+            "id": 50482,
+            "token": "BitFields",
+            "prob": 0.0303
+          }
+        ],
+        "live_n1_text": "sourceMapping sourceMapping sourceMapping sourceMapping sourceMapping sourceMapping",
+        "live_n2_text": "sourceMapping sourceMapping sourceMapping sourceMapping sourceMapping sourceMapping",
+        "live_merged_text": "sourceMapping sourceMapping sourceMapping sourceMapping sourceMapping sourceMapping",
+        "live_prob_cos_merged_n1": 0.955,
+        "live_prob_cos_merged_n2": 0.9584,
+        "live_overlap_merged_with_n1_top8": 5,
+        "live_overlap_merged_with_n2_top8": 7,
+        "flipped_away_from_baseline": true,
+        "live_top1_matches_static_concept": true,
+        "live_top1_matches_both": true
+      }
+    ],
+    "live_flipped_and_matched_both_pct": 100.0,
+    "mean_live_prob_cos_pct": 97.6
+  },
+  "elapsed_sec": 508.4
+}

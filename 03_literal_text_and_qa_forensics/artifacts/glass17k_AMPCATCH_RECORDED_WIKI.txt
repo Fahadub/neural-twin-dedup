@@ -1,0 +1,14 @@
+========================================================================
+GLASSGPT-17.7K (UNTOUCHED glass_seed0.pt) — AMPCATCH RECORDED PHRASES
+Captured strictly from 17,712 weights (ZERO train.txt given to catcher!)
+========================================================================
+
+[001] (16 chars verbatim in train.txt) ية العربية التي
+[002] (15 chars verbatim in train.txt) ن العربية التي
+[003] (15 chars verbatim in train.txt) لة المعلومات ال
+[004] (15 chars verbatim in train.txt) رياضيات الأخرى
+[005] (15 chars verbatim in train.txt) ة العربية التي
+[006] (14 chars verbatim in train.txt) غات العربية ال
+[007] (14 chars verbatim in train.txt) رية المعلومات
+[008] (14 chars verbatim in train.txt) ة المعلومات ال
+[009] (14 chars verbatim in train.txt) العربية التي

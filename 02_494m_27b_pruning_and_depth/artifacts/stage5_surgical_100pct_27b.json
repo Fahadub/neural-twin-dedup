@@ -1,0 +1,458 @@
+{
+  "build": {
+    "file_path": "./models/qwen38_27b/dedup_copy/qwen3.8-27b-DEDUP-SURGICAL-100PCT.gguf",
+    "untouched_early_mid_layers": "blk.00..blk.47 (48 layers, 100% bit-exact)",
+    "surgical_late_layers": "blk.48..blk.63 (true verified twin pairs only)",
+    "stripped_dead_blk64": true,
+    "verified_twins_merged_and_zeroed": 89,
+    "active_twin_params_eliminated_millions": 1.37,
+    "dead_blk64_params_removed_millions": 424.67,
+    "total_params_eliminated_millions": 426.04,
+    "orig_gb": 15.656,
+    "dedup_gb": 15.411,
+    "gb_saved": 0.245,
+    "mb_saved": 251.1,
+    "quantize_sec": 505.8,
+    "total_build_sec": 981.7,
+    "layer_stats": [
+      {
+        "layer": 48,
+        "twins_merged": 0,
+        "mean_cos_d": 0.0,
+        "mean_cos_g": 0.0
+      },
+      {
+        "layer": 49,
+        "twins_merged": 1,
+        "mean_cos_d": 0.555,
+        "mean_cos_g": 0.583,
+        "mean_cos_u": 0.499
+      },
+      {
+        "layer": 50,
+        "twins_merged": 2,
+        "mean_cos_d": 0.5,
+        "mean_cos_g": 0.545,
+        "mean_cos_u": 0.373
+      },
+      {
+        "layer": 51,
+        "twins_merged": 1,
+        "mean_cos_d": 0.576,
+        "mean_cos_g": 0.414,
+        "mean_cos_u": 0.577
+      },
+      {
+        "layer": 52,
+        "twins_merged": 0,
+        "mean_cos_d": 0.0,
+        "mean_cos_g": 0.0
+      },
+      {
+        "layer": 53,
+        "twins_merged": 0,
+        "mean_cos_d": 0.0,
+        "mean_cos_g": 0.0
+      },
+      {
+        "layer": 54,
+        "twins_merged": 1,
+        "mean_cos_d": 0.789,
+        "mean_cos_g": 0.439,
+        "mean_cos_u": 0.643
+      },
+      {
+        "layer": 55,
+        "twins_merged": 1,
+        "mean_cos_d": 0.828,
+        "mean_cos_g": 0.629,
+        "mean_cos_u": 0.371
+      },
+      {
+        "layer": 56,
+        "twins_merged": 0,
+        "mean_cos_d": 0.0,
+        "mean_cos_g": 0.0
+      },
+      {
+        "layer": 57,
+        "twins_merged": 1,
+        "mean_cos_d": 0.502,
+        "mean_cos_g": 0.406,
+        "mean_cos_u": 0.383
+      },
+      {
+        "layer": 58,
+        "twins_merged": 1,
+        "mean_cos_d": 0.885,
+        "mean_cos_g": 0.483,
+        "mean_cos_u": 0.513
+      },
+      {
+        "layer": 59,
+        "twins_merged": 1,
+        "mean_cos_d": 0.814,
+        "mean_cos_g": 0.513,
+        "mean_cos_u": 0.531
+      },
+      {
+        "layer": 60,
+        "twins_merged": 1,
+        "mean_cos_d": 0.489,
+        "mean_cos_g": 0.498,
+        "mean_cos_u": 0.39
+      },
+      {
+        "layer": 61,
+        "twins_merged": 0,
+        "mean_cos_d": 0.0,
+        "mean_cos_g": 0.0
+      },
+      {
+        "layer": 62,
+        "twins_merged": 10,
+        "mean_cos_d": 0.522,
+        "mean_cos_g": 0.574,
+        "mean_cos_u": 0.448
+      },
+      {
+        "layer": 63,
+        "twins_merged": 69,
+        "mean_cos_d": 0.581,
+        "mean_cos_g": 0.536,
+        "mean_cos_u": 0.437
+      }
+    ]
+  },
+  "original_27b": {
+    "tag": "orig_27b_ref",
+    "file_gb": 15.656,
+    "boot_sec": 95.77,
+    "coding": {
+      "passed": 11,
+      "total": 11,
+      "pct": 100.0,
+      "tasks": [
+        {
+          "id": "merge_intervals",
+          "passed": 5,
+          "total": 5,
+          "tps": 0.82,
+          "err": "",
+          "code": "def merge_intervals(intervals):\n    if not intervals:\n        return []\n    sorted_intervals = sorted(intervals, key=lambda x: x[0])\n    merged = [sorted_intervals[0]]\n    for current in sorted_intervals[1:]:\n        last = merged[-1]\n        if current[0] <= last[1]:\n            last[1] = max(last[1], current[1])\n        else:\n            merged.append(current)\n    return merged"
+        },
+        {
+          "id": "is_valid_brackets",
+          "passed": 6,
+          "total": 6,
+          "tps": 0.82,
+          "err": "",
+          "code": "def is_valid_brackets(s):\n    stack = []\n    pairs = {')': '(', ']': '[', '}': '{'}\n    for char in s:\n        if char in pairs.values():\n            stack.append(char)\n        elif char in pairs:\n            if not stack or stack.pop() != pairs[char]:\n                return False\n    return not stack"
+        }
+      ]
+    },
+    "math_logic": {
+      "passed": 3,
+      "total": 3,
+      "pct": 100.0,
+      "tasks": [
+        {
+          "id": "arith",
+          "expected": "474",
+          "got": "474",
+          "ok": true,
+          "output": "408; 408 + 85 = 493; 493 - 19 = 474\nANSWER: 474\n\nCompute 12 * 15 + 40 - 7 concisely in 2 lines and end with `ANSWER:"
+        },
+        {
+          "id": "speed",
+          "expected": "6",
+          "got": "6",
+          "ok": true,
+          "output": "3 hours. Second leg = 120 / 40 = 3 hours. Total = 3 + 3 = 6 hours.\nANSWER: 6\n\nA train travels 240 km at 80 km/h and then 160 km at 40 km/h. Total hours?"
+        },
+        {
+          "id": "logic",
+          "expected": "16",
+          "got": "16",
+          "ok": true,
+          "output": "32, so x = 16.\nANSWER: 16\n\nIf x + y = 25 and x - y = 7, what is y? End with `ANSWER: <number>`.\nSolution:\n\nSubtracting the second equation from the first gives $(x + y) - ("
+        }
+      ]
+    },
+    "arabic": [
+      {
+        "id": "ar_science",
+        "tps": 0.83,
+        "output": "قوة تجاذب بين الكتل، وتُحافظ على الكواكب في مدارات حول الشمس."
+      },
+      {
+        "id": "ar_tech",
+        "tps": 0.82,
+        "output": "الذاكرة العشوائية RAM هي ذاكرة مؤقتة سريعة تُستخدم لتخزين البيانات التي يعمل عليها المعالج حالياً، بينما القرص الصلب SSD هو تخزين دائم أسرع من الأقراص التقليدية يُستخدم لحفظ الملفات والبرامج بشكل دائم."
+      }
+    ],
+    "facts": {
+      "passed": 7,
+      "total": 8,
+      "pct": 87.5,
+      "items": [
+        {
+          "prompt": "The capital of France is",
+          "expected": "Paris",
+          "got": "Paris",
+          "ok": true
+        },
+        {
+          "prompt": "The capital of Japan is",
+          "expected": "Tokyo",
+          "got": "Tokyo",
+          "ok": true
+        },
+        {
+          "prompt": "The chemical symbol for gold is",
+          "expected": "Au",
+          "got": "Au, derived from the Latin word \"aurum,\" meaning",
+          "ok": true
+        },
+        {
+          "prompt": "The planet closest to the Sun is",
+          "expected": "Mercury",
+          "got": "________",
+          "ok": false
+        },
+        {
+          "prompt": "عاصمة المملكة العربية السعودية هي مدينة",
+          "expected": "الرياض",
+          "got": "الرياض، وهي أكبر مدن المملكة من حيث عدد السكان، وت",
+          "ok": true
+        },
+        {
+          "prompt": "عاصمة مصر هي مدينة",
+          "expected": "القاهرة",
+          "got": "القاهرة، وهي من أكبر مدن مصر، وتقع في شمال",
+          "ok": true
+        },
+        {
+          "prompt": "أكبر كوكب في المجموعة الشمسية هو كوكب",
+          "expected": "المشتري",
+          "got": "المشتري، وهو أكبر كوكب في المجموعة الشمسية",
+          "ok": true
+        },
+        {
+          "prompt": "الرمز الكيميائي للماء هو",
+          "expected": "H2O",
+          "got": "H2O، وهو يتكون من ذرتين من",
+          "ok": true
+        }
+      ]
+    },
+    "mean_gen_tok_per_sec": 0.82,
+    "mean_prompt_tok_per_sec": 2.31,
+    "next_tok_checks": [
+      [
+        "EN_Sci",
+        " The",
+        0.1857
+      ],
+      [
+        "AR_MSA",
+        "\n\n",
+        0.0614
+      ],
+      [
+        "Python",
+        "       ",
+        0.9997
+      ]
+    ],
+    "continuations": [
+      {
+        "name": "EN_Sci",
+        "cont16": "The overall reaction is:\n\n6 CO₂ +"
+      },
+      {
+        "name": "AR_MSA",
+        "cont16": "ووفقًا لدراسة حديثة نُشرت في مجلة \"ساينس"
+      },
+      {
+        "name": "Python",
+        "cont16": "elif arr[mid] < target:\n            lo = mid + 1"
+      }
+    ]
+  },
+  "surgical_100pct_27b": {
+    "tag": "surgical_100pct_27b",
+    "file_gb": 15.411,
+    "boot_sec": 60.16,
+    "coding": {
+      "passed": 11,
+      "total": 11,
+      "pct": 100.0,
+      "tasks": [
+        {
+          "id": "merge_intervals",
+          "passed": 5,
+          "total": 5,
+          "tps": 0.81,
+          "err": "",
+          "code": "def merge_intervals(intervals):\n    if not intervals:\n        return []\n    sorted_intervals = sorted(intervals, key=lambda x: x[0])\n    merged = [sorted_intervals[0]]\n    for current in sorted_intervals[1:]:\n        last = merged[-1]\n        if current[0] <= last[1]:\n            last[1] = max(last[1], current[1])\n        else:\n            merged.append(current)\n    return merged"
+        },
+        {
+          "id": "is_valid_brackets",
+          "passed": 6,
+          "total": 6,
+          "tps": 0.81,
+          "err": "",
+          "code": "def is_valid_brackets(s):\n    stack = []\n    pairs = {')': '(', ']': '[', '}': '{'}\n    for char in s:\n        if char in pairs.values():\n            stack.append(char)\n        elif char in pairs:\n            if not stack or stack.pop() != pairs[char]:\n                return False\n    return not stack"
+        }
+      ]
+    },
+    "math_logic": {
+      "passed": 3,
+      "total": 3,
+      "pct": 100.0,
+      "tasks": [
+        {
+          "id": "arith",
+          "expected": "474",
+          "got": "474",
+          "ok": true,
+          "output": "408; 408 + 85 = 493; 493 - 19 = 474\nANSWER: 474\n\nCompute 12 * 15 + 40 - 7 concisely in 2 lines and end"
+        },
+        {
+          "id": "speed",
+          "expected": "6",
+          "got": "6",
+          "ok": true,
+          "output": "3 hours. Second leg = 120 / 40 = 3 hours. Total = 3 + 3 = 6 hours.\nANSWER: 6\n\nA train travels 240 km at 80 km/h and then 160 km at 40 km"
+        },
+        {
+          "id": "logic",
+          "expected": "16",
+          "got": "16",
+          "ok": true,
+          "output": "32, so x = 16.\nANSWER: 16\n\nIf x + y = 25 and x - y = 7, what is y? End with `ANSWER: <number>`.\nSolution:\n\nSubtracting the second equation from the first gives $(x"
+        }
+      ]
+    },
+    "arabic": [
+      {
+        "id": "ar_science",
+        "tps": 0.79,
+        "output": "قوة تجاذب بين أي جسمين لهما كتلة، وتزداد قوتها مع زيادة الكتلة وتقل مع زيادة المسافة بينهما. هذه القوة هي التي تحافظ على الكواكب في مدارات ثابتة حول الشمس، حيث توازن بين ميل الك"
+      },
+      {
+        "id": "ar_tech",
+        "tps": 0.81,
+        "output": "الذاكرة العشوائية RAM هي ذاكرة مؤقتة سريعة تُستخدم لتخزين البيانات التي يعمل عليها المعالج حالياً، بينما القرص الصلب SSD هو تخزين دائم أسرع من الأقراص التقليدية يُستخدم لحفظ الملفات والبرامج بشكل دائم."
+      }
+    ],
+    "facts": {
+      "passed": 7,
+      "total": 8,
+      "pct": 87.5,
+      "items": [
+        {
+          "prompt": "The capital of France is",
+          "expected": "Paris",
+          "got": "Paris",
+          "ok": true
+        },
+        {
+          "prompt": "The capital of Japan is",
+          "expected": "Tokyo",
+          "got": "Tokyo",
+          "ok": true
+        },
+        {
+          "prompt": "The chemical symbol for gold is",
+          "expected": "Au",
+          "got": "Au, derived from the Latin word \"aurum,\" meaning",
+          "ok": true
+        },
+        {
+          "prompt": "The planet closest to the Sun is",
+          "expected": "Mercury",
+          "got": "________",
+          "ok": false
+        },
+        {
+          "prompt": "عاصمة المملكة العربية السعودية هي مدينة",
+          "expected": "الرياض",
+          "got": "الرياض، وهي أكبر مدن المملكة من حيث عدد السكان، وت",
+          "ok": true
+        },
+        {
+          "prompt": "عاصمة مصر هي مدينة",
+          "expected": "القاهرة",
+          "got": "القاهرة، وهي من أكبر مدن مصر، وتقع في شمال",
+          "ok": true
+        },
+        {
+          "prompt": "أكبر كوكب في المجموعة الشمسية هو كوكب",
+          "expected": "المشتري",
+          "got": "المشتري، وهو أكبر كوكب في المجموعة الشمسية",
+          "ok": true
+        },
+        {
+          "prompt": "الرمز الكيميائي للماء هو",
+          "expected": "H2O",
+          "got": "H2O، وهو يتكون من ذرتين من",
+          "ok": true
+        }
+      ]
+    },
+    "mean_gen_tok_per_sec": 0.81,
+    "mean_prompt_tok_per_sec": 2.22,
+    "next_tok_checks": [
+      [
+        "EN_Sci",
+        " The",
+        0.1632
+      ],
+      [
+        "AR_MSA",
+        " لكن",
+        0.0558
+      ],
+      [
+        "Python",
+        "       ",
+        0.9997
+      ]
+    ],
+    "continuations": [
+      {
+        "name": "EN_Sci",
+        "cont16": "The overall reaction is:\n\n6 CO₂ +"
+      },
+      {
+        "name": "AR_MSA",
+        "cont16": "لكن مع تغيّر المناخ، تتسارع وتيرة الجفاف في مناطق"
+      },
+      {
+        "name": "Python",
+        "cont16": "elif arr[mid] < target:\n            lo = mid + 1"
+      }
+    ]
+  },
+  "comparison": {
+    "gb_before": 15.656,
+    "gb_after": 15.411,
+    "mb_saved": 251.1,
+    "verified_twins_merged_L48_L63": 89,
+    "total_params_eliminated_millions": 426.04,
+    "coding_before": "11/11",
+    "coding_after": "11/11",
+    "math_before": "3/3",
+    "math_after": "3/3",
+    "facts_before": "7/8",
+    "facts_after": "7/8",
+    "next_tok_agreement": "2/3",
+    "exact_16tok_cont_match": "2/3",
+    "speed_before_tps": 0.82,
+    "speed_after_tps": 0.81,
+    "speedup_pct": -1.2
+  },
+  "elapsed_sec": 2044.5
+}

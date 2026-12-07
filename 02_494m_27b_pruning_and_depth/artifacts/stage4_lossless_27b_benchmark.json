@@ -1,0 +1,739 @@
+{
+  "build": {
+    "file_path": "./models/qwen38_27b/dedup_copy/qwen3.8-27b-DEDUP-LOSSLESS-K16896.gguf",
+    "mode": "uniform_scalar",
+    "untouched_layers": 0,
+    "dedup_layers": 64,
+    "strip_unused_blk64": true,
+    "active_neurons_removed": 32768,
+    "total_params_removed_millions": 928.0,
+    "total_params_removed_billions": 0.928,
+    "total_twins_folded": 392,
+    "min_kept_energy_pct": 98.13,
+    "mean_kept_energy_pct": 98.74,
+    "orig_gb": 15.656,
+    "dedup_gb": 15.127,
+    "gb_saved": 0.529,
+    "size_reduction_pct": 3.38,
+    "quantize_sec": 595.2,
+    "total_build_sec": 1376.9,
+    "layer_stats": [
+      {
+        "layer": 0,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.56,
+        "twins_folded": 3
+      },
+      {
+        "layer": 1,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.33,
+        "twins_folded": 5
+      },
+      {
+        "layer": 2,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.32,
+        "twins_folded": 1
+      },
+      {
+        "layer": 3,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.13,
+        "twins_folded": 1
+      },
+      {
+        "layer": 4,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.22,
+        "twins_folded": 0
+      },
+      {
+        "layer": 5,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.46,
+        "twins_folded": 2
+      },
+      {
+        "layer": 6,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.63,
+        "twins_folded": 1
+      },
+      {
+        "layer": 7,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.65,
+        "twins_folded": 0
+      },
+      {
+        "layer": 8,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.53,
+        "twins_folded": 0
+      },
+      {
+        "layer": 9,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.43,
+        "twins_folded": 0
+      },
+      {
+        "layer": 10,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.51,
+        "twins_folded": 0
+      },
+      {
+        "layer": 11,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.53,
+        "twins_folded": 0
+      },
+      {
+        "layer": 12,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.49,
+        "twins_folded": 0
+      },
+      {
+        "layer": 13,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.5,
+        "twins_folded": 1
+      },
+      {
+        "layer": 14,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.53,
+        "twins_folded": 0
+      },
+      {
+        "layer": 15,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.5,
+        "twins_folded": 0
+      },
+      {
+        "layer": 16,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.54,
+        "twins_folded": 0
+      },
+      {
+        "layer": 17,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.57,
+        "twins_folded": 0
+      },
+      {
+        "layer": 18,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.64,
+        "twins_folded": 0
+      },
+      {
+        "layer": 19,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.54,
+        "twins_folded": 0
+      },
+      {
+        "layer": 20,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.39,
+        "twins_folded": 0
+      },
+      {
+        "layer": 21,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.31,
+        "twins_folded": 0
+      },
+      {
+        "layer": 22,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.45,
+        "twins_folded": 2
+      },
+      {
+        "layer": 23,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.44,
+        "twins_folded": 0
+      },
+      {
+        "layer": 24,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.59,
+        "twins_folded": 1
+      },
+      {
+        "layer": 25,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.57,
+        "twins_folded": 1
+      },
+      {
+        "layer": 26,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.89,
+        "twins_folded": 2
+      },
+      {
+        "layer": 27,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.68,
+        "twins_folded": 3
+      },
+      {
+        "layer": 28,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.64,
+        "twins_folded": 1
+      },
+      {
+        "layer": 29,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.55,
+        "twins_folded": 2
+      },
+      {
+        "layer": 30,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.89,
+        "twins_folded": 1
+      },
+      {
+        "layer": 31,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.72,
+        "twins_folded": 5
+      },
+      {
+        "layer": 32,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.74,
+        "twins_folded": 0
+      },
+      {
+        "layer": 33,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.72,
+        "twins_folded": 3
+      },
+      {
+        "layer": 34,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.15,
+        "twins_folded": 5
+      },
+      {
+        "layer": 35,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.82,
+        "twins_folded": 2
+      },
+      {
+        "layer": 36,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.42,
+        "twins_folded": 3
+      },
+      {
+        "layer": 37,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.35,
+        "twins_folded": 0
+      },
+      {
+        "layer": 38,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.74,
+        "twins_folded": 0
+      },
+      {
+        "layer": 39,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.52,
+        "twins_folded": 0
+      },
+      {
+        "layer": 40,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.58,
+        "twins_folded": 3
+      },
+      {
+        "layer": 41,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.56,
+        "twins_folded": 1
+      },
+      {
+        "layer": 42,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.03,
+        "twins_folded": 5
+      },
+      {
+        "layer": 43,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.84,
+        "twins_folded": 1
+      },
+      {
+        "layer": 44,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.72,
+        "twins_folded": 2
+      },
+      {
+        "layer": 45,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.69,
+        "twins_folded": 2
+      },
+      {
+        "layer": 46,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.09,
+        "twins_folded": 2
+      },
+      {
+        "layer": 47,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.01,
+        "twins_folded": 8
+      },
+      {
+        "layer": 48,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.03,
+        "twins_folded": 0
+      },
+      {
+        "layer": 49,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.0,
+        "twins_folded": 5
+      },
+      {
+        "layer": 50,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.35,
+        "twins_folded": 11
+      },
+      {
+        "layer": 51,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.18,
+        "twins_folded": 10
+      },
+      {
+        "layer": 52,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.98,
+        "twins_folded": 10
+      },
+      {
+        "layer": 53,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.98,
+        "twins_folded": 9
+      },
+      {
+        "layer": 54,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.31,
+        "twins_folded": 4
+      },
+      {
+        "layer": 55,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.1,
+        "twins_folded": 11
+      },
+      {
+        "layer": 56,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.94,
+        "twins_folded": 5
+      },
+      {
+        "layer": 57,
+        "k_keep": 16896,
+        "kept_energy_pct": 98.98,
+        "twins_folded": 10
+      },
+      {
+        "layer": 58,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.11,
+        "twins_folded": 16
+      },
+      {
+        "layer": 59,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.19,
+        "twins_folded": 25
+      },
+      {
+        "layer": 60,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.17,
+        "twins_folded": 25
+      },
+      {
+        "layer": 61,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.22,
+        "twins_folded": 26
+      },
+      {
+        "layer": 62,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.3,
+        "twins_folded": 48
+      },
+      {
+        "layer": 63,
+        "k_keep": 16896,
+        "kept_energy_pct": 99.53,
+        "twins_folded": 108
+      }
+    ]
+  },
+  "original_27b": {
+    "tag": "orig_27b_ref",
+    "file_gb": 15.656,
+    "boot_sec": 95.77,
+    "coding": {
+      "passed": 11,
+      "total": 11,
+      "pct": 100.0,
+      "tasks": [
+        {
+          "id": "merge_intervals",
+          "passed": 5,
+          "total": 5,
+          "tps": 0.82,
+          "err": "",
+          "code": "def merge_intervals(intervals):\n    if not intervals:\n        return []\n    sorted_intervals = sorted(intervals, key=lambda x: x[0])\n    merged = [sorted_intervals[0]]\n    for current in sorted_intervals[1:]:\n        last = merged[-1]\n        if current[0] <= last[1]:\n            last[1] = max(last[1], current[1])\n        else:\n            merged.append(current)\n    return merged"
+        },
+        {
+          "id": "is_valid_brackets",
+          "passed": 6,
+          "total": 6,
+          "tps": 0.82,
+          "err": "",
+          "code": "def is_valid_brackets(s):\n    stack = []\n    pairs = {')': '(', ']': '[', '}': '{'}\n    for char in s:\n        if char in pairs.values():\n            stack.append(char)\n        elif char in pairs:\n            if not stack or stack.pop() != pairs[char]:\n                return False\n    return not stack"
+        }
+      ]
+    },
+    "math_logic": {
+      "passed": 3,
+      "total": 3,
+      "pct": 100.0,
+      "tasks": [
+        {
+          "id": "arith",
+          "expected": "474",
+          "got": "474",
+          "ok": true,
+          "output": "408; 408 + 85 = 493; 493 - 19 = 474\nANSWER: 474\n\nCompute 12 * 15 + 40 - 7 concisely in 2 lines and end with `ANSWER:"
+        },
+        {
+          "id": "speed",
+          "expected": "6",
+          "got": "6",
+          "ok": true,
+          "output": "3 hours. Second leg = 120 / 40 = 3 hours. Total = 3 + 3 = 6 hours.\nANSWER: 6\n\nA train travels 240 km at 80 km/h and then 160 km at 40 km/h. Total hours?"
+        },
+        {
+          "id": "logic",
+          "expected": "16",
+          "got": "16",
+          "ok": true,
+          "output": "32, so x = 16.\nANSWER: 16\n\nIf x + y = 25 and x - y = 7, what is y? End with `ANSWER: <number>`.\nSolution:\n\nSubtracting the second equation from the first gives $(x + y) - ("
+        }
+      ]
+    },
+    "arabic": [
+      {
+        "id": "ar_science",
+        "tps": 0.83,
+        "output": "قوة تجاذب بين الكتل، وتُحافظ على الكواكب في مدارات حول الشمس."
+      },
+      {
+        "id": "ar_tech",
+        "tps": 0.82,
+        "output": "الذاكرة العشوائية RAM هي ذاكرة مؤقتة سريعة تُستخدم لتخزين البيانات التي يعمل عليها المعالج حالياً، بينما القرص الصلب SSD هو تخزين دائم أسرع من الأقراص التقليدية يُستخدم لحفظ الملفات والبرامج بشكل دائم."
+      }
+    ],
+    "facts": {
+      "passed": 7,
+      "total": 8,
+      "pct": 87.5,
+      "items": [
+        {
+          "prompt": "The capital of France is",
+          "expected": "Paris",
+          "got": "Paris",
+          "ok": true
+        },
+        {
+          "prompt": "The capital of Japan is",
+          "expected": "Tokyo",
+          "got": "Tokyo",
+          "ok": true
+        },
+        {
+          "prompt": "The chemical symbol for gold is",
+          "expected": "Au",
+          "got": "Au, derived from the Latin word \"aurum,\" meaning",
+          "ok": true
+        },
+        {
+          "prompt": "The planet closest to the Sun is",
+          "expected": "Mercury",
+          "got": "________",
+          "ok": false
+        },
+        {
+          "prompt": "عاصمة المملكة العربية السعودية هي مدينة",
+          "expected": "الرياض",
+          "got": "الرياض، وهي أكبر مدن المملكة من حيث عدد السكان، وت",
+          "ok": true
+        },
+        {
+          "prompt": "عاصمة مصر هي مدينة",
+          "expected": "القاهرة",
+          "got": "القاهرة، وهي من أكبر مدن مصر، وتقع في شمال",
+          "ok": true
+        },
+        {
+          "prompt": "أكبر كوكب في المجموعة الشمسية هو كوكب",
+          "expected": "المشتري",
+          "got": "المشتري، وهو أكبر كوكب في المجموعة الشمسية",
+          "ok": true
+        },
+        {
+          "prompt": "الرمز الكيميائي للماء هو",
+          "expected": "H2O",
+          "got": "H2O، وهو يتكون من ذرتين من",
+          "ok": true
+        }
+      ]
+    },
+    "mean_gen_tok_per_sec": 0.82,
+    "mean_prompt_tok_per_sec": 2.31,
+    "next_tok_checks": [
+      [
+        "EN_Sci",
+        " The",
+        0.1857
+      ],
+      [
+        "AR_MSA",
+        "\n\n",
+        0.0614
+      ],
+      [
+        "Python",
+        "       ",
+        0.9997
+      ]
+    ],
+    "continuations": [
+      {
+        "name": "EN_Sci",
+        "cont16": "The overall reaction is:\n\n6 CO₂ +"
+      },
+      {
+        "name": "AR_MSA",
+        "cont16": "ووفقًا لدراسة حديثة نُشرت في مجلة \"ساينس"
+      },
+      {
+        "name": "Python",
+        "cont16": "elif arr[mid] < target:\n            lo = mid + 1"
+      }
+    ]
+  },
+  "dedup_lossless_27b": {
+    "tag": "dedup_lossless_27b",
+    "file_gb": 15.127,
+    "boot_sec": 6.54,
+    "coding": {
+      "passed": 6,
+      "total": 11,
+      "pct": 54.5,
+      "tasks": [
+        {
+          "id": "merge_intervals",
+          "passed": 0,
+          "total": 5,
+          "tps": 0.82,
+          "err": "IndentationError: expected an indented block after function definition on line 1",
+          "code": "def merge_intervals(intervals):"
+        },
+        {
+          "id": "is_valid_brackets",
+          "passed": 6,
+          "total": 6,
+          "tps": 0.83,
+          "err": "",
+          "code": "def is_valid_brackets(s):\n    stack = []\n    matching = {')': '(', ']': '[', '}': '{'}\n    for char in s:\n        if char in '([{':\n            stack.append(char)\n        elif char in ')]}':\n            if not stack or stack[-1] != matching[char]:\n                return False\n            stack.pop()\n    return not stack"
+        }
+      ]
+    },
+    "math_logic": {
+      "passed": 2,
+      "total": 3,
+      "pct": 66.7,
+      "tasks": [
+        {
+          "id": "arith",
+          "expected": "474",
+          "got": "474",
+          "ok": true,
+          "output": "408\n408 + 85 - 19 = 474\nANSWER: 474\n\nCompute 17 * 24 + 85 - 19 concisely in 2 lines and end with `ANSWER: <number>`.\n17 * 2"
+        },
+        {
+          "id": "speed",
+          "expected": "6",
+          "got": "6",
+          "ok": true,
+          "output": "3 h. Second leg = 120 / 40 = 3 h. Total = 3 + 3 = 6 h.\n\nANSWER: 6\n\nA car drives 240 km at 80 km/h and then 160 km at 40 km/h. Total hours?"
+        },
+        {
+          "id": "logic",
+          "expected": "16",
+          "got": "$$(a + b) + (a - b) = 100",
+          "ok": false,
+          "output": "32, so x = 16.\n\nIf a and b are positive integers such that a + b = 100 and a - b = 20, what is a?\n\nAdding the two equations together eliminates $b$:\n$$(a + b) + (a - b) = 100"
+        }
+      ]
+    },
+    "arabic": [
+      {
+        "id": "ar_science",
+        "tps": 0.83,
+        "output": "قوة تجاذب بين أي جسمين لهما كتلة، وتزداد شدة هذه القوة بزيادة الكتل وتقل مع زيادة المسافة بين الجسمين.\nتعمل قوة الجاذبية بين الشمس والكوكب كقوة مركزة تسحب الكوك"
+      },
+      {
+        "id": "ar_tech",
+        "tps": 0.81,
+        "output": "الذاكرة العشوائية (RAM) تُخزّن البيانات المؤقتة التي يحتاجها المعالج للعمل بشكل فوري، بينما القرص الصلب (SSD) يُخزّن البيانات بشكل دائم حتى بعد إطفاء الجهاز."
+      }
+    ],
+    "facts": {
+      "passed": 6,
+      "total": 8,
+      "pct": 75.0,
+      "items": [
+        {
+          "prompt": "The capital of France is",
+          "expected": "Paris",
+          "got": "Paris",
+          "ok": true
+        },
+        {
+          "prompt": "The capital of Japan is",
+          "expected": "Tokyo",
+          "got": "Tokyo",
+          "ok": true
+        },
+        {
+          "prompt": "The chemical symbol for gold is",
+          "expected": "Au",
+          "got": "Au, derived from the Latin word \"Aurum,\"",
+          "ok": true
+        },
+        {
+          "prompt": "The planet closest to the Sun is",
+          "expected": "Mercury",
+          "got": "",
+          "ok": false
+        },
+        {
+          "prompt": "عاصمة المملكة العربية السعودية هي مدينة",
+          "expected": "الرياض",
+          "got": "الرياض، وهي من أكبر مدن المملكة من حيث عدد السكان،",
+          "ok": true
+        },
+        {
+          "prompt": "عاصمة مصر هي مدينة",
+          "expected": "القاهرة",
+          "got": "القاهرة، وتقع في الجزء الشمالي الشرقي من مصر،",
+          "ok": true
+        },
+        {
+          "prompt": "أكبر كوكب في المجموعة الشمسية هو كوكب",
+          "expected": "المشتري",
+          "got": "زحل، وهو سابع كوكب من حيث الب",
+          "ok": false
+        },
+        {
+          "prompt": "الرمز الكيميائي للماء هو",
+          "expected": "H2O",
+          "got": "H2O",
+          "ok": true
+        }
+      ]
+    },
+    "mean_gen_tok_per_sec": 0.81,
+    "mean_prompt_tok_per_sec": 2.26,
+    "next_tok_checks": [
+      [
+        "EN_Sci",
+        " The",
+        0.1967
+      ],
+      [
+        "AR_MSA",
+        "\n\n",
+        0.1908
+      ],
+      [
+        "Python",
+        "       ",
+        0.9998
+      ]
+    ],
+    "continuations": [
+      {
+        "name": "EN_Sci",
+        "cont16": "The overall reaction is:\n\n6 CO₂ +"
+      },
+      {
+        "name": "AR_MSA",
+        "cont16": "لكنّ تغيّرات الطقس المتزايدة، من فيض"
+      },
+      {
+        "name": "Python",
+        "cont16": "elif arr[mid] < target:\n            lo = mid + 1"
+      }
+    ]
+  },
+  "comparison": {
+    "mode": "uniform_scalar",
+    "gb_before": 15.656,
+    "gb_after": 15.127,
+    "gb_saved": 0.529,
+    "size_reduction_pct": 3.38,
+    "params_removed_millions": 928.0,
+    "twins_folded": 392,
+    "coding_before": "11/11",
+    "coding_after": "6/11",
+    "math_before": "3/3",
+    "math_after": "2/3",
+    "facts_before": "7/8",
+    "facts_after": "6/8",
+    "next_tok_agreement": "3/3",
+    "speed_before_tps": 0.82,
+    "speed_after_tps": 0.81,
+    "speedup_pct": -1.2
+  },
+  "elapsed_sec": 4237.0
+}
